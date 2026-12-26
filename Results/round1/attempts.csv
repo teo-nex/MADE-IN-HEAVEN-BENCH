@@ -1,6 +1,6 @@
 id,arm,state,reason,seconds,artifact,protocol,guard,rc,receipt_sha256,complete,parent_calls,parent_input,parent_cached,parent_output,parent_errors,parent_nano,parent_uncached_nano,worker_calls,worker_input,worker_cached,worker_output,worker_errors,worker_nano,worker_uncached_nano
-click/click,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-click/click,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+click/click,clean,open,,,,,,,,,,,,,,,,,,,,,,
+click/click,sky,pass,,138.369,True,True,False,0,ac0719a97bd62d073c06b35bc19a3a5ed3b7d2e6a0b7f2439bb8804551b7ce70,True,4,45793,39853,1129,,27155300,102876000,7,84347,57600,2953,,5956650,14423850
 featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1,clean,blocked,FeatureBench v1.1 + образ задания,,,,,,,,,,,,,,,,,,,,,
 featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1,sky,blocked,FeatureBench v1.1 + образ задания,,,,,,,,,,,,,,,,,,,,,
 featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1,clean,blocked,FeatureBench v1.1 + образ задания,,,,,,,,,,,,,,,,,,,,,
@@ -65,7 +65,7 @@ practical/point-reader,clean,pass,,86.691,True,True,False,0,5c7fa5bfdc9ac96c0474
 practical/point-reader,sky,pass,,66.168,True,True,False,0,c1d5ff93c5fd16e315e85d29f7f544016e4bbf3bee526ffe2e2d404d5eb3df3a,True,3,31821,27388,777,,19374800,71412000,3,11420,9216,2959,,2133648,3488400
 practical/receipts,clean,pass,,55.683,True,True,False,0,3dade241a2f7b0d3199d092e71d680f8a91e827b13f143dd74b9263d59aecdcf,True,7,69743,66495,881,,21955500,148296000,,,,,,,
 practical/receipts,sky,pass,,91.062,True,True,False,0,a612f97564d10671287440cc64fbbf5e377a8ecad5d9cf1bf0a22ca63b332c72,True,4,39961,36195,840,,19551500,88322000,2,6751,3584,853,,997602,1524450
-practical/task-app,clean,open,,,,,,,,,,,,,,,,,,,,,,
+practical/task-app,clean,pass,,151.16,True,True,False,0,ccd746372bff852ff33e67b43dbffcac55e4bc866c12478dd8305875b460dcd6,True,7,72314,67761,3269,,48572100,177318000,,,,,,,
 practical/task-app,sky,pass,,186.462,True,True,False,0,909a80980f3acef0579f487d7b95ce49b046574003b4d51c6450c392dc2b7b83,True,5,49070,45770,788,,19057000,106020000,5,19955,17408,8825,,5729274,8288250
 practical/tube,clean,pass,,87.97,True,True,False,0,3c86ef184614a7192e011b4daafbc6958a42991846fa6cb89badd1fc15c2aca3,True,6,61344,56213,2576,,41643300,148448000,,,,,,,
 practical/tube,sky,pass,,242.757,True,True,False,0,5edc354d833593ae345385d385ecbcdc77a6ed7990efd14f2809c300d72d16ab,True,8,88610,75939,1602,,48955900,193240000,4,15598,12544,10595,,6852732,8696700
@@ -85,8 +85,8 @@ swe-multilingual/vuejs__core-11915,clean,blocked,SWE-bench + Docker,,,,,,,,,,,,,
 swe-multilingual/vuejs__core-11915,sky,blocked,SWE-bench + Docker,,,,,,,,,,,,,,,,,,,,,
 teobench/C01,clean,pass,,61.261,True,True,False,0,e88f4a9f95f0d1532dabb817c08c8e898dc324d578621108a7309cd2c0fcc13e,True,4,37233,34678,861,,17187800,83076000,,,,,,,
 teobench/C01,sky,pass,,77.402,True,True,False,0,1b94a63147d9fa64f5998a03c0dd6ca5ffb018c6bfa5c7a35518f9e63713dda3,True,3,31912,27470,518,,16811000,69004000,2,6271,5632,701,,533346,1361250
-teobench/C02,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/C02,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/C02,clean,pass,,87.824,True,True,False,0,507cb52d287322c41a7d9124807812d4e48dfdf8368d155f845f2633e89a4b2a,True,5,47718,45680,1338,,22024000,108816000,,,,,,,
+teobench/C02,sky,pass,,112.173,True,True,False,0,9811d4a5486e01fa8aeb5e3f27c3013de27e20f966d6f8db346e1e3e5f9fde8f,True,3,32104,27554,1031,,22165400,74518000,3,9953,8960,789,,649230,1966350
 teobench/C03,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 teobench/C03,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 teobench/C04,clean,pass,,146.374,True,True,False,0,e337e2c586d9242283827e86823879ca3dfe1678320fb151a98e52921c577ebc,True,5,46263,44819,690,,14269900,99426000,,,,,,,
@@ -106,7 +106,7 @@ teobench/D04,sky,pass,,74.062,True,True,False,0,dc86989d23f32ae7d3112c9b43f5b081
 teobench/D05,clean,pass,,61.319,True,True,False,0,4de5495cd0e3b946146a4b23d01379b0e1c4b8846be8f994fafe80a8d476ffff,True,4,54972,46726,808,,29244600,118024000,,,,,,,
 teobench/D05,sky,pass,,71.237,True,True,False,0,2a163ab0ad7c1aae30822d72a31d292947d157df666037364735258e6911a58d,True,4,52127,45585,520,,22842500,109454000,4,20574,14848,1343,,1709244,3891900
 teobench/D06,clean,pass,,62.191,True,True,False,0,7bfef29a9f1bf2ec84a143d7a579129d97327eae8fc03dc39a2db2314a7a6121,True,5,75503,66274,469,,29775400,155696000,,,,,,,
-teobench/D06,sky,open,,,,,,,,,,,,,,,,,,,,,,
+teobench/D06,sky,pass,,69.692,True,True,False,0,21b09295db10dc7e7c0d9ff01651e59afc8c0d54fa00fe2ff95fe264185e2592,True,3,39815,33808,436,,19754800,83990000,6,36024,30976,1160,,1546128,6099600
 teobench/R01,clean,pass,,21.63,True,True,False,0,034cc68e5a326551590de984bbf2f2428333ba7a0976e16d052e7f6aadeb1f14,True,4,37247,35846,411,,10496600,78604000,,,,,,,
 teobench/R01,sky,pass,,38.282,True,True,False,0,cfb57c48d2d7c91968ad80ac38a1cf80c1e9deab038f0e6280ce87c92b4eb6a6,True,3,29627,26413,409,,13159300,63344000,3,9958,8960,654,,568980,1886100
 teobench/R02,clean,pass,,79.885,True,True,False,0,c47ab6296f40c165bc00d562f2bcbc088d7b23e26a8982710edefa2d79061499,True,4,36732,35434,579,,11929400,79254000,,,,,,,
@@ -114,7 +114,7 @@ teobench/R02,sky,pass,,43.344,True,True,False,0,a4e5ad3a83234071d0b372208c1cc3a8
 teobench/R03,clean,pass,,100.675,True,True,False,0,ccd5774cf13c3d7caf2373bac5663a827f35820785b809f992123c4ff06a670b,True,4,36830,35510,783,,14021000,81490000,,,,,,,
 teobench/R03,sky,pass,,70.934,True,True,False,0,ced432092ed61609cf8cd7503e62f1d36a7a9359e5cae1e95a7f405354c787ed,True,4,43309,38700,717,,20258000,93788000,4,13159,12032,869,,726546,2495250
 teobench/R04,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/R04,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/R04,sky,fail,ROW_TIMEOUT,143.355,False,False,False,0,3dca02cc77c82f9f627915ed78b13f5cd5a22989c7cfd71c1e93efdfeb4654a0,True,4,38669,35384,678,,16888400,84118000,,,,,,,
 teobench/R05,clean,pass,,41.991,True,True,False,0,25d29db21fa5e14a4d3df0c520e99bea0c1ac2df9a6adf30bc8901a16d4a974d,True,5,46637,45249,615,,13450900,99424000,,,,,,,
 teobench/R05,sky,fail,timeout,241.955,False,False,False,124,2daa55dc263294950bea839dfd1f82112560d5b1f6609b07e810569a06c318bf,False,2,20088,16347,290,,12016700,43076000,22,136086,124672,9935,1,8047116,26373900
 teobench/R06,clean,pass,,29.119,True,True,False,0,4db93e9be63bc8c1bdfe78988adaaefc775f619ffbdfe7986744c02d580b0698,True,5,45844,43634,546,,14243400,97148000,,,,,,,
@@ -129,8 +129,8 @@ teobench/S04,clean,pass,,45.246,True,True,False,0,8f0b760d11bac503a78fa1faece87b
 teobench/S04,sky,pass,,75.917,True,True,False,0,9d708c78b3c22d7b27d147de66618b5fa0d46a0a1a6b3812ee093501e657b715,True,7,73567,69026,728,,23264600,154414000,2,6189,5376,902,,679278,1469550
 teobench/S05,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 teobench/S05,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S06,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S06,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/S06,clean,pass,,80.318,True,True,False,0,74516fe48b78d3affea4332ae9253e43009c5faee85366c52572dc1aa6211424,True,7,66642,64151,1699,,28387100,150274000,,,,,,,
+teobench/S06,sky,pass,,40.814,True,True,False,0,fd5fc3618d1640686b6d120a43d521c567836c82b3930b745d03af13507f228f,True,3,29393,26208,490,,13890800,63686000,3,9790,8704,981,,777612,2057100
 teobench/T01,clean,pass,,70.159,True,True,False,0,52de9bbd6dec835de34d7427033e18d211083de16ed3c23207b637c3700f0cbf,True,7,66094,64443,775,,17496300,139938000,,,,,,,
 teobench/T01,sky,pass,,59.849,True,True,False,0,19728ae92b0adbbd8ae3a2ea54af40bbf40a95044ae15ab7f6a2ca57acca1673,True,3,31724,19948,451,,30056800,67958000,6,20555,16128,627,,1088634,3459450
 teobench/T02,clean,pass,,66.303,True,True,False,0,267917ee17f1ca1190388dc9f4eb3911e0ed3b3dc6af1b37687cac0df5ef71bd,True,6,56675,54874,874,,17829400,122090000,,,,,,,
@@ -179,8 +179,8 @@ work-profiles/table-layout,clean,pass,,94.81,True,True,False,0,ea235287ed2002402
 work-profiles/table-layout,sky,pass,,79.697,True,True,False,0,384f2fbc977cf0d1f81216909ca4752f3923ffdc3fc35d2b1d571234230f4940,True,4,39900,36233,1524,,26197300,95040000,6,39471,32768,1341,,1908354,6725250
 work-profiles/terminal-width,clean,pass,,68.324,True,True,False,0,ad3e28b21cdd3d7e34f851d9b81fdd020c6ce196f4fefbbada6ac97f30c2ce4a,True,7,85586,77452,1692,,40933200,188092000,,,,,,,
 work-profiles/terminal-width,sky,pass,,99.314,True,True,False,0,0690e2a82bf726e88c696177973ec57069313817216e471c6795fbb20acc62e5,True,3,31570,27272,904,,20363200,72180000,7,61837,48128,2044,,3427134,10501950
-work-profiles/waitlist-desk,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-work-profiles/waitlist-desk,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+work-profiles/waitlist-desk,clean,pass,,87.549,True,True,False,0,635562a57bf57fe1f0deb556cc7a23e66e242aeb9644397975ef810abc139a93,True,6,61718,57452,2831,,42587200,151746000,,,,,,,
+work-profiles/waitlist-desk,sky,pass,,138.125,True,True,False,0,fd01d2c3be0061817790be12469817bb20ab7942553c341272d82c32de83fbe1,True,3,31864,27510,428,,15739000,68008000,3,12053,9216,5536,,3774798,5129550
 workflows/chapters,clean,pass,,121.651,True,True,False,0,fb7f9a27916c21bf22a3ba568d6aaaf14f6dca7c1a8aa83142d168091e9b3fca,True,12,127939,120002,1589,,43764200,271768000,,,,,,,
 workflows/chapters,sky,pass,,100.762,True,True,False,0,2ce8d64bda21c02dde3b967c8e624e0f4676815b7f209e66b2a384ef67e79d26,True,6,62145,54219,1878,,40053900,143070000,4,13004,11264,794,,771192,2427000
 workflows/handoff,clean,pass,,51.172,True,True,False,0,4c2c235d20c38500b9770e9e2376ed46b0f3a720aabb8c979ddeb859603537fc,True,4,37088,35384,1226,,19206400,86436000,,,,,,,
@@ -215,8 +215,8 @@ Longhaul/brief/3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/brief/3,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/brief/4,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/brief/4,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-Longhaul/prompt/1,clean,open,,,,,,,,,,,,,,,,,,,,,,
-Longhaul/prompt/1,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+Longhaul/prompt/1,clean,review,manual,524.7484,True,True,False,0,29982f82218b730e14c9da37f818d83d3f5c07b2ebf10fb0e2b923ae42da9f41,True,28,466851,451764,16600,,241350400,1099702000,,,,,,,
+Longhaul/prompt/1,sky,fail,TURN_BUDGET_EXCEEDED,344.2829,False,False,False,0,855614be4f01ea84529f0d4b5fa11a355074bb5d99821475c0ae3b7d98115f1a,True,3,30812,19756,457,,28657600,66194000,32,267158,249344,16179,,13127532,49781100
 Longhaul/prompt/2,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/prompt/2,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/prompt/3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
@@ -248,7 +248,7 @@ Longhaul/access/3,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/access/4,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/access/4,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/replica/1,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-Longhaul/replica/1,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+Longhaul/replica/1,sky,open,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/replica/2,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/replica/2,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/replica/3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
