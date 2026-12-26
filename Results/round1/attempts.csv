@@ -1,5 +1,5 @@
 id,arm,state,reason,seconds,artifact,protocol,guard,rc,receipt_sha256,complete,parent_calls,parent_input,parent_cached,parent_output,parent_errors,parent_nano,parent_uncached_nano,worker_calls,worker_input,worker_cached,worker_output,worker_errors,worker_nano,worker_uncached_nano
-click/click,clean,open,,,,,,,,,,,,,,,,,,,,,,
+click/click,clean,pass,,220.38,True,True,False,0,c1db7dc3e37b770392b3bc65035081ffc5694c0c167221048f39fd989b7dd130,True,9,120438,107382,1979,,56640200,260666000,,,,,,,
 click/click,sky,pass,,138.369,True,True,False,0,ac0719a97bd62d073c06b35bc19a3a5ed3b7d2e6a0b7f2439bb8804551b7ce70,True,4,45793,39853,1129,,27155300,102876000,7,84347,57600,2953,,5956650,14423850
 featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1,clean,blocked,FeatureBench v1.1 + образ задания,,,,,,,,,,,,,,,,,,,,,
 featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1,sky,blocked,FeatureBench v1.1 + образ задания,,,,,,,,,,,,,,,,,,,,,
@@ -87,8 +87,8 @@ teobench/C01,clean,pass,,61.261,True,True,False,0,e88f4a9f95f0d1532dabb817c08c8e
 teobench/C01,sky,pass,,77.402,True,True,False,0,1b94a63147d9fa64f5998a03c0dd6ca5ffb018c6bfa5c7a35518f9e63713dda3,True,3,31912,27470,518,,16811000,69004000,2,6271,5632,701,,533346,1361250
 teobench/C02,clean,pass,,87.824,True,True,False,0,507cb52d287322c41a7d9124807812d4e48dfdf8368d155f845f2633e89a4b2a,True,5,47718,45680,1338,,22024000,108816000,,,,,,,
 teobench/C02,sky,pass,,112.173,True,True,False,0,9811d4a5486e01fa8aeb5e3f27c3013de27e20f966d6f8db346e1e3e5f9fde8f,True,3,32104,27554,1031,,22165400,74518000,3,9953,8960,789,,649230,1966350
-teobench/C03,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/C03,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/C03,clean,pass,,46.987,True,True,False,0,d13802e1fc185116f5555432cad697112953a5b6b24fa417330078ac648d85f9,True,4,37069,35453,906,,15837300,83198000,,,,,,,
+teobench/C03,sky,pass,,83.956,True,True,False,0,104a14269ba878602b702284bae17f3a9eea1b54cebcb71174b298d0bda4cbfc,True,6,62830,58407,542,,20106700,131080000,3,9749,8448,755,,673494,1915350
 teobench/C04,clean,pass,,146.374,True,True,False,0,e337e2c586d9242283827e86823879ca3dfe1678320fb151a98e52921c577ebc,True,5,46263,44819,690,,14269900,99426000,,,,,,,
 teobench/C04,sky,pass,,189.948,True,True,False,0,cf42876cd4ef5b94bce5e1ddd265c3738d8844e77a62183df94703e430f8cb81,True,9,97641,92369,1522,,35000900,210502000,3,9828,8448,1499,,1131744,2373600
 teobench/C05,clean,pass,,58.729,True,True,False,0,68c850b2c2444999c423b8e7695636e9bf8c07a21ffe0b44cd85e3e2b07fefba,True,6,56883,54845,1113,,20690500,124896000,,,,,,,
@@ -113,22 +113,22 @@ teobench/R02,clean,pass,,79.885,True,True,False,0,c47ab6296f40c165bc00d562f2bcbc
 teobench/R02,sky,pass,,43.344,True,True,False,0,a4e5ad3a83234071d0b372208c1cc3a8b5c5b3105052bbad9b52f109d6e954a0,True,3,31513,27306,388,,15024600,66906000,2,6150,5376,295,,309228,1099500
 teobench/R03,clean,pass,,100.675,True,True,False,0,ccd5774cf13c3d7caf2373bac5663a827f35820785b809f992123c4ff06a670b,True,4,36830,35510,783,,14021000,81490000,,,,,,,
 teobench/R03,sky,pass,,70.934,True,True,False,0,ced432092ed61609cf8cd7503e62f1d36a7a9359e5cae1e95a7f405354c787ed,True,4,43309,38700,717,,20258000,93788000,4,13159,12032,869,,726546,2495250
-teobench/R04,clean,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/R04,clean,pass,,117.148,True,True,False,0,08b0890747d698aeb396d03998e8f09bc485363f74b7b1461266121725db8576,True,6,55415,52926,713,,17400600,117960000,,,,,,,
 teobench/R04,sky,fail,ROW_TIMEOUT,143.355,False,False,False,0,3dca02cc77c82f9f627915ed78b13f5cd5a22989c7cfd71c1e93efdfeb4654a0,True,4,38669,35384,678,,16888400,84118000,,,,,,,
 teobench/R05,clean,pass,,41.991,True,True,False,0,25d29db21fa5e14a4d3df0c520e99bea0c1ac2df9a6adf30bc8901a16d4a974d,True,5,46637,45249,615,,13450900,99424000,,,,,,,
 teobench/R05,sky,fail,timeout,241.955,False,False,False,124,2daa55dc263294950bea839dfd1f82112560d5b1f6609b07e810569a06c318bf,False,2,20088,16347,290,,12016700,43076000,22,136086,124672,9935,1,8047116,26373900
 teobench/R06,clean,pass,,29.119,True,True,False,0,4db93e9be63bc8c1bdfe78988adaaefc775f619ffbdfe7986744c02d580b0698,True,5,45844,43634,546,,14243400,97148000,,,,,,,
 teobench/R06,sky,fail,MODEL_PROVIDER_UNAVAILABLE,239.926,False,False,False,1,8fde16a8863a9817eac9bd53695a0d969281b99a7dc4ecc892cf1d843bc82d48,False,3,19924,16265,394,1,12884500,43788000,15,59955,55808,8116,1,5659074,13862850
-teobench/S01,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S01,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S02,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S02,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S03,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S03,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/S01,clean,pass,,63.842,True,True,False,0,a43dfeacb1232bb4b6b9033c0fcf3d5c6d98832bf0d4e839811a6207c94aa2e7,True,5,46230,44872,796,,15163200,100420000,,,,,,,
+teobench/S01,sky,pass,,112.995,True,True,False,0,2942636eb23c85122106c40fb4c1aae0bb670a34857fc796b95d945cfe4acb03,True,4,39828,36299,1453,,25217900,94186000,2,6259,3328,527,,765834,1255050
+teobench/S02,clean,pass,,39.525,True,True,False,0,38ffb36bbd1dcffc253d9603f58fab550e4845b50b52abb4cf4165845e9da687,True,5,45897,44655,600,,12949500,97794000,,,,,,,
+teobench/S02,sky,pass,,66.821,True,True,False,0,4d37c75d6b9d0b6829a918c64892574ee347ea8aafa6906804ff1f558005476b,True,7,72065,67688,918,,24702800,153310000,2,6216,5632,564,,442896,1270800
+teobench/S03,clean,pass,,73.801,True,True,False,0,7702bc3133273dbeb42d7dae70452b088d4aaa5431dce8cc128b234e825f1640,True,5,47812,45584,1719,,26204400,112814000,,,,,,,
+teobench/S03,sky,pass,,165.115,True,True,False,0,eff7f48b5d550696a6423ffeb5a9510f13139a423615dcf85b06cc9e040dcb58,True,8,82701,78199,987,,26693900,175272000,2,6250,5632,1023,,723396,1551300
 teobench/S04,clean,pass,,45.246,True,True,False,0,8f0b760d11bac503a78fa1faece87b4a471a575e47a55dcfa4ebac5d635a82bb,True,4,37050,35460,1203,,18756000,86130000,,,,,,,
 teobench/S04,sky,pass,,75.917,True,True,False,0,9d708c78b3c22d7b27d147de66618b5fa0d46a0a1a6b3812ee093501e657b715,True,7,73567,69026,728,,23264600,154414000,2,6189,5376,902,,679278,1469550
-teobench/S05,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/S05,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/S05,clean,pass,,23.751,True,True,False,0,8b2fca28e440cb77a239098b087323811bf09c8fad89707dd8bec4f893408460,True,4,36236,35247,347,,8972700,75942000,,,,,,,
+teobench/S05,sky,pass,,48.543,True,True,False,0,d65a0a8f6d04028b4aa94c6502d03abf07dc02f59c45045c98a843b38d4495e6,True,3,31657,27358,526,,16593800,68574000,3,9674,8448,835,,710244,1952100
 teobench/S06,clean,pass,,80.318,True,True,False,0,74516fe48b78d3affea4332ae9253e43009c5faee85366c52572dc1aa6211424,True,7,66642,64151,1699,,28387100,150274000,,,,,,,
 teobench/S06,sky,pass,,40.814,True,True,False,0,fd5fc3618d1640686b6d120a43d521c567836c82b3930b745d03af13507f228f,True,3,29393,26208,490,,13890800,63686000,3,9790,8704,981,,777612,2057100
 teobench/T01,clean,pass,,70.159,True,True,False,0,52de9bbd6dec835de34d7427033e18d211083de16ed3c23207b637c3700f0cbf,True,7,66094,64443,775,,17496300,139938000,,,,,,,
@@ -139,10 +139,10 @@ teobench/T03,clean,pass,,52.417,True,True,False,0,37edcfffccd5381ce4c70c2860f31c
 teobench/T03,sky,pass,,91.327,True,True,False,0,1811cf2c53eab5409bbc41bc064627fe808f23b4305230dfe1a5344a76e97de7,True,5,48954,45828,592,,16754800,103828000,8,27946,24320,623,,990660,4565700
 teobench/T04,clean,pass,,98.28,True,True,False,0,ad597b549a69e0d065b2d14d9f7ae0bc478fc14de1cef7b93e05781201a50a78,True,6,56904,55020,1121,,20480000,125018000,,,,,,,
 teobench/T04,sky,fail,local_filter,121.114,True,False,True,1,13c0a5105f99192c5a21e84e77dc7b3daaed891dbd253187890e176def767df7,False,4,28069,25755,747,1,14673500,63608000,8,28462,25600,1213,,1233900,4997100
-teobench/T05,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/T05,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/T06,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-teobench/T06,sky,queued,,,,,,,,,,,,,,,,,,,,,,
+teobench/T05,clean,pass,,72.712,True,True,False,0,6de2cff96ff57997bfe217c9b47303100b5120e5261295f266afee66e3950219,True,6,57043,55208,1065,,19840800,124736000,,,,,,,
+teobench/T05,sky,pass,,182.384,True,True,False,0,10a0759e2cbb9ada02035fb5ddc7134f72824367e8aac53e9c8d34d172c65858,True,4,38833,36592,1112,,19261200,88786000,9,32103,28928,925,,1118034,5370450
+teobench/T06,clean,pass,,73.913,True,True,False,0,81819eb806720ab7b3e6071f9b3cc0dd683e9c02814bfc2b1c18416cc9b08f95,True,6,56405,54700,908,,17960000,121890000,,,,,,,
+teobench/T06,sky,fail,local_filter,98.381,True,False,True,1,b3304b8987cefbe78ac4e02c3057f769fd6d1ff806a67b4a0f3dd8f5a69a9d9e,False,4,28067,26677,717,1,12617700,63304000,10,36401,32768,1176,,1348854,6165750
 teobench/E01,clean,pass,,66.792,True,True,False,0,b37d8805c32fc828eb72239721e1c0332ff3e81a1e6812f24052bc8bb6054e32,True,4,40700,36218,772,,20305800,89120000,,,,,,,
 teobench/E01,sky,pass,,136.944,True,True,False,0,d7f7754c6979a0738bea083d82e912491255fc5b69f3d4199bfce80aa0ae2a91,True,3,32126,27694,324,,14873400,67492000,8,39859,32256,9785,,7108218,11849850
 terminal-bench/build-cython-ext,clean,blocked,Harbor + Docker,,,,,,,,,,,,,,,,,,,,,
@@ -201,9 +201,9 @@ ChronoLedger/A1-crash,clean,pass,,353.122,True,True,False,0,8cb30ed268c12181bfcc
 ChronoLedger/A1-crash,sky,fail,TOOL_BUDGET_EXCEEDED,398.967,False,False,False,0,52e0ea98c049876cb3d8e5de7ba6cc26adffce8857354f48cd3c5e891f59a657,True,3,32104,27344,411,,16364400,68318000,22,641840,195072,24448,,82269216,110944800
 ChronoLedger/A1-ssi,clean,pass,,1166.125,True,True,False,0,4ac514aba8f4a8a7bdbfa111bb505577a2278fee71694098a4977daed94b0a42,True,22,827993,775781,46066,,642662100,2116646000,,,,,,,
 ChronoLedger/A1-ssi,sky,fail,OUTPUT_LIMIT,458.262,False,False,False,0,91004d8bd0fbecfc8942937c4128d73144719301cd4efa8157d9daa5d7651ec6,True,3,32090,27344,433,,16556400,68510000,11,246411,206592,43384,,32623026,62992050
-ChronoLedger/A2,clean,open,,,,,,,,,,,,,,,,,,,,,,
+ChronoLedger/A2,clean,pass,,1178.749,True,True,False,0,a92ba18996853a3cafea0776add9ee5f0ebe8c2c70b7bf8732aa648de08c91ef,True,34,1746767,1676539,41733,,725439900,3910864000,,,,,,,
 ChronoLedger/A2,sky,fail,CONTEXT_LIMIT,377.605,False,False,False,0,7bd292afae50234a9d6108ce551276da3ded453a1b91e76fdd95d8c381c3f5bc,True,3,32093,28364,412,,14414400,68306000,10,279111,231424,27314,,24235722,58255050
-ChronoLedger/A3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
+ChronoLedger/A3,clean,open,,,,,,,,,,,,,,,,,,,,,,
 ChronoLedger/A3,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 ChronoLedger/A4+,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 ChronoLedger/A4+,sky,queued,,,,,,,,,,,,,,,,,,,,,,
@@ -247,8 +247,8 @@ Longhaul/access/3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/access/3,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/access/4,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/access/4,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-Longhaul/replica/1,clean,queued,,,,,,,,,,,,,,,,,,,,,,
-Longhaul/replica/1,sky,open,,,,,,,,,,,,,,,,,,,,,,
+Longhaul/replica/1,clean,pass,,263.22,True,True,False,0,a57adf018b9308e7bb7635d3f59742c11b847886a50234d7dffb8401d796d0fe,True,8,104291,95515,10407,,131173500,312652000,,,,,,,
+Longhaul/replica/1,sky,fail,OUTPUT_LIMIT,448.3021,False,False,False,0,22316e8136c02f09cc575f1c4f363ed16bebffd7845d7cd485d90d84615f2b66,True,3,31495,28460,369,,12606000,66680000,4,17569,12288,36242,,22574214,24380550
 Longhaul/replica/2,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/replica/2,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/replica/3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
@@ -271,7 +271,7 @@ Longhaul/spool/3,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/spool/3,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/spool/4,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/spool/4,sky,queued,,,,,,,,,,,,,,,,,,,,,,
-Longhaul/night/1,clean,queued,,,,,,,,,,,,,,,,,,,,,,
+Longhaul/night/1,clean,open,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/night/1,sky,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/night/2,clean,queued,,,,,,,,,,,,,,,,,,,,,,
 Longhaul/night/2,sky,queued,,,,,,,,,,,,,,,,,,,,,,

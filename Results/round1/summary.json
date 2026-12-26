@@ -1,19 +1,22 @@
 {
-  "utc": "2026-12-26 22:39:14",
-  "pairs": 57,
+  "utc": "2026-12-26 23:03:35",
+  "pairs": 68,
   "matrix": {
+    "click": {
+      "both": 1
+    },
+    "TOTAL": {
+      "both": 50,
+      "sky": 1,
+      "clean": 17
+    },
     "practical": {
       "both": 4
     },
-    "TOTAL": {
-      "both": 43,
-      "sky": 1,
-      "clean": 13
-    },
     "teobench": {
-      "both": 18,
+      "both": 24,
       "sky": 1,
-      "clean": 4
+      "clean": 6
     },
     "work-profiles": {
       "both": 14,
@@ -25,116 +28,146 @@
     },
     "ChronoLedger": {
       "both": 3,
-      "clean": 2
+      "clean": 3
     },
     "Longhaul": {
-      "clean": 5
+      "clean": 6
     }
   },
   "costs": [
     {
       "arm": "clean",
       "role": "parent",
-      "calls": 376,
-      "input": 4995101,
-      "cached": 4643772,
-      "output": 177643,
-      "nano": 2943465200,
-      "uncached_nano": 11766632000,
+      "calls": 468,
+      "input": 7348704,
+      "cached": 6891853,
+      "output": 238816,
+      "nano": 3991047300,
+      "uncached_nano": 17085568000,
       "missing": 0,
-      "seconds": 6909.07
+      "seconds": 9083.1
     },
     {
       "arm": "sky",
       "role": "parent",
-      "calls": 221,
-      "input": 2317288,
-      "cached": 2050242,
-      "output": 40869,
-      "nano": 1147806200,
-      "uncached_nano": 5043266000,
-      "errors": 3,
-      "missing": 4,
+      "calls": 271,
+      "input": 2821319,
+      "cached": 2513523,
+      "output": 49712,
+      "nano": 1364064300,
+      "uncached_nano": 6139758000,
+      "errors": 4,
+      "missing": 5,
       "seconds": null
     },
     {
       "arm": "sky",
       "role": "worker",
-      "calls": 346,
-      "input": 2995230,
-      "cached": 2149376,
-      "output": 455140,
-      "nano": 406410228,
-      "uncached_nano": 722368500,
+      "calls": 398,
+      "input": 3482909,
+      "cached": 2543872,
+      "output": 527454,
+      "nano": 464959566,
+      "uncached_nano": 838908750,
       "errors": 2,
-      "missing": 4,
+      "missing": 5,
       "seconds": null
     },
     {
       "arm": "sky",
       "role": "total",
-      "calls": 567,
-      "input": 5312518,
-      "cached": 4199618,
-      "output": 496009,
-      "nano": 1554216428,
-      "uncached_nano": 5765634500,
-      "errors": 5,
-      "missing": 4,
-      "seconds": 8722.13
+      "calls": 669,
+      "input": 6304228,
+      "cached": 5057395,
+      "output": 577166,
+      "nano": 1829023866,
+      "uncached_nano": 6978666750,
+      "errors": 6,
+      "missing": 5,
+      "seconds": 10587.96
     }
   ],
   "counts": {
-    "open": 3,
-    "pass": 101,
+    "pass": 118,
     "blocked": 80,
-    "queued": 76,
-    "fail": 17,
+    "fail": 19,
+    "open": 2,
+    "queued": 58,
     "review": 3
   },
-  "metered_pairs": 53,
+  "metered_pairs": 63,
   "metered_nano": {
-    "clean": 2877461500,
-    "sky": 1483436326
+    "clean": 3907083600,
+    "sky": 1744277210
   },
   "metered_pass": {
-    "clean": 52,
-    "sky": 44
+    "clean": 62,
+    "sky": 51
   },
   "failures": {
     "clean": {
       "grader": 1
     },
     "sky": {
+      "ROW_TIMEOUT": 1,
       "timeout": 1,
       "MODEL_PROVIDER_UNAVAILABLE": 1,
-      "local_filter": 2,
+      "local_filter": 3,
       "grader": 1,
       "no_worker": 1,
       "TOOL_BUDGET_EXCEEDED": 1,
-      "OUTPUT_LIMIT": 4,
-      "CONTEXT_LIMIT": 2
+      "OUTPUT_LIMIT": 5,
+      "CONTEXT_LIMIT": 3
     }
   },
   "filtered": [
     "teobench/T02",
-    "teobench/T04"
+    "teobench/T04",
+    "teobench/T06"
   ],
   "sensitivity": {
-    "clean": 54,
-    "sky": 44
+    "clean": 64,
+    "sky": 51
   },
   "artifacts": {
-    "clean": 56,
-    "sky": 46
+    "clean": 67,
+    "sky": 54
   },
   "attempts": [
     {
       "id": "click/click",
       "group": "click",
       "arm": "clean",
-      "state": "open",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 220.38,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 120438,
+          "cached": 107382,
+          "output": 1979,
+          "nano": 56640200,
+          "uncached_nano": 260666000
+        },
+        "roles": {
+          "parent": {
+            "calls": 9,
+            "input": 120438,
+            "cached": 107382,
+            "output": 1979,
+            "nano": 56640200,
+            "uncached_nano": 260666000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "c1db7dc3e37b770392b3bc65035081ffc5694c0c167221048f39fd989b7dd130"
     },
     {
       "id": "click/click",
@@ -1169,15 +1202,79 @@
       "id": "teobench/C03",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 46.987,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 37069,
+          "cached": 35453,
+          "output": 906,
+          "nano": 15837300,
+          "uncached_nano": 83198000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 37069,
+            "cached": 35453,
+            "output": 906,
+            "nano": 15837300,
+            "uncached_nano": 83198000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "d13802e1fc185116f5555432cad697112953a5b6b24fa417330078ac648d85f9"
     },
     {
       "id": "teobench/C03",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 83.956,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 72579,
+          "cached": 66855,
+          "output": 1297,
+          "nano": 20780194,
+          "uncached_nano": 132995350
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 62830,
+            "cached": 58407,
+            "output": 542,
+            "nano": 20106700,
+            "uncached_nano": 131080000
+          },
+          "worker": {
+            "calls": 3,
+            "input": 9749,
+            "cached": 8448,
+            "output": 755,
+            "nano": 673494,
+            "uncached_nano": 1915350
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "104a14269ba878602b702284bae17f3a9eea1b54cebcb71174b298d0bda4cbfc"
     },
     {
       "id": "teobench/C04",
@@ -2119,8 +2216,36 @@
       "id": "teobench/R04",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 117.148,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 55415,
+          "cached": 52926,
+          "output": 713,
+          "nano": 17400600,
+          "uncached_nano": 117960000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 55415,
+            "cached": 52926,
+            "output": 713,
+            "nano": 17400600,
+            "uncached_nano": 117960000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "08b0890747d698aeb396d03998e8f09bc485363f74b7b1461266121725db8576"
     },
     {
       "id": "teobench/R04",
@@ -2322,43 +2447,235 @@
       "id": "teobench/S01",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 63.842,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 46230,
+          "cached": 44872,
+          "output": 796,
+          "nano": 15163200,
+          "uncached_nano": 100420000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 46230,
+            "cached": 44872,
+            "output": 796,
+            "nano": 15163200,
+            "uncached_nano": 100420000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "a43dfeacb1232bb4b6b9033c0fcf3d5c6d98832bf0d4e839811a6207c94aa2e7"
     },
     {
       "id": "teobench/S01",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 112.995,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 46087,
+          "cached": 39627,
+          "output": 1980,
+          "nano": 25983734,
+          "uncached_nano": 95441050
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 39828,
+            "cached": 36299,
+            "output": 1453,
+            "nano": 25217900,
+            "uncached_nano": 94186000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6259,
+            "cached": 3328,
+            "output": 527,
+            "nano": 765834,
+            "uncached_nano": 1255050
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "2942636eb23c85122106c40fb4c1aae0bb670a34857fc796b95d945cfe4acb03"
     },
     {
       "id": "teobench/S02",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 39.525,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 45897,
+          "cached": 44655,
+          "output": 600,
+          "nano": 12949500,
+          "uncached_nano": 97794000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 45897,
+            "cached": 44655,
+            "output": 600,
+            "nano": 12949500,
+            "uncached_nano": 97794000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "38ffb36bbd1dcffc253d9603f58fab550e4845b50b52abb4cf4165845e9da687"
     },
     {
       "id": "teobench/S02",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 66.821,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 78281,
+          "cached": 73320,
+          "output": 1482,
+          "nano": 25145696,
+          "uncached_nano": 154580800
+        },
+        "roles": {
+          "parent": {
+            "calls": 7,
+            "input": 72065,
+            "cached": 67688,
+            "output": 918,
+            "nano": 24702800,
+            "uncached_nano": 153310000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6216,
+            "cached": 5632,
+            "output": 564,
+            "nano": 442896,
+            "uncached_nano": 1270800
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "4d37c75d6b9d0b6829a918c64892574ee347ea8aafa6906804ff1f558005476b"
     },
     {
       "id": "teobench/S03",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 73.801,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 47812,
+          "cached": 45584,
+          "output": 1719,
+          "nano": 26204400,
+          "uncached_nano": 112814000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 47812,
+            "cached": 45584,
+            "output": 1719,
+            "nano": 26204400,
+            "uncached_nano": 112814000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "7702bc3133273dbeb42d7dae70452b088d4aaa5431dce8cc128b234e825f1640"
     },
     {
       "id": "teobench/S03",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 165.115,
+      "telemetry": {
+        "total": {
+          "calls": 10,
+          "input": 88951,
+          "cached": 83831,
+          "output": 2010,
+          "nano": 27417296,
+          "uncached_nano": 176823300
+        },
+        "roles": {
+          "parent": {
+            "calls": 8,
+            "input": 82701,
+            "cached": 78199,
+            "output": 987,
+            "nano": 26693900,
+            "uncached_nano": 175272000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6250,
+            "cached": 5632,
+            "output": 1023,
+            "nano": 723396,
+            "uncached_nano": 1551300
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "eff7f48b5d550696a6423ffeb5a9510f13139a423615dcf85b06cc9e040dcb58"
     },
     {
       "id": "teobench/S04",
@@ -2442,15 +2759,79 @@
       "id": "teobench/S05",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 23.751,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 36236,
+          "cached": 35247,
+          "output": 347,
+          "nano": 8972700,
+          "uncached_nano": 75942000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 36236,
+            "cached": 35247,
+            "output": 347,
+            "nano": 8972700,
+            "uncached_nano": 75942000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "8b2fca28e440cb77a239098b087323811bf09c8fad89707dd8bec4f893408460"
     },
     {
       "id": "teobench/S05",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 48.543,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 41331,
+          "cached": 35806,
+          "output": 1361,
+          "nano": 17304044,
+          "uncached_nano": 70526100
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31657,
+            "cached": 27358,
+            "output": 526,
+            "nano": 16593800,
+            "uncached_nano": 68574000
+          },
+          "worker": {
+            "calls": 3,
+            "input": 9674,
+            "cached": 8448,
+            "output": 835,
+            "nano": 710244,
+            "uncached_nano": 1952100
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "d65a0a8f6d04028b4aa94c6502d03abf07dc02f59c45045c98a843b38d4495e6"
     },
     {
       "id": "teobench/S06",
@@ -2850,29 +3231,159 @@
       "id": "teobench/T05",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 72.712,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 57043,
+          "cached": 55208,
+          "output": 1065,
+          "nano": 19840800,
+          "uncached_nano": 124736000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 57043,
+            "cached": 55208,
+            "output": 1065,
+            "nano": 19840800,
+            "uncached_nano": 124736000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "6de2cff96ff57997bfe217c9b47303100b5120e5261295f266afee66e3950219"
     },
     {
       "id": "teobench/T05",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 182.384,
+      "telemetry": {
+        "total": {
+          "calls": 13,
+          "input": 70936,
+          "cached": 65520,
+          "output": 2037,
+          "nano": 20379234,
+          "uncached_nano": 94156450
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 38833,
+            "cached": 36592,
+            "output": 1112,
+            "nano": 19261200,
+            "uncached_nano": 88786000
+          },
+          "worker": {
+            "calls": 9,
+            "input": 32103,
+            "cached": 28928,
+            "output": 925,
+            "nano": 1118034,
+            "uncached_nano": 5370450
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "10a0759e2cbb9ada02035fb5ddc7134f72824367e8aac53e9c8d34d172c65858"
     },
     {
       "id": "teobench/T06",
       "group": "teobench",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 73.913,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 56405,
+          "cached": 54700,
+          "output": 908,
+          "nano": 17960000,
+          "uncached_nano": 121890000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 56405,
+            "cached": 54700,
+            "output": 908,
+            "nano": 17960000,
+            "uncached_nano": 121890000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "81819eb806720ab7b3e6071f9b3cc0dd683e9c02814bfc2b1c18416cc9b08f95"
     },
     {
       "id": "teobench/T06",
       "group": "teobench",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "local_filter",
+      "seconds": 98.381,
+      "telemetry": {
+        "total": {
+          "calls": 14,
+          "input": 64468,
+          "cached": 59445,
+          "output": 1893,
+          "nano": 13966554,
+          "uncached_nano": 69469750,
+          "errors": 1
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 28067,
+            "cached": 26677,
+            "output": 717,
+            "nano": 12617700,
+            "uncached_nano": 63304000,
+            "errors": 1
+          },
+          "worker": {
+            "calls": 10,
+            "input": 36401,
+            "cached": 32768,
+            "output": 1176,
+            "nano": 1348854,
+            "uncached_nano": 6165750
+          }
+        },
+        "missing": 1,
+        "complete": false
+      },
+      "artifact": true,
+      "protocol": false,
+      "guard": true,
+      "rc": 1,
+      "receipt_sha256": "b3304b8987cefbe78ac4e02c3057f769fd6d1ff806a67b4a0f3dd8f5a69a9d9e"
     },
     {
       "id": "teobench/E01",
@@ -4940,8 +5451,36 @@
       "id": "ChronoLedger/A2",
       "group": "ChronoLedger",
       "arm": "clean",
-      "state": "open",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 1178.749,
+      "telemetry": {
+        "total": {
+          "calls": 34,
+          "input": 1746767,
+          "cached": 1676539,
+          "output": 41733,
+          "nano": 725439900,
+          "uncached_nano": 3910864000
+        },
+        "roles": {
+          "parent": {
+            "calls": 34,
+            "input": 1746767,
+            "cached": 1676539,
+            "output": 41733,
+            "nano": 725439900,
+            "uncached_nano": 3910864000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "a92ba18996853a3cafea0776add9ee5f0ebe8c2c70b7bf8732aa648de08c91ef"
     },
     {
       "id": "ChronoLedger/A2",
@@ -4990,7 +5529,7 @@
       "id": "ChronoLedger/A3",
       "group": "ChronoLedger",
       "arm": "clean",
-      "state": "queued",
+      "state": "open",
       "reason": ""
     },
     {
@@ -5618,15 +6157,79 @@
       "id": "Longhaul/replica/1",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 263.22,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 104291,
+          "cached": 95515,
+          "output": 10407,
+          "nano": 131173500,
+          "uncached_nano": 312652000
+        },
+        "roles": {
+          "parent": {
+            "calls": 8,
+            "input": 104291,
+            "cached": 95515,
+            "output": 10407,
+            "nano": 131173500,
+            "uncached_nano": 312652000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "a57adf018b9308e7bb7635d3f59742c11b847886a50234d7dffb8401d796d0fe"
     },
     {
       "id": "Longhaul/replica/1",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "open",
-      "reason": ""
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 448.3021,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 49064,
+          "cached": 40748,
+          "output": 36611,
+          "nano": 35180214,
+          "uncached_nano": 91060550
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31495,
+            "cached": 28460,
+            "output": 369,
+            "nano": 12606000,
+            "uncached_nano": 66680000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 17569,
+            "cached": 12288,
+            "output": 36242,
+            "nano": 22574214,
+            "uncached_nano": 24380550
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "22316e8136c02f09cc575f1c4f363ed16bebffd7845d7cd485d90d84615f2b66"
     },
     {
       "id": "Longhaul/replica/2",
@@ -5914,7 +6517,7 @@
       "id": "Longhaul/night/1",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
+      "state": "open",
       "reason": ""
     },
     {
