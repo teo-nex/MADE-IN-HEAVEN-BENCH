@@ -100,7 +100,16 @@ def observed(r,a):
     passed=decision(data,ratings) if long else data['strict']
     artifact=all(data['marks'].values()) if long else all(data[k] for k in ('within','hidden','public','original_pass') if k in data)
     guard=any(c.get('guard') for c in traffic)
-    if passed and r['task']=='point-reader':passed=None
+    if passed and r['task']=='point-reader':
+        f=folder/'repo/FORMAT.md'
+        sha=hashlib.sha256(f.read_bytes()).hexdigest()
+        require(data['changed'].get('FORMAT.md')==sha,'changed description')
+        review=BASE/'reviews'/('point-reader-'+sha+'.json')
+        if review.is_file():
+            assessment=read(review)
+            require(type(assessment['accepted']) is bool and assessment['reason'].strip(),'review missing')
+            passed=assessment['accepted']
+        else:passed=None
     state='infra' if not valid else 'review' if passed is None else 'pass' if passed else 'fail'
     reason=''
     if state=='fail':
@@ -108,6 +117,7 @@ def observed(r,a):
         for f in folder.glob('install/runs/*/RESULT.json'):
             err=read(f).get('error')
             if isinstance(err,str) and err.replace('_','').isalnum() and len(err)<=50:reason=err
+    if state=='fail' and reason=='protocol' and any(c.get('exception') in ('TimeoutError','IncompleteRead') for c in traffic):reason='transport'
     if state=='fail' and guard:reason='local_filter'
     if state=='fail' and reason=='protocol' and a=='sky' and not any(c.get('role')=='worker' for c in traffic):reason='no_worker'
     if state=='review':reason='manual'
@@ -140,7 +150,13 @@ def summary(rows):
                    seconds=round(sum(x['seconds'] for x in sel),2) if role=='total' or a=='clean' else None))
     filtered={r['id'] for r in paired if r.get('guard')}
     subset=[r for r in paired if r['id'] not in filtered]
+    incomplete={r['id'] for r in paired if not r['telemetry']['complete']}
+    full=[r for r in paired if r['id'] not in incomplete]
+    clean_budget={a:sum(r['telemetry']['total'].get('nano',0) for r in full if r['arm']==a) for a in ARMS}
     return dict(pairs=len(paired)//2,matrix=matrix,costs=costs,counts=Counter(r['state'] for r in rows),
+                metered_pairs=len(full)//2,metered_nano=clean_budget,
+                metered_pass={a:sum(r['state']=='pass' for r in full if r['arm']==a) for a in ARMS},
+                failures={a:Counter(r.get('reason') or 'unknown' for r in paired if r['arm']==a and r['state']=='fail') for a in ARMS},
                 filtered=sorted(filtered),sensitivity={a:sum(r['state']=='pass' for r in subset if r['arm']==a) for a in ARMS},
                 artifacts={a:sum(bool(r.get('artifact')) for r in paired if r['arm']==a) for a in ARMS})
 def markdown(report,stamp,rows):
@@ -164,6 +180,12 @@ def markdown(report,stamp,rows):
     incomplete={r['arm']:r['missing'] for r in report['costs']}
     lines+=['',f"Попыток с неполным учётом у Solo {incomplete['clean']}, у Sky {incomplete['sky']}. В этом случае сумма охватывает только измеренные вызовы. API-эквивалент по зафиксированному сценарию цен. Секунды суммируют работу клиентов, параллельные запуски пересекаются.",'','## Все локальные позиции','', '| Задача | Codex Solo | Sky 5.0.10 |','|---|---|---|']
     def fmt(x):return x['state']+(' · '+x['reason'] if x['reason'] else '')+(f" · {x['seconds']:.1f}s" if 'seconds' in x else '')
+    full=report['metered_pairs'];nano=report['metered_nano'];ok=report['metered_pass']
+    lines[-4:-4]=[f"**Полная телеметрия с обеих сторон** · {full} пар. Solo — {ok['clean']}/{full}, ${nano['clean']/1e9:.4f}. Sky — {ok['sky']}/{full}, ${nano['sky']/1e9:.4f}. Включены все провалы этих пар.",'','## Причины незачёта на сопоставимых парах','']
+    for a in ARMS:
+        fail=report['failures'][a]
+        lines.insert(-4,'* '+LABELS[a]+' — '+(', '.join(f'{k} × {v}' for k,v in sorted(fail.items())) or 'нет'))
+    lines.insert(-4,'')
     for i in range(0,len(rows),2):
         a,b=rows[i:i+2]
         if a['state']!='blocked':lines.append(f"| {a['id']} | {fmt(a)} | {fmt(b)} |")
