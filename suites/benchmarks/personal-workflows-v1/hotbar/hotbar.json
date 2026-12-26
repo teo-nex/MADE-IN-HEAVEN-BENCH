@@ -1,0 +1,28 @@
+{
+  "theme": "ink",
+  "buttons": [
+    {
+      "id": "notes",
+      "title": "\u041c\u043e\u0438 \u0437\u0430\u043c\u0435\u0442\u043a\u0438",
+      "argv": [
+        "notes",
+        "--local"
+      ]
+    },
+    {
+      "id": "studio",
+      "title": "\u041c\u043e\u044f \u0441\u0442\u0443\u0434\u0438\u044f",
+      "argv": [
+        "old"
+      ],
+      "color": "amber"
+    },
+    {
+      "id": "clock",
+      "title": "\u0427\u0430\u0441\u044b",
+      "argv": [
+        "clock"
+      ]
+    }
+  ]
+}

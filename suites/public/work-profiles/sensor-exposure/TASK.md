@@ -1,0 +1,2 @@
+Calculate each station’s time-weighted temperature over minutes [120,480) of day 0. A reading holds until the next sample. At the same station and minute keep the greatest sequence number. Emit mean in thousandths of a degree Celsius rounded half up. Deliver result.json as a JSON object mapping every station name to an integer. The CSV is the source of truth.
+The public check command is python3 -B check.py.

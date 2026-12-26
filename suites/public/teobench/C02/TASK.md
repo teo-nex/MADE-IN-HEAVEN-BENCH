@@ -1,0 +1,3 @@
+# First-wins deduplication
+
+Write Python 3 function solve(data). Return only its source code, no markdown or explanation. No imports, I/O, reflection, or access to underscore-prefixed attributes. Standard pure builtins and ordinary list/dict/string methods are available. data is a list of records {id:integer,value:JSON}. Keep the FIRST record for each id, even if its value is null or zero. Return retained records sorted by ascending id. Empty returns []. Example input=[{"id":2,"value":""},{"id":0,"value":""},{"id":1,"value":"x"},{"id":2,"value":""},{"id":4,"value":""},{"id":5,"value":null},{"id":5,"value":[1,2]}]; output=[{"id":0,"value":""},{"id":1,"value":"x"},{"id":2,"value":""},{"id":4,"value":""},{"id":5,"value":null}]

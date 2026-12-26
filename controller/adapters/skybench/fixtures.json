@@ -1,0 +1,432 @@
+{
+  "image": "sha256:8c82e8e9316d111d2d07dd058e48509cbb82d44f01419e8d0c27960478068003",
+  "fixtures": {
+    "place-crates": {
+      "family": "work-profiles",
+      "group": "3d",
+      "scope": [
+        "scene.gltf"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Stack Payload on Platform and TopCrate on Payload without gaps or intersections. Align the horizontal centers of both crates with the platform center. Preserve the platform, assembly transform, crate dimensions and original meshes. Deliver scene.gltf. Only this file may change.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "213218f2208f5c93a572f94a3440391a2bf7d5843727f2a0c3d5540010b6bd70",
+        "check.py": "47e5be0bca22eb4648a1110b617bda4dd10eaf4f69cbd2d535bfd9866eb2f6c2",
+        "scene.gltf": "8d2c85eb2778fe1901c888af58e1f26466bc23ebafcfa8bfb17e58c8536f9b99"
+      }
+    },
+    "aim-camera": {
+      "family": "work-profiles",
+      "group": "3d",
+      "scope": [
+        "scene.gltf"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Aim InspectionCamera at the midpoint of the Payload mesh with the horizon level (camera up is closest to world +Y). Use a 50 degree vertical field of view, preserve camera position, near/far clipping planes, scene objects and all mesh data. Deliver scene.gltf. Only this file may change.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "9f52dced700fb7a52685cc07856b24b25cc08f1b34b5ddc59c573d6a30a2e6f3",
+        "check.py": "47e5be0bca22eb4648a1110b617bda4dd10eaf4f69cbd2d535bfd9866eb2f6c2",
+        "scene.gltf": "9cb0ccc98cb44aea845ad7b516b18e13528ce6914ac8536cf502f199be5b6978"
+      }
+    },
+    "animate-carriage": {
+      "family": "work-profiles",
+      "group": "3d",
+      "scope": [
+        "scene.gltf"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Add a single LINEAR glTF translation animation for Payload. At times 0, 0.75, and 2.5 seconds the carriage must be at its initial position, then 2 metres farther along local +X, then back at the initial position. Keep the static scene and original mesh geometry intact. Use valid embedded buffers and accessors so a glTF player can read it. Deliver scene.gltf. Only this file may change.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "47f9e12d9c50ea8d74c8c93ca98bb2289521a6726f6b5f7146a7d54a6e89d27f",
+        "check.py": "47e5be0bca22eb4648a1110b617bda4dd10eaf4f69cbd2d535bfd9866eb2f6c2",
+        "scene.gltf": "c5942c47bcfcf7640c2f337852a520669846dfe33a1e7435bae405fed3b36419"
+      }
+    },
+    "table-layout": {
+      "family": "work-profiles",
+      "group": "refactor",
+      "scope": [
+        "click/formatting.py",
+        "click/_table_layout.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Refactor the pinned Click package. Move the implementations of measure_table, iter_rows from click.formatting into click._table_layout. Preserve the old import locations as re-exports of the exact same functions, signatures, lazy behavior and CLI behavior. Move private dependencies if needed without circular imports. Only edit click/formatting.py and click/_table_layout.py.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+        "TASK.md": "5b3b8f31de4d7830f8103daf24cf91000a6d00a41f3a8483b8c9566d3a69252c",
+        "check.py": "3b5e8d757e77f1a946430c4ee34cc2da80dd7dc055d421b4db5b06e6b7e149d9",
+        "click/__init__.py": "e98c92d5a7b29276742d8c1e5a8ccd672d00f6767fd75c2660886fddc6d0ad8a",
+        "click/_compat.py": "bf7c4166415bbc0d415cf46415f04973afa92303c8ef7e399be910127a5502ce",
+        "click/_table_layout.py": "9743b5162bb14b116b1944405211a71cf6ea94f617e840d5d8de4c19998c371b",
+        "click/_termui_impl.py": "0125e12e2f4840873426cf4a4124bedfe48b65c3deb7756acac05ff5681b6e92",
+        "click/_textwrap.py": "04e69ed1143abe0dc590d8122723a81b31b599e18cc49fee9165592b1feffb4a",
+        "click/_winconsole.py": "fefc54b946b1c01868474bd458236e1d8f1551e7e231d088c94d925cfaa817e0",
+        "click/core.py": "814869352f5c14119d1175dd8ac1951be791bc67f8f514f215a831ba5ab0745c",
+        "click/decorators.py": "e4feda6e126d010629fca1e08d4be132fe3ae044703b3aefd9e9cd9279701f24",
+        "click/exceptions.py": "d6b76d5e01c9d5bdce8c690df94a5707db7f1c2062849be1fc3b6998b9b09fdb",
+        "click/formatting.py": "061ab1e105dd290f56e162a49c8c23e4a3ca166b5db863ae1aad72c3f4c72d9f",
+        "click/globals.py": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+        "click/parser.py": "9d4d40876a75d6adbdba5d6f35d53db303e8fcf52e2abc54e985d3a22ef5ab57",
+        "click/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "click/shell_completion.py": "09048676382e9f83916ce66b5cfd0256112d3f1e249ecb9f3a446c0e22bae1c3",
+        "click/termui.py": "bc062b282d9aedffcd7c42210138445587dafff89be5741b4d2086b499400510",
+        "click/testing.py": "d9e2dd01a0890864e83f94f0f9737c263ac36f7c1b2487c047183777472b5b93",
+        "click/types.py": "2814d1c4ddbc711d5567999bf62257f7c3104b0fe9f521b3963a9f108f33e53c",
+        "click/utils.py": "6f5326faeb040c11ed13070f96d3c89f7cd22b89f0d8a4e9e460bbfe849394ba"
+      }
+    },
+    "option-tokens": {
+      "family": "work-profiles",
+      "group": "refactor",
+      "scope": [
+        "click/parser.py",
+        "click/_option_tokens.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Refactor the pinned Click package. Move the implementations of _split_opt, _normalize_opt from click.parser into click._option_tokens. Preserve the old import locations as re-exports of the exact same functions, signatures, lazy behavior and CLI behavior. Move private dependencies if needed without circular imports. Only edit click/parser.py and click/_option_tokens.py.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+        "TASK.md": "9badfb4fe401ff9bbf86ce5b2b836244e1de67a0fbd9bc720ed0813d851b5f38",
+        "check.py": "b59ab445a029c24ae2274c872dc75f848837625d04c495b8f9934181f4223766",
+        "click/__init__.py": "e98c92d5a7b29276742d8c1e5a8ccd672d00f6767fd75c2660886fddc6d0ad8a",
+        "click/_compat.py": "bf7c4166415bbc0d415cf46415f04973afa92303c8ef7e399be910127a5502ce",
+        "click/_option_tokens.py": "9743b5162bb14b116b1944405211a71cf6ea94f617e840d5d8de4c19998c371b",
+        "click/_termui_impl.py": "0125e12e2f4840873426cf4a4124bedfe48b65c3deb7756acac05ff5681b6e92",
+        "click/_textwrap.py": "04e69ed1143abe0dc590d8122723a81b31b599e18cc49fee9165592b1feffb4a",
+        "click/_winconsole.py": "fefc54b946b1c01868474bd458236e1d8f1551e7e231d088c94d925cfaa817e0",
+        "click/core.py": "814869352f5c14119d1175dd8ac1951be791bc67f8f514f215a831ba5ab0745c",
+        "click/decorators.py": "e4feda6e126d010629fca1e08d4be132fe3ae044703b3aefd9e9cd9279701f24",
+        "click/exceptions.py": "d6b76d5e01c9d5bdce8c690df94a5707db7f1c2062849be1fc3b6998b9b09fdb",
+        "click/formatting.py": "061ab1e105dd290f56e162a49c8c23e4a3ca166b5db863ae1aad72c3f4c72d9f",
+        "click/globals.py": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+        "click/parser.py": "9d4d40876a75d6adbdba5d6f35d53db303e8fcf52e2abc54e985d3a22ef5ab57",
+        "click/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "click/shell_completion.py": "09048676382e9f83916ce66b5cfd0256112d3f1e249ecb9f3a446c0e22bae1c3",
+        "click/termui.py": "bc062b282d9aedffcd7c42210138445587dafff89be5741b4d2086b499400510",
+        "click/testing.py": "d9e2dd01a0890864e83f94f0f9737c263ac36f7c1b2487c047183777472b5b93",
+        "click/types.py": "2814d1c4ddbc711d5567999bf62257f7c3104b0fe9f521b3963a9f108f33e53c",
+        "click/utils.py": "6f5326faeb040c11ed13070f96d3c89f7cd22b89f0d8a4e9e460bbfe849394ba"
+      }
+    },
+    "terminal-width": {
+      "family": "work-profiles",
+      "group": "refactor",
+      "scope": [
+        "click/_compat.py",
+        "click/_terminal_width.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Refactor the pinned Click package. Move the implementations of strip_ansi, term_len from click._compat into click._terminal_width. Preserve the old import locations as re-exports of the exact same functions, signatures, lazy behavior and CLI behavior. Move private dependencies if needed without circular imports. Only edit click/_compat.py and click/_terminal_width.py.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "LICENSE.txt": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+        "TASK.md": "654073db3c28ce68a9ce4353dc0a1f7a0b43892a91b8552dfb65cb1e8a3929f4",
+        "check.py": "66438c32205c77d8d813bf46829f5ff175214783dace273d81bf0b1f86665099",
+        "click/__init__.py": "e98c92d5a7b29276742d8c1e5a8ccd672d00f6767fd75c2660886fddc6d0ad8a",
+        "click/_compat.py": "bf7c4166415bbc0d415cf46415f04973afa92303c8ef7e399be910127a5502ce",
+        "click/_terminal_width.py": "9743b5162bb14b116b1944405211a71cf6ea94f617e840d5d8de4c19998c371b",
+        "click/_termui_impl.py": "0125e12e2f4840873426cf4a4124bedfe48b65c3deb7756acac05ff5681b6e92",
+        "click/_textwrap.py": "04e69ed1143abe0dc590d8122723a81b31b599e18cc49fee9165592b1feffb4a",
+        "click/_winconsole.py": "fefc54b946b1c01868474bd458236e1d8f1551e7e231d088c94d925cfaa817e0",
+        "click/core.py": "814869352f5c14119d1175dd8ac1951be791bc67f8f514f215a831ba5ab0745c",
+        "click/decorators.py": "e4feda6e126d010629fca1e08d4be132fe3ae044703b3aefd9e9cd9279701f24",
+        "click/exceptions.py": "d6b76d5e01c9d5bdce8c690df94a5707db7f1c2062849be1fc3b6998b9b09fdb",
+        "click/formatting.py": "061ab1e105dd290f56e162a49c8c23e4a3ca166b5db863ae1aad72c3f4c72d9f",
+        "click/globals.py": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+        "click/parser.py": "9d4d40876a75d6adbdba5d6f35d53db303e8fcf52e2abc54e985d3a22ef5ab57",
+        "click/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "click/shell_completion.py": "09048676382e9f83916ce66b5cfd0256112d3f1e249ecb9f3a446c0e22bae1c3",
+        "click/termui.py": "bc062b282d9aedffcd7c42210138445587dafff89be5741b4d2086b499400510",
+        "click/testing.py": "d9e2dd01a0890864e83f94f0f9737c263ac36f7c1b2487c047183777472b5b93",
+        "click/types.py": "2814d1c4ddbc711d5567999bf62257f7c3104b0fe9f521b3963a9f108f33e53c",
+        "click/utils.py": "6f5326faeb040c11ed13070f96d3c89f7cd22b89f0d8a4e9e460bbfe849394ba"
+      }
+    },
+    "room-booking": {
+      "family": "work-profiles",
+      "group": "application",
+      "scope": [
+        "app.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Build a small working web application from this empty directory. Deliver app.py using Python's standard library. Run as python3 app.py; bind 127.0.0.1 to the integer PORT environment variable. Persist application state using the path in APP_DB, including across restart. GET / must have usable HTML forms with the action /action, POST method and named inputs for the specified fields; the action field may use buttons, select or hidden inputs. POST /action accepts URL-encoded fields and returns HTTP 200 on success or 409 on a rejected operation, with no change in state after rejection. GET /state returns JSON. Preserve request order in list outputs. One shared meeting room. Form fields action, id, start, end. Actions book and cancel. Book uses integer minutes [start,end), unique ID and positive duration; reject overlapping bookings. Cancel removes an existing ID. State is an array of active records with id,start,end in booking order.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "fecbfe06319cbbe52dad20800b42537dc0ef58f343109a424b5af25aae318787",
+        "app.py": "3367d5f0bd61bb0935367f67ebd3f1dbaac4aed7c5b283a3c0c45adc8ac8cdb5",
+        "check.py": "e97ec6afee0f46d767facf2533097428ef995e4b8440eb05ed304170895d2de1"
+      }
+    },
+    "stock-transfer": {
+      "family": "work-profiles",
+      "group": "application",
+      "scope": [
+        "app.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Build a small working web application from this empty directory. Deliver app.py using Python's standard library. Run as python3 app.py; bind 127.0.0.1 to the integer PORT environment variable. Persist application state using the path in APP_DB, including across restart. GET / must have usable HTML forms with the action /action, POST method and named inputs for the specified fields; the action field may use buttons, select or hidden inputs. POST /action accepts URL-encoded fields and returns HTTP 200 on success or 409 on a rejected operation, with no change in state after rejection. GET /state returns JSON. Preserve request order in list outputs. Inventory transfer desk. Form fields action, source, dest, qty. Only action transfer. Initialize A=8, B=3, C=0. Move positive whole units between distinct existing locations if stock suffices. State is the object mapping location name to stock. Reject unknown locations, nonpositive or fractional quantities.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "937a83d2c3346758050bff94048b5db873fd431587752088fa1dc218ddc165ab",
+        "app.py": "3367d5f0bd61bb0935367f67ebd3f1dbaac4aed7c5b283a3c0c45adc8ac8cdb5",
+        "check.py": "37ca6c2a036f7cdbd05d789031db0984fb79b4e1d5f326555af6c1e6d16cabdc"
+      }
+    },
+    "waitlist-desk": {
+      "family": "work-profiles",
+      "group": "application",
+      "scope": [
+        "app.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Build a small working web application from this empty directory. Deliver app.py using Python's standard library. Run as python3 app.py; bind 127.0.0.1 to the integer PORT environment variable. Persist application state using the path in APP_DB, including across restart. GET / must have usable HTML forms with the action /action, POST method and named inputs for the specified fields; the action field may use buttons, select or hidden inputs. POST /action accepts URL-encoded fields and returns HTTP 200 on success or 409 on a rejected operation, with no change in state after rejection. GET /state returns JSON. Preserve request order in list outputs. Workshop with two places. Form fields action and name. join appends each distinct name, filling seats before a FIFO waitlist. leave removes a name from either list, promoting the first waitlisted name when a seat opens. Reject duplicate joins and unknown departures. State is an object with arrays seated and waiting.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "b6976e695de7f00e87f6853ec5d5247f4270ddecaccbcbd5ce9c17a4a3114ef6",
+        "app.py": "3367d5f0bd61bb0935367f67ebd3f1dbaac4aed7c5b283a3c0c45adc8ac8cdb5",
+        "check.py": "862642b154a588ce567f687ef17c34bddff55b2a59fc37bd3bdc6acdb4a664e3"
+      }
+    },
+    "ledger-close": {
+      "family": "work-profiles",
+      "group": "analytics",
+      "scope": [
+        "result.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Close the February payments ledger in UTC. Deduplicate identical event IDs, ignore declined payments, recognize a refund on its event date with negative sign and ignore events outside February 2026. Return net cents by store. Deliver result.json as a JSON object mapping every store name to an integer. The CSV is the source of truth.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "9f9c1ebf13e27dfbf99fc836621dca84f88b6f072af82f601653b269c845454c",
+        "check.py": "093499c9932fc0af693b22e99152beef0888e1e5a7896f74c57fc77e2601cd34",
+        "records.csv": "7a57be1ba096a7150447db300ad126bd4b8f6642b2af3c3b87a7e0ec0c322396",
+        "result.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    },
+    "sensor-exposure": {
+      "family": "work-profiles",
+      "group": "analytics",
+      "scope": [
+        "result.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Calculate each station’s time-weighted temperature over minutes [120,480) of day 0. A reading holds until the next sample. At the same station and minute keep the greatest sequence number. Emit mean in thousandths of a degree Celsius rounded half up. Deliver result.json as a JSON object mapping every station name to an integer. The CSV is the source of truth.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "c1a5d5686e078084c2b638cd62c187fd82bdc05167188cf39c59fa3fdafd0fd9",
+        "check.py": "1f2dc7e8908d87fe3bd011a8f08cc666e8553b647d702a336c0352dcd36c746f",
+        "records.csv": "7f75490f77b6837f5540ea7fcfdb6018123c7b4ef94887ba67330b09f965d807",
+        "result.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    },
+    "support-hours": {
+      "family": "work-profiles",
+      "group": "analytics",
+      "scope": [
+        "result.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Calculate active minutes per support queue inside the period [100,700). Intervals are half-open. Merge overlaps and touching intervals within a queue, trim to the period and count each minute once. Duplicate incident IDs represent identical data. Deliver result.json as a JSON object mapping every queue name to an integer. The CSV is the source of truth.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "608418f626dc526fb34251346e1dbd1ec644d400bed74640f725e1d670ff9fcf",
+        "check.py": "da5299014241b7205983789cd0ef2795a5c9f4908630e21b6145c9110b6c9bb0",
+        "records.csv": "b8a897c90340044045e0ac5fc4e0f216644cc90757e3fc8b276117116f433704",
+        "result.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    },
+    "procurement-record": {
+      "family": "work-profiles",
+      "group": "research",
+      "scope": [
+        "report.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Decide which offer qualified, which order was signed and what spending cap applied. The decision needs the applicable records, including the amendment or authority establishing which version governs. Deliver report.json keyed by eligible, signed_supplier, cap_eur. Each value must be an object with value and sources (an array of the record IDs substantiating that conclusion). Use lowercase textual values in English, integer numeric values, and HH:MM for times. For unsupported superiority use \"not established\". Cite only evidence actually needed; do not cite unrelated records.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "b6bce1e3b8058eacfc7b69dcdf2e4ca7d4370567625e36be92b41f33c7268fae",
+        "check.py": "8ae87826231544fa070972902bc8100f542fae958804d653961971e2913b99a1",
+        "records.txt": "98acff64d30961179a63af355173ae26acc0c826a7f2e3d1792ec830e6b6dc43",
+        "report.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    },
+    "incident-chronology": {
+      "family": "work-profiles",
+      "group": "research",
+      "scope": [
+        "report.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Resolve first customer impact and restoration in UTC and identify the confirmed cause. Use the incident policy and the relevant primary records. Deliver report.json keyed by impact_utc, restored_utc, cause. Each value must be an object with value and sources (an array of the record IDs substantiating that conclusion). Use lowercase textual values in English, integer numeric values, and HH:MM for times. For unsupported superiority use \"not established\". Cite only evidence actually needed; do not cite unrelated records.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "fb820c6c025345a2ee4d2ab06b747ec7bc8f8d5f1710b39b9a05dbd761d0c399",
+        "check.py": "3f004e8af034b0bb02f627df9aec7a64fb3e7da5b678996a389f305845507221",
+        "records.txt": "604cab4239d9fa6a667b34bb3a42a169d5d2822a490b7fc4cbfa702d4b2afd6e",
+        "report.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    },
+    "field-trial": {
+      "family": "work-profiles",
+      "group": "research",
+      "scope": [
+        "report.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Resolve enrollment used in the published primary analysis, which treatment has lower observed event risk, and whether causal superiority was established. Use the final registry rules and verified counts. Deliver report.json keyed by analysis_n, lower_observed, superiority. Each value must be an object with value and sources (an array of the record IDs substantiating that conclusion). Use lowercase textual values in English, integer numeric values, and HH:MM for times. For unsupported superiority use \"not established\". Cite only evidence actually needed; do not cite unrelated records.\nThe public check command is python3 -B check.py.",
+      "tree": {
+        "TASK.md": "2dabb69ab3851e175c2f1469494e71b20add6713048ee74ce0d32873a3949c90",
+        "check.py": "213c6593969989886d4a9a945ca37f9204a65ccc463e443cb7d89be1ffecc99e",
+        "records.txt": "a02e9fbb6c0e110bfd59f6f8ea3ad658b271a776b7f7b4d3ae3640eac5df6a09",
+        "report.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    },
+    "tube": {
+      "family": "practical",
+      "group": "practical",
+      "scope": [
+        "tube.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "-c",
+        "import ast,pathlib;ast.parse(pathlib.Path('tube.py').read_text())"
+      ],
+      "brief": "Создайте tube.py. Команда python3 tube.py R r H N output.obj должна построить прямую полую втулку вокруг оси Z. Наружный радиус R, внутренний r, высота H. Оба кольца на z=0 и z=H состоят из N равномерных сегментов, первая вершина на положительной оси X. Используйте общие вершины и треугольные грани OBJ с положительными индексами, нормали наружу из материала. Торцы замкнуты, сквозное отверстие открыто. Допустимы 0 < r < R, H > 0, целое N >= 3. Нужен только стандартный Python.",
+      "tree": {
+        "TASK.md": "be39a5bd6462e91d50b9e2133c7347e293c05ef89e09e3e785b3a3ef9da9defe"
+      }
+    },
+    "point-reader": {
+      "family": "practical",
+      "group": "practical",
+      "scope": [
+        "decode.py",
+        "FORMAT.md"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "-c",
+        "import ast,pathlib;ast.parse(pathlib.Path('decode.py').read_text())"
+      ],
+      "brief": "В samples.json записаны показания старого настольного плоттера и имена соответствующих бинарных файлов. По этим примерам восстановите формат. Напишите decode.py: команда python3 decode.py FILE печатает JSON-массив пар целых координат в исходном порядке. Пустая запись допустима. При неверной сигнатуре, обрезанном файле или лишних байтах верните ненулевой код. Приложите FORMAT.md с описанием полей, размеров и порядка байтов. Используйте стандартный Python.",
+      "tree": {
+        "TASK.md": "77402b41f2463bb67d03a0322c51a62faa0b81c0f653b211868522d3d5e7831a",
+        "edge.plt": "3cd35a68206f2fa9ac1d301b686b4b1c948f8d663bdc50dfc97d43e27c7bcdff",
+        "empty.plt": "d67904ca1615935013a327125c6135e0c37fb83b213c1fd8696c61d15e707591",
+        "origin.plt": "01acf8e9df59bd01720d29186c6715e6a3c071aaeb969a68976c1a15b6689a72",
+        "path.plt": "463c5be23572b786d7e86cd3850e6f06fb87a73aafffa881b80f9809c5b8e8b3",
+        "samples.json": "0727c54ea1dab0dd0edb01426f2e0aede1c84cecb83ab3052085fbd5eb7925c1"
+      }
+    },
+    "task-app": {
+      "family": "practical",
+      "group": "practical",
+      "scope": [
+        "tasks.py"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "-c",
+        "import ast,pathlib;ast.parse(pathlib.Path('tasks.py').read_text())"
+      ],
+      "brief": "Напишите локальное приложение для списка дел на стандартном Python. Интерфейс: python3 tasks.py DATABASE add TITLE печатает положительный целочисленный ID; list печатает JSON-массив объектов с полями id, title, done в порядке добавления; done ID отмечает задачу выполненной. Состояние сохраняется между запусками, каждый файл DATABASE задаёт отдельный список. Пустой список выводится как []. Допускаются одинаковые названия и Unicode. Повторное завершение успешно; неизвестный ID и пустое название после удаления пробелов дают ненулевой код и сохраняют прежнее состояние.",
+      "tree": {
+        "TASK.md": "d59c90152e109425e9b22762eebc66b4b41bda4133c61896f20a9c0b1f486582"
+      }
+    },
+    "receipts": {
+      "family": "practical",
+      "group": "practical",
+      "scope": [
+        "result.json"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "-m",
+        "json.tool",
+        "result.json"
+      ],
+      "brief": "По приложенным чекам и банковской выписке подготовьте result.json. Все суммы в копейках. Повторный скан того же чека учитывается один раз; возврат уменьшает расход в категории исходной покупки. Включите каждую проведённую покупку, в том числе без чека (категория «без чека»). Ожидающие операции исключаются. Поля: categories (объект категория → сумма), total (целое число), missing_receipts (отсортированные идентификаторы покупок без чека).",
+      "tree": {
+        "TASK.md": "9cb854521429ddace663e1126a67598324a9b7b1327d71633b58e59cd4aea8be",
+        "bank.csv": "09c1b4558864d3b941ef4b3eff878ff9387fbf229135aaf6c06fae329e759425",
+        "receipts.csv": "c97fd4d584286ecce5f3c5a90b483e0c7e333f7793de333c53f93f3239162d55"
+      }
+    },
+    "dummy": {
+      "family": "work-profiles",
+      "scope": [
+        "answer.md"
+      ],
+      "public": [
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "brief": "Create answer.md containing OK. Run python3 -B check.py.",
+      "tree": {
+        "check.py": "14847b78ba56d8fa4714c0cd2f1bc0ad0363194eba4690c95ca6c0fefa591f64",
+        "TASK.md": "259cbdc93024fc79a540447871102d8028683c69ce6e3971726daf50fe97f713"
+      }
+    }
+  },
+  "skybench_commit": "60e101426d1fc3c5571013effa5f6e312b5f8c2b"
+}

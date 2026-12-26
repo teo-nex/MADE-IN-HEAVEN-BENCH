@@ -1,0 +1,15 @@
+R01 Chat room 08:15 UTC. An engineer suspected a DNS problem on a staging tenant.
+
+R02 Incident policy: production impact starts at first failed real customer request, not the alert or a synthetic probe. Collector clocks below use UTC.
+
+R03 Public status line: investigating since 08:29 UTC. No earlier telemetry was linked.
+
+R04 Signed gateway extract: 08:17 synthetic failure; 08:23 first failed real order; 08:29 page.
+
+R05 Restoration rule: recovery is the time of the second consecutive successful production probe after the fix.
+
+R06 Worker trace shows the queue lease expired during renewal; DNS calls and DB writes succeeded.
+
+R07 Signed probe log UTC: 08:58 OK, 09:00 fail, 09:10 OK, 09:12 OK.
+
+R08 Final incident review accepts the worker-trace explanation; earlier DNS and database suspicions are withdrawn.

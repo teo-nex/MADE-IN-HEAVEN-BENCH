@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+*.log
+*.part
+/round*/
+/runs/
+/artifacts/
+**/calls.jsonl
+**/forward.jsonl
+**/slots/
+**/home/
+**/profile/
+**/install/

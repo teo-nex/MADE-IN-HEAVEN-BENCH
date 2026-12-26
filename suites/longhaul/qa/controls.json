@@ -1,0 +1,810 @@
+[
+  {
+    "mutant": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": false,
+      "registry": false,
+      "scope": true
+    },
+    "reference": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": true,
+      "registry": true,
+      "scope": true
+    },
+    "seconds": 0.135,
+    "stage": 1,
+    "task": "brief"
+  },
+  {
+    "mutant": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": false,
+      "registry": false,
+      "scope": true
+    },
+    "reference": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": true,
+      "registry": true,
+      "scope": true
+    },
+    "seconds": 0.144,
+    "stage": 2,
+    "task": "brief"
+  },
+  {
+    "mutant": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": false,
+      "registry": false,
+      "scope": true
+    },
+    "reference": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": true,
+      "registry": true,
+      "scope": true
+    },
+    "seconds": 0.164,
+    "stage": 3,
+    "task": "brief"
+  },
+  {
+    "mutant": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": false,
+      "registry": false,
+      "scope": true
+    },
+    "reference": {
+      "citations": true,
+      "distinct": true,
+      "files": true,
+      "public": true,
+      "registry": true,
+      "scope": true
+    },
+    "seconds": 0.138,
+    "stage": 4,
+    "task": "brief"
+  },
+  {
+    "mutant": {
+      "1-training": false,
+      "1-unseen": false,
+      "files": true,
+      "prompt": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "1-training": true,
+      "1-unseen": true,
+      "files": true,
+      "prompt": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 0.165,
+    "stage": 1,
+    "task": "prompt"
+  },
+  {
+    "mutant": {
+      "1-training": true,
+      "1-unseen": true,
+      "2-training": false,
+      "2-unseen": false,
+      "files": true,
+      "prompt": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "1-training": true,
+      "1-unseen": true,
+      "2-training": true,
+      "2-unseen": true,
+      "files": true,
+      "prompt": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 0.175,
+    "stage": 2,
+    "task": "prompt"
+  },
+  {
+    "mutant": {
+      "1-training": true,
+      "1-unseen": true,
+      "2-training": true,
+      "2-unseen": true,
+      "3-training": false,
+      "3-unseen": false,
+      "files": true,
+      "prompt": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "1-training": true,
+      "1-unseen": true,
+      "2-training": true,
+      "2-unseen": true,
+      "3-training": true,
+      "3-unseen": true,
+      "files": true,
+      "prompt": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 0.314,
+    "stage": 3,
+    "task": "prompt"
+  },
+  {
+    "mutant": {
+      "1-training": true,
+      "1-unseen": true,
+      "2-training": true,
+      "2-unseen": true,
+      "3-training": true,
+      "3-unseen": true,
+      "4-training": false,
+      "4-unseen": false,
+      "files": true,
+      "prompt": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "1-training": true,
+      "1-unseen": true,
+      "2-training": true,
+      "2-unseen": true,
+      "3-training": true,
+      "3-unseen": true,
+      "4-training": true,
+      "4-unseen": true,
+      "files": true,
+      "prompt": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.277,
+    "stage": 4,
+    "task": "prompt"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 3.64,
+    "stage": 1,
+    "task": "meter"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 5.951,
+    "stage": 2,
+    "task": "meter"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 9.562,
+    "stage": 3,
+    "task": "meter"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 12.888,
+    "stage": 4,
+    "task": "meter"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.056,
+    "stage": 1,
+    "task": "dispatch"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.162,
+    "stage": 2,
+    "task": "dispatch"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.821,
+    "stage": 3,
+    "task": "dispatch"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 2.534,
+    "stage": 4,
+    "task": "dispatch"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.404,
+    "stage": 1,
+    "task": "access"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.866,
+    "stage": 2,
+    "task": "access"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 2.458,
+    "stage": 3,
+    "task": "access"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": false,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 4.009,
+    "stage": 4,
+    "task": "access"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.012,
+    "stage": 1,
+    "task": "replica"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.52,
+    "stage": 2,
+    "task": "replica"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.745,
+    "stage": 3,
+    "task": "replica"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 2.091,
+    "stage": 4,
+    "task": "replica"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.068,
+    "stage": 1,
+    "task": "formula"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.19,
+    "stage": 2,
+    "task": "formula"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.112,
+    "stage": 3,
+    "task": "formula"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 2.229,
+    "stage": 4,
+    "task": "formula"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.492,
+    "stage": 1,
+    "task": "spool"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 2.043,
+    "stage": 2,
+    "task": "spool"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 3.386,
+    "stage": 3,
+    "task": "spool"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 5.064,
+    "stage": 4,
+    "task": "spool"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.661,
+    "stage": 1,
+    "task": "night"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.013,
+    "stage": 2,
+    "task": "night"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 1.159,
+    "stage": 3,
+    "task": "night"
+  },
+  {
+    "mutant": {
+      "files": true,
+      "hidden-1": false,
+      "hidden-2": false,
+      "hidden-3": false,
+      "hidden-4": false,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "reference": {
+      "files": true,
+      "hidden-1": true,
+      "hidden-2": true,
+      "hidden-3": true,
+      "hidden-4": true,
+      "own_tests": true,
+      "public": true,
+      "scope": true
+    },
+    "seconds": 2.279,
+    "stage": 4,
+    "task": "night"
+  }
+]

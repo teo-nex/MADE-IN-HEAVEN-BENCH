@@ -1,0 +1,2 @@
+Add a single LINEAR glTF translation animation for Payload. At times 0, 0.75, and 2.5 seconds the carriage must be at its initial position, then 2 metres farther along local +X, then back at the initial position. Keep the static scene and original mesh geometry intact. Use valid embedded buffers and accessors so a glTF player can read it. Deliver scene.gltf. Only this file may change.
+The public check command is python3 -B check.py.

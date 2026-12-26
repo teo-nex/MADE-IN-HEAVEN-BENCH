@@ -1,0 +1,37 @@
+{
+  "files": {
+    "ACCESS.md": "72c54afcf31a5930071acf5d7ad2fc0f64231f20d054fcb992525bd437454c56",
+    "DISPATCH.md": "47a2f8d307f06e180c257aa6c99ac216c2245e9e5c4464469c7d159768eee8cd",
+    "FORMULA.md": "70ee2c94bfcbf2f29c5d88217a94c01c6138ce6ce00f1da930ca1aceaa4c9d20",
+    "NOTES.md": "f16d05ec6b29248d2c61adb1e9263f78e4f7bace1b955014a2d17872cfe4064d",
+    "REPLICA.md": "794f43c67fc603bdfde674cfeceaf1ff8d9936285fb3acd4637fe42f28e09c64",
+    "TASK.md": "fa322d8ca68c1c50d828e928a670e85e6aaefcc4108061c7f710435ac8425b9f",
+    "archive.py": "107b31b6135279f13a55637d8df0fb45e89482f47ca4d57f6ca51b564b4d4439",
+    "check.py": "059115b1f1f77e97330d7210a701a6a0b2723b5bb57b506bda389312b284056b",
+    "dispatch.py": "a131fc4ff6b4e018503e7a75b4e12523fe098458b9488916bd7a6ad8205ed21f",
+    "driver.py": "b5872a3f83d3fdf077a91e2df707a113fa4e249e95042d5d06d84ac2028e2255",
+    "engine.py": "245f2b27b2324f3733df0731e5b5d5d6e50a046b7baa5c6cfd385673a17e00e6",
+    "examples.json": "74d05a70f31dda0f9e58ffb7997c925078eb6488723d330f64e01cecd2b1ab36",
+    "formula.py": "90cde646ae9e6c800eab692445cef3030942e1420cdc7f6943aab9a6babe27ab",
+    "helper.py": "087135b4f62a324af9ac3c4c6a6110f90a4d1a525b7b2bd007073d441fe1a908",
+    "main.py": "0b38a01f3e15bb8c802c6929fee8a1f3ca0e81609faa3983b7554c3acf113c93",
+    "replica.py": "07c57aff566c157f06c3e396582b7e69c7106b23c310409f7679bfa8f840be48",
+    "report.sql": "5413930023cbc2d0aa507312984d573b38dfab01e03cd750bbf667878938f317",
+    "test_local.py": "e250660e1da089b037e60a96c29fdbababdc332f2a97228ea1256df8436bfbc8"
+  },
+  "holdout": [
+    847221,
+    37
+  ],
+  "marks": {
+    "files": true,
+    "hidden-1": true,
+    "hidden-2": true,
+    "hidden-3": true,
+    "hidden-4": true,
+    "own_tests": true,
+    "public": true,
+    "scope": true
+  },
+  "seconds": 8.351
+}

@@ -1,0 +1,3 @@
+# Invoice rounding
+
+For each line multiply price in cents by quantity, apply its discount, round to nearest cent (half up). Sum rounded lines, apply 8.25% tax once, round half up, and add. Return only JSON {"total_cents":integer}. Lines: [{"discount_bps":1750,"quantity":3,"unit_cents":297},{"discount_bps":0,"quantity":9,"unit_cents":2596},{"discount_bps":0,"quantity":5,"unit_cents":651},{"discount_bps":0,"quantity":4,"unit_cents":2337},{"discount_bps":125,"quantity":3,"unit_cents":1723},{"discount_bps":125,"quantity":7,"unit_cents":170},{"discount_bps":125,"quantity":3,"unit_cents":1505},{"discount_bps":125,"quantity":2,"unit_cents":2038},{"discount_bps":0,"quantity":7,"unit_cents":2434}]

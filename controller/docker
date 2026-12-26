@@ -1,0 +1,54 @@
+#!/opt/homebrew/bin/python3.12 -IB
+"""A run-only adapter. Export just a disposable copy of each requested mount."""
+from pathlib import Path
+import tempfile, subprocess, os, sys, shutil, json, stat, pwd
+base=Path(__file__).resolve().parents[1]
+cfg=json.loads((base/'container.json').read_text())
+argv=sys.argv[1:]
+def check(ok):
+    if not ok: raise ValueError('unsupported benchmark container request')
+def validate(tree):
+    total=0
+    for i,p in enumerate(tree.rglob('*')):
+        s=p.lstat()
+        check(i<4096 and (stat.S_ISDIR(s.st_mode) or stat.S_ISREG(s.st_mode) and s.st_nlink==1))
+        total+=s.st_size
+        check(total<=32*1024*1024)
+check(argv[0]=='run' and cfg['image'] in argv)
+flags=argv[:argv.index(cfg['image'])]
+for name,value in [('--network','none'),('--security-opt','no-new-privileges'),('--cap-drop','ALL')]:
+    check(flags[flags.index(name)+1]==value)
+check('--read-only' in flags and '--rm' in flags)
+i=argv.index('--user')
+del argv[i:i+2] # root in the rootless VM maps to the unprivileged mount owner
+with tempfile.TemporaryDirectory(prefix='heaven-',dir=cfg['stage']) as td:
+    root=Path(td)
+    changed=[]
+    for i,key in enumerate(argv[:argv.index(cfg['image'])]):
+        if key!='-v': continue
+        path,dest,mode=argv[i+1].rsplit(':',2)
+        p=Path(path).resolve(strict=True)
+        check(p.is_relative_to(base) and dest in ('/work','/grader.py') and mode in ('rw','ro'))
+        copy=root/('mount'+str(i))
+        if dest=='/work':
+            validate(p)
+            shutil.copytree(p,copy)
+            if mode=='rw':changed.append((p,copy))
+        else:
+            check(mode=='ro' and p.is_file())
+            shutil.copyfile(p,copy)
+        argv[i+1]=f"{cfg['target']}/{root.name}/{copy.name}:{dest}:{mode}"
+    env={'HOME':pwd.getpwuid(os.getuid()).pw_dir,'PATH':'/opt/homebrew/bin:/usr/bin:/bin','LANG':'en_US.UTF-8'}
+    argv[argv.index(cfg['image'])]=cfg['image'].removeprefix('sha256:')
+    proc=subprocess.run(['/opt/homebrew/bin/podman','--connection','sky-m3b','run','--pull=never',*argv[1:]],env=env)
+    for project,updated in changed:
+        validate(updated)
+        with tempfile.TemporaryDirectory(dir=project.parent) as tmp:
+            new=Path(tmp)/'new'
+            shutil.copytree(updated,new)
+            # Keep the mounted project directory inode for the MCP server.
+            for f in project.iterdir():
+                if f.is_dir():shutil.rmtree(f)
+                else:f.unlink()
+            for f in new.iterdir():f.rename(project/f.name)
+    sys.exit(proc.returncode)

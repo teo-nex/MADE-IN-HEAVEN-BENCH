@@ -1,0 +1,3 @@
+# Quoted bracket parser
+
+Write Python 3 function solve(data). Return only its source code, no markdown or explanation. No imports, I/O, reflection, or access to underscore-prefixed attributes. Standard pure builtins and ordinary list/dict/string methods are available. data is a string. Return boolean whether (), [] and {} outside single/double quoted strings are properly nested. Within a quote, backslash escapes exactly the next character (including another backslash). Brackets in quotes are ignored. An unclosed quote or dangling escape in a quote is invalid. Outside quotes, backslash is ordinary text. Other characters are ignored. Example input="\"abc\\\\"; output=false

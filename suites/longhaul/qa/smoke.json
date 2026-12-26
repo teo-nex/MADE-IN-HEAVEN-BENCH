@@ -1,0 +1,75 @@
+{
+  "receipts": [
+    {
+      "arm": "clean",
+      "before": {
+        "TASK.md": "9c2a790b2eb885ae614cd721b4132b00f96647a0b0ab0655bfa5da24c01430e8",
+        "check.py": "8be7059949824a2b92e5c89557d885982abb30fad3138e442cb3371c874f755d",
+        "inbox.json": "e8580c033b9b30a38574a75833c647311ff989814d8db78cfafd3d3d46f713d0"
+      },
+      "calls": 2,
+      "delivered": true,
+      "marks": {
+        "citations": true,
+        "distinct": true,
+        "files": true,
+        "public": true,
+        "registry": true,
+        "scope": true
+      },
+      "mock": true,
+      "protocol": true,
+      "route": null
+    },
+    {
+      "arm": "sky",
+      "before": {
+        "TASK.md": "9c2a790b2eb885ae614cd721b4132b00f96647a0b0ab0655bfa5da24c01430e8",
+        "check.py": "8be7059949824a2b92e5c89557d885982abb30fad3138e442cb3371c874f755d",
+        "inbox.json": "e8580c033b9b30a38574a75833c647311ff989814d8db78cfafd3d3d46f713d0"
+      },
+      "calls": 7,
+      "delivered": true,
+      "marks": {
+        "citations": true,
+        "distinct": true,
+        "files": true,
+        "public": true,
+        "registry": true,
+        "scope": true
+      },
+      "mock": true,
+      "protocol": true,
+      "route": null
+    },
+    {
+      "arm": "saas",
+      "before": {
+        "TASK.md": "9c2a790b2eb885ae614cd721b4132b00f96647a0b0ab0655bfa5da24c01430e8",
+        "check.py": "8be7059949824a2b92e5c89557d885982abb30fad3138e442cb3371c874f755d",
+        "inbox.json": "e8580c033b9b30a38574a75833c647311ff989814d8db78cfafd3d3d46f713d0"
+      },
+      "calls": 5,
+      "delivered": true,
+      "marks": {
+        "citations": true,
+        "distinct": true,
+        "files": true,
+        "public": true,
+        "registry": true,
+        "scope": true
+      },
+      "mock": true,
+      "protocol": true,
+      "route": "freehand"
+    }
+  ],
+  "version": {
+    "cli": "codex-cli 0.180.0",
+    "codex": "80203a1d83c9e8ec14ae4089f33adc3cd0d9df1007498cb129f14b2fe811316c",
+    "image": "58145caec316fb5cec5f429064bb41a42a5e3984f19d048ab76c834949153076",
+    "machine": "macOS-26.3-arm64-arm-64bit",
+    "python": "3.12.13",
+    "sources": "3cc7a251e14a6dc85dba89ceae2fff578bcdc5cd34da399e7ec8a446d6eb8cd9"
+  }
+}

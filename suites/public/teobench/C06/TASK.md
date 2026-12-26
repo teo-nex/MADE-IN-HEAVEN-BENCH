@@ -1,0 +1,3 @@
+# Bounded-edge shortest walk
+
+Write Python 3 function solve(data). Return only its source code, no markdown or explanation. No imports, I/O, reflection, or access to underscore-prefixed attributes. Standard pure builtins and ordinary list/dict/string methods are available. data={n:positive integer,edges:list of [u,v,weight],source:node,target:node,k:nonnegative integer}. Directed edges may have negative weights, duplicates, self-loops or cycles. Return minimum cost of any walk with AT MOST k edges; empty walk is allowed when source==target. Return null if unreachable. Nodes are 0..n-1. Example input={"edges":[[5,2,-1],[3,3,-4],[3,0,9],[4,4,11],[3,4,8],[3,1,10],[5,4,10]],"k":7,"n":6,"source":2,"target":1}; output=null

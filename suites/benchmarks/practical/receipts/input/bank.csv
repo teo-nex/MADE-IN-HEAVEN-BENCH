@@ -1,0 +1,8 @@
+id,status,type,original,amount
+A1,posted,purchase,,18990
+A2,posted,purchase,,7550
+A3,posted,purchase,,18990
+A4,posted,purchase,,14400
+R1,posted,refund,A1,3200
+A5,pending,purchase,,9900
+A6,posted,purchase,,4725

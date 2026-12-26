@@ -1,0 +1,2 @@
+Refactor the pinned Click package. Move the implementations of _split_opt, _normalize_opt from click.parser into click._option_tokens. Preserve the old import locations as re-exports of the exact same functions, signatures, lazy behavior and CLI behavior. Move private dependencies if needed without circular imports. Only edit click/parser.py and click/_option_tokens.py.
+The public check command is python3 -B check.py.

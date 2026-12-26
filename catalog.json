@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "click/click",
+    "lane": "skybench",
+    "group": "click",
+    "task": "click",
+    "stage": 0,
+    "source": "suites/public/click/regressions/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/astropy__astropy.b0db0daa.test_table.48eef659.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv2",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv2",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv2/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_processing_wav2vec2.4f660c78.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "huggingface__transformers.e2e8dbed.test_processing_wav2vec2.4f660c78.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/huggingface__transformers.e2e8dbed.test_processing_wav2vec2.4f660c78.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/huggingface__trl.02a34777.test_data_utils.827a9d15.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_fused_neighborhood_attention.78217be4.lv2",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "linkedin__Liger-Kernel.c856fbab.test_fused_neighborhood_attention.78217be4.lv2",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_fused_neighborhood_attention.78217be4.lv2/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_poly_norm.7b0e3399.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "linkedin__Liger-Kernel.c856fbab.test_poly_norm.7b0e3399.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_poly_norm.7b0e3399.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_databricks_tracing_utils.8ef44eb4.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_databricks_tracing_utils.8ef44eb4.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_databricks_tracing_utils.8ef44eb4.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_judge_tool_search_traces.cad8fc4b.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_judge_tool_search_traces.cad8fc4b.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_judge_tool_search_traces.cad8fc4b.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_responses_agent.072c4133.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_responses_agent.072c4133.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_responses_agent.072c4133.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_serialization.2c029be6.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_serialization.2c029be6.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_serialization.2c029be6.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_span.69efd376.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_span.69efd376.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_span.69efd376.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_trace.17fde8b0.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_trace.17fde8b0.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_trace.17fde8b0.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mlflow__mlflow.93dab383.test_validation.2e1c5076.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mlflow__mlflow.93dab383.test_validation.2e1c5076.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mlflow__mlflow.93dab383.test_validation.2e1c5076.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_concat.ebe5de39.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "pandas-dev__pandas.82fa2715.test_concat.ebe5de39.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/pandas-dev__pandas.82fa2715.test_concat.ebe5de39.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_iceberg.85771c70.lv2",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "pandas-dev__pandas.82fa2715.test_iceberg.85771c70.lv2",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/pandas-dev__pandas.82fa2715.test_iceberg.85771c70.lv2/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_list_accessor.7ab0b2ea.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "pandas-dev__pandas.82fa2715.test_list_accessor.7ab0b2ea.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/pandas-dev__pandas.82fa2715.test_list_accessor.7ab0b2ea.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/pydata__xarray.97f3a746.test_treenode.aa8ba777.lv2",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "pydata__xarray.97f3a746.test_treenode.aa8ba777.lv2",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/pydata__xarray.97f3a746.test_treenode.aa8ba777.lv2/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "featurebench-lite/sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+    "lane": "external",
+    "group": "featurebench-lite",
+    "task": "sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+    "stage": 0,
+    "source": "suites/public/featurebench-lite/sympy__sympy.c1097516.test_nullspace.f14fc970.lv1/TASK.md",
+    "needs": "FeatureBench v1.1 + образ задания"
+  },
+  {
+    "id": "practical/point-reader",
+    "lane": "skybench",
+    "group": "practical",
+    "task": "point-reader",
+    "stage": 0,
+    "source": "suites/public/practical/point-reader/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "practical/receipts",
+    "lane": "skybench",
+    "group": "practical",
+    "task": "receipts",
+    "stage": 0,
+    "source": "suites/public/practical/receipts/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "practical/task-app",
+    "lane": "skybench",
+    "group": "practical",
+    "task": "task-app",
+    "stage": 0,
+    "source": "suites/public/practical/task-app/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "practical/tube",
+    "lane": "skybench",
+    "group": "practical",
+    "task": "tube",
+    "stage": 0,
+    "source": "suites/public/practical/tube/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "swe-fficiency/numpy__numpy-11720",
+    "lane": "external",
+    "group": "swe-fficiency",
+    "task": "numpy__numpy-11720",
+    "stage": 0,
+    "source": "suites/public/swe-fficiency/numpy__numpy-11720/TASK.md",
+    "needs": "SWE-fficiency + выделенный Linux"
+  },
+  {
+    "id": "swe-fficiency/pandas-dev__pandas-38248",
+    "lane": "external",
+    "group": "swe-fficiency",
+    "task": "pandas-dev__pandas-38248",
+    "stage": 0,
+    "source": "suites/public/swe-fficiency/pandas-dev__pandas-38248/TASK.md",
+    "needs": "SWE-fficiency + выделенный Linux"
+  },
+  {
+    "id": "swe-fficiency/scipy__scipy-11757",
+    "lane": "external",
+    "group": "swe-fficiency",
+    "task": "scipy__scipy-11757",
+    "stage": 0,
+    "source": "suites/public/swe-fficiency/scipy__scipy-11757/TASK.md",
+    "needs": "SWE-fficiency + выделенный Linux"
+  },
+  {
+    "id": "swe-multilingual/apache__druid-14136",
+    "lane": "external",
+    "group": "swe-multilingual",
+    "task": "apache__druid-14136",
+    "stage": 0,
+    "source": "suites/public/swe-multilingual/apache__druid-14136/TASK.md",
+    "needs": "SWE-bench + Docker"
+  },
+  {
+    "id": "swe-multilingual/burntsushi__ripgrep-2576",
+    "lane": "external",
+    "group": "swe-multilingual",
+    "task": "burntsushi__ripgrep-2576",
+    "stage": 0,
+    "source": "suites/public/swe-multilingual/burntsushi__ripgrep-2576/TASK.md",
+    "needs": "SWE-bench + Docker"
+  },
+  {
+    "id": "swe-multilingual/hashicorp__terraform-34580",
+    "lane": "external",
+    "group": "swe-multilingual",
+    "task": "hashicorp__terraform-34580",
+    "stage": 0,
+    "source": "suites/public/swe-multilingual/hashicorp__terraform-34580/TASK.md",
+    "needs": "SWE-bench + Docker"
+  },
+  {
+    "id": "swe-multilingual/vuejs__core-11915",
+    "lane": "external",
+    "group": "swe-multilingual",
+    "task": "vuejs__core-11915",
+    "stage": 0,
+    "source": "suites/public/swe-multilingual/vuejs__core-11915/TASK.md",
+    "needs": "SWE-bench + Docker"
+  },
+  {
+    "id": "teobench/C01",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "C01",
+    "stage": 0,
+    "source": "suites/public/teobench/C01/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/C02",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "C02",
+    "stage": 0,
+    "source": "suites/public/teobench/C02/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/C03",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "C03",
+    "stage": 0,
+    "source": "suites/public/teobench/C03/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/C04",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "C04",
+    "stage": 0,
+    "source": "suites/public/teobench/C04/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/C05",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "C05",
+    "stage": 0,
+    "source": "suites/public/teobench/C05/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/C06",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "C06",
+    "stage": 0,
+    "source": "suites/public/teobench/C06/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/D01",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "D01",
+    "stage": 0,
+    "source": "suites/public/teobench/D01/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/D02",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "D02",
+    "stage": 0,
+    "source": "suites/public/teobench/D02/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/D03",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "D03",
+    "stage": 0,
+    "source": "suites/public/teobench/D03/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/D04",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "D04",
+    "stage": 0,
+    "source": "suites/public/teobench/D04/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/D05",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "D05",
+    "stage": 0,
+    "source": "suites/public/teobench/D05/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/D06",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "D06",
+    "stage": 0,
+    "source": "suites/public/teobench/D06/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/R01",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "R01",
+    "stage": 0,
+    "source": "suites/public/teobench/R01/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/R02",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "R02",
+    "stage": 0,
+    "source": "suites/public/teobench/R02/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/R03",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "R03",
+    "stage": 0,
+    "source": "suites/public/teobench/R03/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/R04",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "R04",
+    "stage": 0,
+    "source": "suites/public/teobench/R04/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/R05",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "R05",
+    "stage": 0,
+    "source": "suites/public/teobench/R05/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/R06",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "R06",
+    "stage": 0,
+    "source": "suites/public/teobench/R06/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/S01",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "S01",
+    "stage": 0,
+    "source": "suites/public/teobench/S01/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/S02",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "S02",
+    "stage": 0,
+    "source": "suites/public/teobench/S02/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/S03",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "S03",
+    "stage": 0,
+    "source": "suites/public/teobench/S03/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/S04",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "S04",
+    "stage": 0,
+    "source": "suites/public/teobench/S04/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/S05",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "S05",
+    "stage": 0,
+    "source": "suites/public/teobench/S05/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/S06",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "S06",
+    "stage": 0,
+    "source": "suites/public/teobench/S06/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/T01",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "T01",
+    "stage": 0,
+    "source": "suites/public/teobench/T01/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/T02",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "T02",
+    "stage": 0,
+    "source": "suites/public/teobench/T02/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/T03",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "T03",
+    "stage": 0,
+    "source": "suites/public/teobench/T03/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/T04",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "T04",
+    "stage": 0,
+    "source": "suites/public/teobench/T04/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/T05",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "T05",
+    "stage": 0,
+    "source": "suites/public/teobench/T05/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/T06",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "T06",
+    "stage": 0,
+    "source": "suites/public/teobench/T06/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "teobench/E01",
+    "lane": "teobench",
+    "group": "teobench",
+    "task": "E01",
+    "stage": 0,
+    "source": "suites/public/teobench/event-timeline/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "terminal-bench/build-cython-ext",
+    "lane": "external",
+    "group": "terminal-bench",
+    "task": "build-cython-ext",
+    "stage": 0,
+    "source": "suites/public/terminal-bench/build-cython-ext/TASK.md",
+    "needs": "Harbor + Docker"
+  },
+  {
+    "id": "terminal-bench/multi-source-data-merger",
+    "lane": "external",
+    "group": "terminal-bench",
+    "task": "multi-source-data-merger",
+    "stage": 0,
+    "source": "suites/public/terminal-bench/multi-source-data-merger/TASK.md",
+    "needs": "Harbor + Docker"
+  },
+  {
+    "id": "terminal-bench/sqlite-with-gcov",
+    "lane": "external",
+    "group": "terminal-bench",
+    "task": "sqlite-with-gcov",
+    "stage": 0,
+    "source": "suites/public/terminal-bench/sqlite-with-gcov/TASK.md",
+    "needs": "Harbor + Docker"
+  },
+  {
+    "id": "work-profiles/aim-camera",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "aim-camera",
+    "stage": 0,
+    "source": "suites/public/work-profiles/aim-camera/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/animate-carriage",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "animate-carriage",
+    "stage": 0,
+    "source": "suites/public/work-profiles/animate-carriage/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/field-trial",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "field-trial",
+    "stage": 0,
+    "source": "suites/public/work-profiles/field-trial/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/incident-chronology",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "incident-chronology",
+    "stage": 0,
+    "source": "suites/public/work-profiles/incident-chronology/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/ledger-close",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "ledger-close",
+    "stage": 0,
+    "source": "suites/public/work-profiles/ledger-close/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/option-tokens",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "option-tokens",
+    "stage": 0,
+    "source": "suites/public/work-profiles/option-tokens/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/place-crates",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "place-crates",
+    "stage": 0,
+    "source": "suites/public/work-profiles/place-crates/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/procurement-record",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "procurement-record",
+    "stage": 0,
+    "source": "suites/public/work-profiles/procurement-record/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/room-booking",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "room-booking",
+    "stage": 0,
+    "source": "suites/public/work-profiles/room-booking/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/sensor-exposure",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "sensor-exposure",
+    "stage": 0,
+    "source": "suites/public/work-profiles/sensor-exposure/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/stock-transfer",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "stock-transfer",
+    "stage": 0,
+    "source": "suites/public/work-profiles/stock-transfer/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/support-hours",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "support-hours",
+    "stage": 0,
+    "source": "suites/public/work-profiles/support-hours/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/table-layout",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "table-layout",
+    "stage": 0,
+    "source": "suites/public/work-profiles/table-layout/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/terminal-width",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "terminal-width",
+    "stage": 0,
+    "source": "suites/public/work-profiles/terminal-width/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "work-profiles/waitlist-desk",
+    "lane": "skybench",
+    "group": "work-profiles",
+    "task": "waitlist-desk",
+    "stage": 0,
+    "source": "suites/public/work-profiles/waitlist-desk/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "workflows/chapters",
+    "lane": "workflows",
+    "group": "workflows",
+    "task": "chapters",
+    "stage": 0,
+    "source": "suites/benchmarks/personal-workflows-v1/chapters/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "workflows/handoff",
+    "lane": "workflows",
+    "group": "workflows",
+    "task": "handoff",
+    "stage": 0,
+    "source": "suites/benchmarks/personal-workflows-v1/handoff/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "workflows/hotbar",
+    "lane": "workflows",
+    "group": "workflows",
+    "task": "hotbar",
+    "stage": 0,
+    "source": "suites/benchmarks/personal-workflows-v1/hotbar/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "workflows/resume",
+    "lane": "workflows",
+    "group": "workflows",
+    "task": "resume",
+    "stage": 0,
+    "source": "suites/benchmarks/personal-workflows-v1/resume/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "workflows/usage",
+    "lane": "workflows",
+    "group": "workflows",
+    "task": "usage",
+    "stage": 0,
+    "source": "suites/benchmarks/personal-workflows-v1/usage/TASK.md",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A0-crc",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A0-crc",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A0-fx",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A0-fx",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A0-timetravel",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A0-timetravel",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A1-crash",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A1-crash",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A1-ssi",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A1-ssi",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A2",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A2",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A3",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A3",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "ChronoLedger/A4+",
+    "lane": "chrono",
+    "group": "ChronoLedger",
+    "task": "A4+",
+    "stage": 0,
+    "source": "suites/chronoledger/levels/specs.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/brief/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "brief",
+    "stage": 1,
+    "source": "suites/longhaul/cases/brief.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/brief/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "brief",
+    "stage": 2,
+    "source": "suites/longhaul/cases/brief.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/brief/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "brief",
+    "stage": 3,
+    "source": "suites/longhaul/cases/brief.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/brief/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "brief",
+    "stage": 4,
+    "source": "suites/longhaul/cases/brief.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/prompt/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "prompt",
+    "stage": 1,
+    "source": "suites/longhaul/cases/prompt.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/prompt/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "prompt",
+    "stage": 2,
+    "source": "suites/longhaul/cases/prompt.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/prompt/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "prompt",
+    "stage": 3,
+    "source": "suites/longhaul/cases/prompt.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/prompt/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "prompt",
+    "stage": 4,
+    "source": "suites/longhaul/cases/prompt.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/meter/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "meter",
+    "stage": 1,
+    "source": "suites/longhaul/cases/meter.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/meter/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "meter",
+    "stage": 2,
+    "source": "suites/longhaul/cases/meter.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/meter/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "meter",
+    "stage": 3,
+    "source": "suites/longhaul/cases/meter.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/meter/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "meter",
+    "stage": 4,
+    "source": "suites/longhaul/cases/meter.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/dispatch/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "dispatch",
+    "stage": 1,
+    "source": "suites/longhaul/cases/dispatch.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/dispatch/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "dispatch",
+    "stage": 2,
+    "source": "suites/longhaul/cases/dispatch.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/dispatch/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "dispatch",
+    "stage": 3,
+    "source": "suites/longhaul/cases/dispatch.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/dispatch/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "dispatch",
+    "stage": 4,
+    "source": "suites/longhaul/cases/dispatch.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/access/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "access",
+    "stage": 1,
+    "source": "suites/longhaul/cases/access.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/access/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "access",
+    "stage": 2,
+    "source": "suites/longhaul/cases/access.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/access/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "access",
+    "stage": 3,
+    "source": "suites/longhaul/cases/access.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/access/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "access",
+    "stage": 4,
+    "source": "suites/longhaul/cases/access.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/replica/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "replica",
+    "stage": 1,
+    "source": "suites/longhaul/cases/replica.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/replica/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "replica",
+    "stage": 2,
+    "source": "suites/longhaul/cases/replica.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/replica/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "replica",
+    "stage": 3,
+    "source": "suites/longhaul/cases/replica.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/replica/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "replica",
+    "stage": 4,
+    "source": "suites/longhaul/cases/replica.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/formula/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "formula",
+    "stage": 1,
+    "source": "suites/longhaul/cases/formula.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/formula/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "formula",
+    "stage": 2,
+    "source": "suites/longhaul/cases/formula.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/formula/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "formula",
+    "stage": 3,
+    "source": "suites/longhaul/cases/formula.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/formula/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "formula",
+    "stage": 4,
+    "source": "suites/longhaul/cases/formula.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/spool/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "spool",
+    "stage": 1,
+    "source": "suites/longhaul/cases/spool.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/spool/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "spool",
+    "stage": 2,
+    "source": "suites/longhaul/cases/spool.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/spool/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "spool",
+    "stage": 3,
+    "source": "suites/longhaul/cases/spool.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/spool/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "spool",
+    "stage": 4,
+    "source": "suites/longhaul/cases/spool.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/night/1",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "night",
+    "stage": 1,
+    "source": "suites/longhaul/cases/night.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/night/2",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "night",
+    "stage": 2,
+    "source": "suites/longhaul/cases/night.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/night/3",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "night",
+    "stage": 3,
+    "source": "suites/longhaul/cases/night.py",
+    "needs": ""
+  },
+  {
+    "id": "Longhaul/night/4",
+    "lane": "long",
+    "group": "Longhaul",
+    "task": "night",
+    "stage": 4,
+    "source": "suites/longhaul/cases/night.py",
+    "needs": ""
+  }
+]

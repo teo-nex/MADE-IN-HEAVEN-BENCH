@@ -1,0 +1,2 @@
+Refactor the pinned Click package. Move the implementations of strip_ansi, term_len from click._compat into click._terminal_width. Preserve the old import locations as re-exports of the exact same functions, signatures, lazy behavior and CLI behavior. Move private dependencies if needed without circular imports. Only edit click/_compat.py and click/_terminal_width.py.
+The public check command is python3 -B check.py.

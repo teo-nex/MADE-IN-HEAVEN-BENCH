@@ -1,0 +1,5 @@
+stack,role,status,input,cached,output,elapsed_ms,provider_wait_ms
+solo,parent,ok,1000,800,50,2100,100
+duo,parent,ok,400,0,30,2400,400
+duo,worker,retry,200,100,10,700,550
+duo,worker,ok,1200,1000,75,3500,500

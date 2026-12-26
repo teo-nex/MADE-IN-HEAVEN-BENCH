@@ -1,0 +1,15 @@
+R01 Preliminary newsletter reports 204 volunteers and suggests a conclusive advantage.
+
+R02 Final registry: the primary analysis excludes every participant without an assigned arm after screening.
+
+R03 Allocation record: sites chose arms by availability; allocation was not randomized.
+
+R04 Validated enrollment table: screened 204, unassigned 24, assigned Amber 100 and Jade 80.
+
+R05 Slide prepared before lock: 8 events vs 6. The custodian marked this obsolete.
+
+R06 Signed endpoint counts matched to assigned participants: Amber 7 events, Jade 8 events.
+
+R07 Unscheduled telephone follow-up returned 37 replies; these were not used for primary endpoints.
+
+R08 Final methods ruling: imbalance was not adjusted and this observational comparison cannot establish causal superiority.

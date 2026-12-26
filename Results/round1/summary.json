@@ -1,0 +1,3730 @@
+{
+  "utc": "2026-12-26 21:58:49",
+  "pairs": 28,
+  "matrix": {
+    "practical": {
+      "both": 1
+    },
+    "TOTAL": {
+      "both": 21,
+      "clean": 7
+    },
+    "teobench": {
+      "both": 8,
+      "clean": 2
+    },
+    "work-profiles": {
+      "both": 7
+    },
+    "workflows": {
+      "clean": 1,
+      "both": 2
+    },
+    "ChronoLedger": {
+      "both": 3,
+      "clean": 1
+    },
+    "Longhaul": {
+      "clean": 3
+    }
+  },
+  "costs": [
+    {
+      "arm": "clean",
+      "role": "parent",
+      "calls": 178,
+      "input": 2299557,
+      "cached": 2108317,
+      "output": 74782,
+      "nano": 1341131700,
+      "uncached_nano": 5346934000,
+      "missing": 0,
+      "seconds": 3070.09
+    },
+    {
+      "arm": "sky",
+      "role": "parent",
+      "calls": 113,
+      "input": 1207437,
+      "cached": 1071938,
+      "output": 20288,
+      "nano": 581071800,
+      "uncached_nano": 2617754000,
+      "errors": 1,
+      "missing": 2,
+      "seconds": null
+    },
+    {
+      "arm": "sky",
+      "role": "worker",
+      "calls": 202,
+      "input": 2165396,
+      "cached": 1464064,
+      "output": 274868,
+      "nano": 274512792,
+      "uncached_nano": 489730200,
+      "errors": 1,
+      "missing": 2,
+      "seconds": null
+    },
+    {
+      "arm": "sky",
+      "role": "total",
+      "calls": 315,
+      "input": 3372833,
+      "cached": 2536002,
+      "output": 295156,
+      "nano": 855584592,
+      "uncached_nano": 3107484200,
+      "errors": 2,
+      "missing": 2,
+      "seconds": 4975.99
+    }
+  ],
+  "counts": {
+    "queued": 135,
+    "blocked": 80,
+    "pass": 51,
+    "open": 5,
+    "fail": 7,
+    "review": 2
+  },
+  "attempts": [
+    {
+      "id": "click/click",
+      "group": "click",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "click/click",
+      "group": "click",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_connector.825ef3b1.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/Lightning-AI__pytorch-lightning.126fa6f1.test_data.c8b292af.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/astropy__astropy.b0db0daa.test_quantity_erfa_ufuncs.3fc54395.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/astropy__astropy.b0db0daa.test_table.48eef659.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv2",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_modeling_seggpt.f9e83f60.lv2",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_processing_wav2vec2.4f660c78.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_processing_wav2vec2.4f660c78.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_serve.4e7860c7.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__transformers.e2e8dbed.test_tests_fetcher.e1abe0dd.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/huggingface__trl.02a34777.test_data_utils.827a9d15.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_fused_neighborhood_attention.78217be4.lv2",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_fused_neighborhood_attention.78217be4.lv2",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_poly_norm.7b0e3399.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/linkedin__Liger-Kernel.c856fbab.test_poly_norm.7b0e3399.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_databricks_tracing_utils.8ef44eb4.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_databricks_tracing_utils.8ef44eb4.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_judge_tool_search_traces.cad8fc4b.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_judge_tool_search_traces.cad8fc4b.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_responses_agent.072c4133.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_responses_agent.072c4133.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_serialization.2c029be6.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_serialization.2c029be6.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_span.69efd376.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_span.69efd376.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_trace.17fde8b0.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_trace.17fde8b0.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_validation.2e1c5076.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mlflow__mlflow.93dab383.test_validation.2e1c5076.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_algorithms.1f0181c2.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_regression.ce8c62e2.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_concat.ebe5de39.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_concat.ebe5de39.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_iceberg.85771c70.lv2",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_iceberg.85771c70.lv2",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_list_accessor.7ab0b2ea.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pandas-dev__pandas.82fa2715.test_list_accessor.7ab0b2ea.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pydata__xarray.97f3a746.test_backends_chunks.fa55f68a.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pydata__xarray.97f3a746.test_treenode.aa8ba777.lv2",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/pydata__xarray.97f3a746.test_treenode.aa8ba777.lv2",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/sphinx-doc__sphinx.e347e59c.test_domain_c.4068b9e8.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+      "group": "featurebench-lite",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "featurebench-lite/sympy__sympy.c1097516.test_nullspace.f14fc970.lv1",
+      "group": "featurebench-lite",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "FeatureBench v1.1 + образ задания"
+    },
+    {
+      "id": "practical/point-reader",
+      "group": "practical",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "practical/point-reader",
+      "group": "practical",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "practical/receipts",
+      "group": "practical",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "practical/receipts",
+      "group": "practical",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "practical/task-app",
+      "group": "practical",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "practical/task-app",
+      "group": "practical",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "practical/tube",
+      "group": "practical",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 87.97,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 61344,
+          "cached": 56213,
+          "output": 2576,
+          "nano": 41643300,
+          "uncached_nano": 148448000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 61344,
+            "cached": 56213,
+            "output": 2576,
+            "nano": 41643300,
+            "uncached_nano": 148448000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "3c86ef184614a7192e011b4daafbc6958a42991846fa6cb89badd1fc15c2aca3"
+    },
+    {
+      "id": "practical/tube",
+      "group": "practical",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 242.757,
+      "telemetry": {
+        "total": {
+          "calls": 12,
+          "input": 104208,
+          "cached": 88483,
+          "output": 12197,
+          "nano": 55808632,
+          "uncached_nano": 201936700
+        },
+        "roles": {
+          "parent": {
+            "calls": 8,
+            "input": 88610,
+            "cached": 75939,
+            "output": 1602,
+            "nano": 48955900,
+            "uncached_nano": 193240000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 15598,
+            "cached": 12544,
+            "output": 10595,
+            "nano": 6852732,
+            "uncached_nano": 8696700
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "5edc354d833593ae345385d385ecbcdc77a6ed7990efd14f2809c300d72d16ab"
+    },
+    {
+      "id": "swe-fficiency/numpy__numpy-11720",
+      "group": "swe-fficiency",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-fficiency + выделенный Linux"
+    },
+    {
+      "id": "swe-fficiency/numpy__numpy-11720",
+      "group": "swe-fficiency",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-fficiency + выделенный Linux"
+    },
+    {
+      "id": "swe-fficiency/pandas-dev__pandas-38248",
+      "group": "swe-fficiency",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-fficiency + выделенный Linux"
+    },
+    {
+      "id": "swe-fficiency/pandas-dev__pandas-38248",
+      "group": "swe-fficiency",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-fficiency + выделенный Linux"
+    },
+    {
+      "id": "swe-fficiency/scipy__scipy-11757",
+      "group": "swe-fficiency",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-fficiency + выделенный Linux"
+    },
+    {
+      "id": "swe-fficiency/scipy__scipy-11757",
+      "group": "swe-fficiency",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-fficiency + выделенный Linux"
+    },
+    {
+      "id": "swe-multilingual/apache__druid-14136",
+      "group": "swe-multilingual",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/apache__druid-14136",
+      "group": "swe-multilingual",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/burntsushi__ripgrep-2576",
+      "group": "swe-multilingual",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/burntsushi__ripgrep-2576",
+      "group": "swe-multilingual",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/hashicorp__terraform-34580",
+      "group": "swe-multilingual",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/hashicorp__terraform-34580",
+      "group": "swe-multilingual",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/vuejs__core-11915",
+      "group": "swe-multilingual",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "swe-multilingual/vuejs__core-11915",
+      "group": "swe-multilingual",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "SWE-bench + Docker"
+    },
+    {
+      "id": "teobench/C01",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 61.261,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 37233,
+          "cached": 34678,
+          "output": 861,
+          "nano": 17187800,
+          "uncached_nano": 83076000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 37233,
+            "cached": 34678,
+            "output": 861,
+            "nano": 17187800,
+            "uncached_nano": 83076000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "e88f4a9f95f0d1532dabb817c08c8e898dc324d578621108a7309cd2c0fcc13e"
+    },
+    {
+      "id": "teobench/C01",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 77.402,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 38183,
+          "cached": 33102,
+          "output": 1219,
+          "nano": 17344346,
+          "uncached_nano": 70365250
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31912,
+            "cached": 27470,
+            "output": 518,
+            "nano": 16811000,
+            "uncached_nano": 69004000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6271,
+            "cached": 5632,
+            "output": 701,
+            "nano": 533346,
+            "uncached_nano": 1361250
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "1b94a63147d9fa64f5998a03c0dd6ca5ffb018c6bfa5c7a35518f9e63713dda3"
+    },
+    {
+      "id": "teobench/C02",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/C02",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/C03",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/C03",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/C04",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/C04",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/C05",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 58.729,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 56883,
+          "cached": 54845,
+          "output": 1113,
+          "nano": 20690500,
+          "uncached_nano": 124896000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 56883,
+            "cached": 54845,
+            "output": 1113,
+            "nano": 20690500,
+            "uncached_nano": 124896000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "68c850b2c2444999c423b8e7695636e9bf8c07a21ffe0b44cd85e3e2b07fefba"
+    },
+    {
+      "id": "teobench/C05",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 60.132,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 50768,
+          "cached": 44814,
+          "output": 1361,
+          "nano": 20573546,
+          "uncached_nano": 95847250
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 44457,
+            "cached": 39182,
+            "output": 550,
+            "nano": 19968200,
+            "uncached_nano": 94414000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6311,
+            "cached": 5632,
+            "output": 811,
+            "nano": 605346,
+            "uncached_nano": 1433250
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "81543aa21b9e55a2cb37332453463fb9dee83050cf037a8353e1b3572894012e"
+    },
+    {
+      "id": "teobench/C06",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 139.117,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 60054,
+          "cached": 55391,
+          "output": 5191,
+          "nano": 66775100,
+          "uncached_nano": 172018000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 60054,
+            "cached": 55391,
+            "output": 5191,
+            "nano": 66775100,
+            "uncached_nano": 172018000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "1fdbc87d9634898011abf95c783796bffa0f8e8ce0dc789e49e28420081d6d12"
+    },
+    {
+      "id": "teobench/C06",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 200.088,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 59080,
+          "cached": 49863,
+          "output": 15093,
+          "nano": 29261356,
+          "uncached_nano": 105152800
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 43704,
+            "cached": 39111,
+            "output": 679,
+            "nano": 19887100,
+            "uncached_nano": 94198000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 15376,
+            "cached": 10752,
+            "output": 14414,
+            "nano": 9374256,
+            "uncached_nano": 10954800
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "81ff06f3cb836843a4f730c2e09cd9c074785381a6254cab2fe623ca885dd433"
+    },
+    {
+      "id": "teobench/D01",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D01",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D02",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "open",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D02",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D03",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 74.908,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 64654,
+          "cached": 60815,
+          "output": 636,
+          "nano": 20119500,
+          "uncached_nano": 135668000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 64654,
+            "cached": 60815,
+            "output": 636,
+            "nano": 20119500,
+            "uncached_nano": 135668000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "cee7c70a12494e705821a6ca48d8074b72a590534bf3a7e3d1e2264d0abfc4d2"
+    },
+    {
+      "id": "teobench/D03",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 124.571,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 40741,
+          "cached": 34392,
+          "output": 1201,
+          "nano": 17841046,
+          "uncached_nano": 73312950
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 33756,
+            "cached": 28760,
+            "output": 429,
+            "nano": 17158000,
+            "uncached_nano": 71802000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6985,
+            "cached": 5632,
+            "output": 772,
+            "nano": 683046,
+            "uncached_nano": 1510950
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "0a1944a485464e8ca71c77c6abdc11c7c25472812eb3660e60691aa3ef872945"
+    },
+    {
+      "id": "teobench/D04",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D04",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D05",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 61.319,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 54972,
+          "cached": 46726,
+          "output": 808,
+          "nano": 29244600,
+          "uncached_nano": 118024000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 54972,
+            "cached": 46726,
+            "output": 808,
+            "nano": 29244600,
+            "uncached_nano": 118024000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "4de5495cd0e3b946146a4b23d01379b0e1c4b8846be8f994fafe80a8d476ffff"
+    },
+    {
+      "id": "teobench/D05",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 71.237,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 72701,
+          "cached": 60433,
+          "output": 1863,
+          "nano": 24551744,
+          "uncached_nano": 113345900
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 52127,
+            "cached": 45585,
+            "output": 520,
+            "nano": 22842500,
+            "uncached_nano": 109454000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 20574,
+            "cached": 14848,
+            "output": 1343,
+            "nano": 1709244,
+            "uncached_nano": 3891900
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "2a163ab0ad7c1aae30822d72a31d292947d157df666037364735258e6911a58d"
+    },
+    {
+      "id": "teobench/D06",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/D06",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R01",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R01",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R02",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R02",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R03",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 100.675,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 36830,
+          "cached": 35510,
+          "output": 783,
+          "nano": 14021000,
+          "uncached_nano": 81490000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 36830,
+            "cached": 35510,
+            "output": 783,
+            "nano": 14021000,
+            "uncached_nano": 81490000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "ccd5774cf13c3d7caf2373bac5663a827f35820785b809f992123c4ff06a670b"
+    },
+    {
+      "id": "teobench/R03",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 70.934,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 56468,
+          "cached": 50732,
+          "output": 1586,
+          "nano": 20984546,
+          "uncached_nano": 96283250
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 43309,
+            "cached": 38700,
+            "output": 717,
+            "nano": 20258000,
+            "uncached_nano": 93788000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 13159,
+            "cached": 12032,
+            "output": 869,
+            "nano": 726546,
+            "uncached_nano": 2495250
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "ced432092ed61609cf8cd7503e62f1d36a7a9359e5cae1e95a7f405354c787ed"
+    },
+    {
+      "id": "teobench/R04",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R04",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R05",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 41.991,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 46637,
+          "cached": 45249,
+          "output": 615,
+          "nano": 13450900,
+          "uncached_nano": 99424000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 46637,
+            "cached": 45249,
+            "output": 615,
+            "nano": 13450900,
+            "uncached_nano": 99424000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "25d29db21fa5e14a4d3df0c520e99bea0c1ac2df9a6adf30bc8901a16d4a974d"
+    },
+    {
+      "id": "teobench/R05",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "timeout",
+      "seconds": 241.955,
+      "telemetry": {
+        "total": {
+          "calls": 24,
+          "input": 156174,
+          "cached": 141019,
+          "output": 10225,
+          "nano": 20063816,
+          "uncached_nano": 69449900,
+          "errors": 1
+        },
+        "roles": {
+          "parent": {
+            "calls": 2,
+            "input": 20088,
+            "cached": 16347,
+            "output": 290,
+            "nano": 12016700,
+            "uncached_nano": 43076000
+          },
+          "worker": {
+            "calls": 22,
+            "input": 136086,
+            "cached": 124672,
+            "output": 9935,
+            "nano": 8047116,
+            "uncached_nano": 26373900,
+            "errors": 1
+          }
+        },
+        "missing": 1,
+        "complete": false
+      },
+      "receipt_sha256": "2daa55dc263294950bea839dfd1f82112560d5b1f6609b07e810569a06c318bf"
+    },
+    {
+      "id": "teobench/R06",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/R06",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S01",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S01",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S02",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S02",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S03",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S03",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S04",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 45.246,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 37050,
+          "cached": 35460,
+          "output": 1203,
+          "nano": 18756000,
+          "uncached_nano": 86130000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 37050,
+            "cached": 35460,
+            "output": 1203,
+            "nano": 18756000,
+            "uncached_nano": 86130000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "8f0b760d11bac503a78fa1faece87b4a471a575e47a55dcfa4ebac5d635a82bb"
+    },
+    {
+      "id": "teobench/S04",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 75.917,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 79756,
+          "cached": 74402,
+          "output": 1630,
+          "nano": 23943878,
+          "uncached_nano": 155883550
+        },
+        "roles": {
+          "parent": {
+            "calls": 7,
+            "input": 73567,
+            "cached": 69026,
+            "output": 728,
+            "nano": 23264600,
+            "uncached_nano": 154414000
+          },
+          "worker": {
+            "calls": 2,
+            "input": 6189,
+            "cached": 5376,
+            "output": 902,
+            "nano": 679278,
+            "uncached_nano": 1469550
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "9d708c78b3c22d7b27d147de66618b5fa0d46a0a1a6b3812ee093501e657b715"
+    },
+    {
+      "id": "teobench/S05",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S05",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S06",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/S06",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T01",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T01",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T02",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T02",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T03",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T03",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T04",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 98.28,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 56904,
+          "cached": 55020,
+          "output": 1121,
+          "nano": 20480000,
+          "uncached_nano": 125018000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 56904,
+            "cached": 55020,
+            "output": 1121,
+            "nano": 20480000,
+            "uncached_nano": 125018000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "ad597b549a69e0d065b2d14d9f7ae0bc478fc14de1cef7b93e05781201a50a78"
+    },
+    {
+      "id": "teobench/T04",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "protocol",
+      "seconds": 121.114,
+      "telemetry": {
+        "total": {
+          "calls": 12,
+          "input": 56531,
+          "cached": 51355,
+          "output": 1960,
+          "nano": 15907400,
+          "uncached_nano": 68605100,
+          "errors": 1
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 28069,
+            "cached": 25755,
+            "output": 747,
+            "nano": 14673500,
+            "uncached_nano": 63608000,
+            "errors": 1
+          },
+          "worker": {
+            "calls": 8,
+            "input": 28462,
+            "cached": 25600,
+            "output": 1213,
+            "nano": 1233900,
+            "uncached_nano": 4997100
+          }
+        },
+        "missing": 1,
+        "complete": false
+      },
+      "receipt_sha256": "13c0a5105f99192c5a21e84e77dc7b3daaed891dbd253187890e176def767df7"
+    },
+    {
+      "id": "teobench/T05",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T05",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T06",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/T06",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "teobench/E01",
+      "group": "teobench",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 66.792,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 40700,
+          "cached": 36218,
+          "output": 772,
+          "nano": 20305800,
+          "uncached_nano": 89120000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 40700,
+            "cached": 36218,
+            "output": 772,
+            "nano": 20305800,
+            "uncached_nano": 89120000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "b37d8805c32fc828eb72239721e1c0332ff3e81a1e6812f24052bc8bb6054e32"
+    },
+    {
+      "id": "teobench/E01",
+      "group": "teobench",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 136.944,
+      "telemetry": {
+        "total": {
+          "calls": 11,
+          "input": 71985,
+          "cached": 59950,
+          "output": 10109,
+          "nano": 21981618,
+          "uncached_nano": 79341850
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 32126,
+            "cached": 27694,
+            "output": 324,
+            "nano": 14873400,
+            "uncached_nano": 67492000
+          },
+          "worker": {
+            "calls": 8,
+            "input": 39859,
+            "cached": 32256,
+            "output": 9785,
+            "nano": 7108218,
+            "uncached_nano": 11849850
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "d7f7754c6979a0738bea083d82e912491255fc5b69f3d4199bfce80aa0ae2a91"
+    },
+    {
+      "id": "terminal-bench/build-cython-ext",
+      "group": "terminal-bench",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "Harbor + Docker"
+    },
+    {
+      "id": "terminal-bench/build-cython-ext",
+      "group": "terminal-bench",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "Harbor + Docker"
+    },
+    {
+      "id": "terminal-bench/multi-source-data-merger",
+      "group": "terminal-bench",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "Harbor + Docker"
+    },
+    {
+      "id": "terminal-bench/multi-source-data-merger",
+      "group": "terminal-bench",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "Harbor + Docker"
+    },
+    {
+      "id": "terminal-bench/sqlite-with-gcov",
+      "group": "terminal-bench",
+      "arm": "clean",
+      "state": "blocked",
+      "reason": "Harbor + Docker"
+    },
+    {
+      "id": "terminal-bench/sqlite-with-gcov",
+      "group": "terminal-bench",
+      "arm": "sky",
+      "state": "blocked",
+      "reason": "Harbor + Docker"
+    },
+    {
+      "id": "work-profiles/aim-camera",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 50.87,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 59412,
+          "cached": 56316,
+          "output": 1358,
+          "nano": 25403600,
+          "uncached_nano": 132404000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 59412,
+            "cached": 56316,
+            "output": 1358,
+            "nano": 25403600,
+            "uncached_nano": 132404000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "62b1ab973ee641f5f4e4c07b23c162a695accb9b182b6b9ed2d87e20e5297a6a"
+    },
+    {
+      "id": "work-profiles/aim-camera",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 183.839,
+      "telemetry": {
+        "total": {
+          "calls": 15,
+          "input": 102703,
+          "cached": 92111,
+          "output": 6189,
+          "nano": 25323970,
+          "uncached_nano": 126288150
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 54398,
+            "cached": 49871,
+            "output": 695,
+            "nano": 20991100,
+            "uncached_nano": 115746000
+          },
+          "worker": {
+            "calls": 10,
+            "input": 48305,
+            "cached": 42240,
+            "output": 5494,
+            "nano": 4332870,
+            "uncached_nano": 10542150
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "125052b81ca98769609ef66968f93aa18f46db7c5163104439090cb4e308df7a"
+    },
+    {
+      "id": "work-profiles/animate-carriage",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/animate-carriage",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/field-trial",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 52.425,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 46495,
+          "cached": 44844,
+          "output": 1073,
+          "nano": 18516400,
+          "uncached_nano": 103720000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 46495,
+            "cached": 44844,
+            "output": 1073,
+            "nano": 18516400,
+            "uncached_nano": 103720000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "d1f638f316d018bc7ce9a845e426dbf11f7e60bcfee29bb4ee66e912cb671c84"
+    },
+    {
+      "id": "work-profiles/field-trial",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 140.513,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 51298,
+          "cached": 44736,
+          "output": 4317,
+          "nano": 19266824,
+          "uncached_nano": 73749000
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31678,
+            "cached": 27328,
+            "output": 517,
+            "nano": 16602800,
+            "uncached_nano": 68526000
+          },
+          "worker": {
+            "calls": 5,
+            "input": 19620,
+            "cached": 17408,
+            "output": 3800,
+            "nano": 2664024,
+            "uncached_nano": 5223000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "05cf3d562a622c4482be0d5e3c771bc1b8f086de99eae9ae73c8125267c58ffe"
+    },
+    {
+      "id": "work-profiles/incident-chronology",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 74.752,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 46567,
+          "cached": 44844,
+          "output": 523,
+          "nano": 13160400,
+          "uncached_nano": 98364000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 46567,
+            "cached": 44844,
+            "output": 523,
+            "nano": 13160400,
+            "uncached_nano": 98364000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "23d66decc6d96b04f81c5f7489c0b8daac8c6175be2ecd99614cdd7071f1b885"
+    },
+    {
+      "id": "work-profiles/incident-chronology",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "open",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/ledger-close",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 45.31,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 67214,
+          "cached": 64706,
+          "output": 945,
+          "nano": 20936600,
+          "uncached_nano": 143878000
+        },
+        "roles": {
+          "parent": {
+            "calls": 7,
+            "input": 67214,
+            "cached": 64706,
+            "output": 945,
+            "nano": 20936600,
+            "uncached_nano": 143878000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "f98d5d8975931baedb4f45132583e8ecd11b41f1ab2ad9ce6c2d5a3c176bb48d"
+    },
+    {
+      "id": "work-profiles/ledger-close",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 80.21,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 73783,
+          "cached": 58220,
+          "output": 1990,
+          "nano": 17473078,
+          "uncached_nano": 73790150
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31206,
+            "cached": 27244,
+            "output": 404,
+            "nano": 14688400,
+            "uncached_nano": 66452000
+          },
+          "worker": {
+            "calls": 6,
+            "input": 42577,
+            "cached": 30976,
+            "output": 1586,
+            "nano": 2784678,
+            "uncached_nano": 7338150
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "5dd6a2eb3d72d18894dc2b44368698c924b336a9804fc91bfbd351cf4951c53b"
+    },
+    {
+      "id": "work-profiles/option-tokens",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 164.014,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 118038,
+          "cached": 109019,
+          "output": 3470,
+          "nano": 63639900,
+          "uncached_nano": 270776000
+        },
+        "roles": {
+          "parent": {
+            "calls": 9,
+            "input": 118038,
+            "cached": 109019,
+            "output": 3470,
+            "nano": 63639900,
+            "uncached_nano": 270776000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "bd1c649d321af4f446befb56670eee77efc3bc93c9de510adabb5da6f651d16f"
+    },
+    {
+      "id": "work-profiles/option-tokens",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 82.92,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 68707,
+          "cached": 54443,
+          "output": 2147,
+          "nano": 22805716,
+          "uncached_nano": 98423800
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 43119,
+            "cached": 38571,
+            "output": 751,
+            "nano": 20463100,
+            "uncached_nano": 93748000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 25588,
+            "cached": 15872,
+            "output": 1396,
+            "nano": 2342616,
+            "uncached_nano": 4675800
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "8f7739e3ee732068721ea94cb480011068193735d53087f9e96689dccfd824fc"
+    },
+    {
+      "id": "work-profiles/place-crates",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/place-crates",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/procurement-record",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 62.053,
+      "telemetry": {
+        "total": {
+          "calls": 5,
+          "input": 46457,
+          "cached": 44881,
+          "output": 512,
+          "nano": 12760100,
+          "uncached_nano": 98034000
+        },
+        "roles": {
+          "parent": {
+            "calls": 5,
+            "input": 46457,
+            "cached": 44881,
+            "output": 512,
+            "nano": 12760100,
+            "uncached_nano": 98034000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "25de6ecbdbfcfe01a4d98bb00b2a6e8ab1438c7dbefba083f9b78513685b5245"
+    },
+    {
+      "id": "work-profiles/procurement-record",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 91.257,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 42055,
+          "cached": 34240,
+          "output": 2616,
+          "nano": 16702886,
+          "uncached_nano": 69642150
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31562,
+            "cached": 27328,
+            "output": 359,
+            "nano": 14790800,
+            "uncached_nano": 66714000
+          },
+          "worker": {
+            "calls": 3,
+            "input": 10493,
+            "cached": 6912,
+            "output": 2257,
+            "nano": 1912086,
+            "uncached_nano": 2928150
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "4bf4ddf9c00f053214523d51c906d0d5d527e7e0bf1fd57a4b95f410b20db664"
+    },
+    {
+      "id": "work-profiles/room-booking",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/room-booking",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/sensor-exposure",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/sensor-exposure",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/stock-transfer",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 118.962,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 61000,
+          "cached": 56090,
+          "output": 3300,
+          "nano": 48429000,
+          "uncached_nano": 155000000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 61000,
+            "cached": 56090,
+            "output": 3300,
+            "nano": 48429000,
+            "uncached_nano": 155000000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "d3759c6c983328803f3f4701281292634f13cecc4227fb65170dece66ff55efe"
+    },
+    {
+      "id": "work-profiles/stock-transfer",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 200.717,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 55435,
+          "cached": 45100,
+          "output": 16501,
+          "nano": 27842266,
+          "uncached_nano": 96927850
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 38660,
+            "cached": 35628,
+            "output": 765,
+            "nano": 17276800,
+            "uncached_nano": 84970000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 16775,
+            "cached": 9472,
+            "output": 15736,
+            "nano": 10565466,
+            "uncached_nano": 11957850
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "ae4256ff51b354e60a812cde0ddc8bbf7e7028f642751747d894da755b9e42c3"
+    },
+    {
+      "id": "work-profiles/support-hours",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/support-hours",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/table-layout",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 94.81,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 65797,
+          "cached": 60339,
+          "output": 1132,
+          "nano": 28269900,
+          "uncached_nano": 142914000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 65797,
+            "cached": 60339,
+            "output": 1132,
+            "nano": 28269900,
+            "uncached_nano": 142914000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "ea235287ed20024025fc13cb96d03e08d0ef55234b3c533f541355344fdf0d19"
+    },
+    {
+      "id": "work-profiles/table-layout",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 79.697,
+      "telemetry": {
+        "total": {
+          "calls": 10,
+          "input": 79371,
+          "cached": 69001,
+          "output": 2865,
+          "nano": 28105654,
+          "uncached_nano": 101765250
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 39900,
+            "cached": 36233,
+            "output": 1524,
+            "nano": 26197300,
+            "uncached_nano": 95040000
+          },
+          "worker": {
+            "calls": 6,
+            "input": 39471,
+            "cached": 32768,
+            "output": 1341,
+            "nano": 1908354,
+            "uncached_nano": 6725250
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "384f2fbc977cf0d1f81216909ca4752f3923ffdc3fc35d2b1d571234230f4940"
+    },
+    {
+      "id": "work-profiles/terminal-width",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/terminal-width",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/waitlist-desk",
+      "group": "work-profiles",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "work-profiles/waitlist-desk",
+      "group": "work-profiles",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "workflows/chapters",
+      "group": "workflows",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "workflows/chapters",
+      "group": "workflows",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "workflows/handoff",
+      "group": "workflows",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 51.172,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 37088,
+          "cached": 35384,
+          "output": 1226,
+          "nano": 19206400,
+          "uncached_nano": 86436000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 37088,
+            "cached": 35384,
+            "output": 1226,
+            "nano": 19206400,
+            "uncached_nano": 86436000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "4c2c235d20c38500b9770e9e2376ed46b0f3a720aabb8c979ddeb859603537fc"
+    },
+    {
+      "id": "workflows/handoff",
+      "group": "workflows",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "protocol",
+      "seconds": 77.676,
+      "telemetry": {
+        "total": {
+          "calls": 4,
+          "input": 39795,
+          "cached": 36062,
+          "output": 1687,
+          "nano": 27942200,
+          "uncached_nano": 96460000
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 39795,
+            "cached": 36062,
+            "output": 1687,
+            "nano": 27942200,
+            "uncached_nano": 96460000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "21e5fb1d26ce76c62740b997e696e1cd6193c84c0591955b4509951b7e6d14ba"
+    },
+    {
+      "id": "workflows/hotbar",
+      "group": "workflows",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 65.605,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 59253,
+          "cached": 55532,
+          "output": 1019,
+          "nano": 23185200,
+          "uncached_nano": 128696000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 59253,
+            "cached": 55532,
+            "output": 1019,
+            "nano": 23185200,
+            "uncached_nano": 128696000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "50eea0cbffbb8243c9df2ff833879adf4bfde1c9bb1c5574c0492f7af38c27f4"
+    },
+    {
+      "id": "workflows/hotbar",
+      "group": "workflows",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 108.786,
+      "telemetry": {
+        "total": {
+          "calls": 10,
+          "input": 83697,
+          "cached": 75596,
+          "output": 2258,
+          "nano": 29812214,
+          "uncached_nano": 151903750
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 68916,
+            "cached": 63308,
+            "output": 1117,
+            "nano": 28716800,
+            "uncached_nano": 149002000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 14781,
+            "cached": 12288,
+            "output": 1141,
+            "nano": 1095414,
+            "uncached_nano": 2901750
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "da3b67fd6b104eb363ff6b83b0912518e585842970e983d02778b09d22542ae6"
+    },
+    {
+      "id": "workflows/resume",
+      "group": "workflows",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 77.217,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 68374,
+          "cached": 65574,
+          "output": 1457,
+          "nano": 26727400,
+          "uncached_nano": 151318000
+        },
+        "roles": {
+          "parent": {
+            "calls": 7,
+            "input": 68374,
+            "cached": 65574,
+            "output": 1457,
+            "nano": 26727400,
+            "uncached_nano": 151318000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "ba809b9f20701ada3e08cb67fb8c618106e0562c6a55748df3d20bc12b70287e"
+    },
+    {
+      "id": "workflows/resume",
+      "group": "workflows",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 151.905,
+      "telemetry": {
+        "total": {
+          "calls": 14,
+          "input": 113230,
+          "cached": 103780,
+          "output": 2782,
+          "nano": 34923550,
+          "uncached_nano": 209667150
+        },
+        "roles": {
+          "parent": {
+            "calls": 9,
+            "input": 96137,
+            "cached": 90980,
+            "output": 1400,
+            "nano": 33412000,
+            "uncached_nano": 206274000
+          },
+          "worker": {
+            "calls": 5,
+            "input": 17093,
+            "cached": 12800,
+            "output": 1382,
+            "nano": 1511550,
+            "uncached_nano": 3393150
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "2807fa0c53b3f8a8129991b2767125a6095537642c9370854ef7fcca94ceb4ec"
+    },
+    {
+      "id": "workflows/usage",
+      "group": "workflows",
+      "arm": "clean",
+      "state": "open",
+      "reason": ""
+    },
+    {
+      "id": "workflows/usage",
+      "group": "workflows",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 157.763,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 51566,
+          "cached": 43488,
+          "output": 3076,
+          "nano": 25486160,
+          "uncached_nano": 76699600
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 28974,
+            "cached": 25568,
+            "output": 1438,
+            "nano": 23748800,
+            "uncached_nano": 72328000
+          },
+          "worker": {
+            "calls": 6,
+            "input": 22592,
+            "cached": 17920,
+            "output": 1638,
+            "nano": 1737360,
+            "uncached_nano": 4371600
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "0a030d5ef87bd5f76f8fa7afa049faf39e7d67881a5a5f21296b4ca3854d6fc9"
+    },
+    {
+      "id": "ChronoLedger/A0-crc",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 133.899,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 145302,
+          "cached": 123472,
+          "output": 4215,
+          "nano": 98157200,
+          "uncached_nano": 332754000
+        },
+        "roles": {
+          "parent": {
+            "calls": 8,
+            "input": 145302,
+            "cached": 123472,
+            "output": 4215,
+            "nano": 98157200,
+            "uncached_nano": 332754000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "46be3f2ee2d7158afc56e5f0e4a99616b1c42dd0f034126d9d3d4db36197c47e"
+    },
+    {
+      "id": "ChronoLedger/A0-crc",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 259.542,
+      "telemetry": {
+        "total": {
+          "calls": 15,
+          "input": 228569,
+          "cached": 196805,
+          "output": 20378,
+          "nano": 38808838,
+          "uncached_nano": 136297250
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 44554,
+            "cached": 39109,
+            "output": 783,
+            "nano": 22630900,
+            "uncached_nano": 96938000
+          },
+          "worker": {
+            "calls": 11,
+            "input": 184015,
+            "cached": 157696,
+            "output": 19595,
+            "nano": 16177938,
+            "uncached_nano": 39359250
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "6e159759db08ea75b9d850b8f9df7102f7e7991978c4d6874a41243ce211bc5c"
+    },
+    {
+      "id": "ChronoLedger/A0-fx",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 115.18,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 92154,
+          "cached": 81897,
+          "output": 1310,
+          "nano": 41803700,
+          "uncached_nano": 197408000
+        },
+        "roles": {
+          "parent": {
+            "calls": 7,
+            "input": 92154,
+            "cached": 81897,
+            "output": 1310,
+            "nano": 41803700,
+            "uncached_nano": 197408000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "db5afeaa1313aedf6205951a6b1f0638af9a24d6d6182b6ae314dc9c001a595a"
+    },
+    {
+      "id": "ChronoLedger/A0-fx",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 131.191,
+      "telemetry": {
+        "total": {
+          "calls": 12,
+          "input": 195612,
+          "cached": 163536,
+          "output": 6748,
+          "nano": 24818276,
+          "uncached_nano": 96792100
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 32386,
+            "cached": 27344,
+            "output": 371,
+            "nano": 16528400,
+            "uncached_nano": 68482000
+          },
+          "worker": {
+            "calls": 9,
+            "input": 163226,
+            "cached": 136192,
+            "output": 6377,
+            "nano": 8289876,
+            "uncached_nano": 28310100
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "d53a974c1ceafc16a44a4804fc1df054d0ee88e7ffba3f38b6e9eb79e779428a"
+    },
+    {
+      "id": "ChronoLedger/A0-timetravel",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 189.731,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 145775,
+          "cached": 125719,
+          "output": 4165,
+          "nano": 94333900,
+          "uncached_nano": 333200000
+        },
+        "roles": {
+          "parent": {
+            "calls": 8,
+            "input": 145775,
+            "cached": 125719,
+            "output": 4165,
+            "nano": 94333900,
+            "uncached_nano": 333200000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "14d3c08f670285f4d64d0082bce2c3584139f20c2e671b52ce995033253c217f"
+    },
+    {
+      "id": "ChronoLedger/A0-timetravel",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 111.605,
+      "telemetry": {
+        "total": {
+          "calls": 12,
+          "input": 175802,
+          "cached": 147156,
+          "output": 5375,
+          "nano": 23882874,
+          "uncached_nano": 93455850
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 32187,
+            "cached": 27348,
+            "output": 459,
+            "nano": 17002800,
+            "uncached_nano": 68964000
+          },
+          "worker": {
+            "calls": 9,
+            "input": 143615,
+            "cached": 119808,
+            "output": 4916,
+            "nano": 6880074,
+            "uncached_nano": 24491850
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "4fc7a70ff7396a44bb7acecce28323a7173f9d86fde4da25425954b11e91b595"
+    },
+    {
+      "id": "ChronoLedger/A1-crash",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 353.122,
+      "telemetry": {
+        "total": {
+          "calls": 18,
+          "input": 477701,
+          "cached": 443819,
+          "output": 10131,
+          "nano": 213455900,
+          "uncached_nano": 1056712000
+        },
+        "roles": {
+          "parent": {
+            "calls": 18,
+            "input": 477701,
+            "cached": 443819,
+            "output": 10131,
+            "nano": 213455900,
+            "uncached_nano": 1056712000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "8cb30ed268c12181bfccb3f68f4c91f93f9b9980085d25a8a4bd7e28c108c846"
+    },
+    {
+      "id": "ChronoLedger/A1-crash",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "TOOL_BUDGET_EXCEEDED",
+      "seconds": 398.967,
+      "telemetry": {
+        "total": {
+          "calls": 25,
+          "input": 673944,
+          "cached": 222416,
+          "output": 24859,
+          "nano": 98633616,
+          "uncached_nano": 179262800
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 32104,
+            "cached": 27344,
+            "output": 411,
+            "nano": 16364400,
+            "uncached_nano": 68318000
+          },
+          "worker": {
+            "calls": 22,
+            "input": 641840,
+            "cached": 195072,
+            "output": 24448,
+            "nano": 82269216,
+            "uncached_nano": 110944800
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "52e0ea98c049876cb3d8e5de7ba6cc26adffce8857354f48cd3c5e891f59a657"
+    },
+    {
+      "id": "ChronoLedger/A1-ssi",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "open",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A1-ssi",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A2",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A2",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A3",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A3",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A4+",
+      "group": "ChronoLedger",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "ChronoLedger/A4+",
+      "group": "ChronoLedger",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/brief/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "review",
+      "reason": "manual",
+      "seconds": 215.941,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 88786,
+          "cached": 78862,
+          "output": 8301,
+          "nano": 110744200,
+          "uncached_nano": 260582000
+        },
+        "roles": {
+          "parent": {
+            "calls": 7,
+            "input": 88786,
+            "cached": 78862,
+            "output": 8301,
+            "nano": 110744200,
+            "uncached_nano": 260582000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "a8f17c0d70cb4dd91996b9f58af7f366315ced38028dc70bb2ed3d7658b577a5"
+    },
+    {
+      "id": "Longhaul/brief/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "review",
+      "reason": "manual",
+      "seconds": 420.9207,
+      "telemetry": {
+        "total": {
+          "calls": 13,
+          "input": 95746,
+          "cached": 81112,
+          "output": 37221,
+          "nano": 39806934,
+          "uncached_nano": 98332150
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 29705,
+            "cached": 26584,
+            "output": 711,
+            "nano": 16010400,
+            "uncached_nano": 66520000
+          },
+          "worker": {
+            "calls": 10,
+            "input": 66041,
+            "cached": 54528,
+            "output": 36510,
+            "nano": 23796534,
+            "uncached_nano": 31812150
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "9ab34cb55cb2a9e4e458ad65841449fee7583fdd8569c1f67b5be00492a6ccfa"
+    },
+    {
+      "id": "Longhaul/brief/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/brief/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/brief/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/brief/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/brief/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/brief/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/prompt/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/meter/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 143.6191,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 71660,
+          "cached": 55680,
+          "output": 5084,
+          "nano": 88368000,
+          "uncached_nano": 194160000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 71660,
+            "cached": 55680,
+            "output": 5084,
+            "nano": 88368000,
+            "uncached_nano": 194160000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "b310a56e58cb3ef27ea1a8f6dc96389bbc0bf4e388003fcb9739d04536e05c71"
+    },
+    {
+      "id": "Longhaul/meter/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 411.3382,
+      "telemetry": {
+        "total": {
+          "calls": 22,
+          "input": 291862,
+          "cached": 245119,
+          "output": 40427,
+          "nano": 46194650,
+          "uncached_nano": 130467950
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31349,
+            "cached": 27519,
+            "output": 472,
+            "nano": 15131900,
+            "uncached_nano": 67418000
+          },
+          "worker": {
+            "calls": 19,
+            "input": 260513,
+            "cached": 217600,
+            "output": 39955,
+            "nano": 31062750,
+            "uncached_nano": 63049950
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "4fea8a3b528f3e89a63cfbf20a2db95135ed58b8fe3b888da8d19905588a69a1"
+    },
+    {
+      "id": "Longhaul/meter/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/meter/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/meter/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/meter/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/meter/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/meter/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/dispatch/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 359.5098,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 116437,
+          "cached": 107432,
+          "output": 13534,
+          "nano": 164093200,
+          "uncached_nano": 368214000
+        },
+        "roles": {
+          "parent": {
+            "calls": 9,
+            "input": 116437,
+            "cached": 107432,
+            "output": 13534,
+            "nano": 164093200,
+            "uncached_nano": 368214000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "8999a4c19090efdddabdc1d61a401902aec5a6b38c38126651707ced4a273d6f"
+    },
+    {
+      "id": "Longhaul/dispatch/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 443.0597,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 51300,
+          "cached": 39100,
+          "output": 37258,
+          "nano": 46711338,
+          "uncached_nano": 102601850
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 33933,
+            "cached": 28604,
+            "output": 1040,
+            "nano": 23918400,
+            "uncached_nano": 78266000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 17367,
+            "cached": 10496,
+            "output": 36218,
+            "nano": 22792938,
+            "uncached_nano": 24335850
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "2708844e5f38d84e26aef972b6844394d664a66e08ded03e8d5e323b1241440a"
+    },
+    {
+      "id": "Longhaul/dispatch/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/dispatch/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/dispatch/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/dispatch/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/dispatch/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/dispatch/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/access/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 156.2991,
+      "telemetry": {
+        "total": {
+          "calls": 6,
+          "input": 68139,
+          "cached": 61488,
+          "output": 5172,
+          "nano": 71170800,
+          "uncached_nano": 187998000
+        },
+        "roles": {
+          "parent": {
+            "calls": 6,
+            "input": 68139,
+            "cached": 61488,
+            "output": 5172,
+            "nano": 71170800,
+            "uncached_nano": 187998000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "62aeabe2a4a2ec06c4665908a5c5d8fc5670abcb075753a76616896000aaf334"
+    },
+    {
+      "id": "Longhaul/access/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 599.7196,
+      "telemetry": {
+        "total": {
+          "calls": 22,
+          "input": 259075,
+          "cached": 220036,
+          "output": 58315,
+          "nano": 58074714,
+          "uncached_nano": 140464650
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 33828,
+            "cached": 28548,
+            "output": 429,
+            "nano": 17704800,
+            "uncached_nano": 71946000
+          },
+          "worker": {
+            "calls": 19,
+            "input": 225247,
+            "cached": 191488,
+            "output": 57886,
+            "nano": 40369914,
+            "uncached_nano": 68518650
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "receipt_sha256": "0d35af967fb66b57cec010af39797c3e1201142922b632b24ea8a0a24aa1a01c"
+    },
+    {
+      "id": "Longhaul/access/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/access/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/access/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/access/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/access/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/access/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/replica/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "open",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/formula/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/spool/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/1",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/1",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/2",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/2",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/3",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/3",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/4",
+      "group": "Longhaul",
+      "arm": "clean",
+      "state": "queued",
+      "reason": ""
+    },
+    {
+      "id": "Longhaul/night/4",
+      "group": "Longhaul",
+      "arm": "sky",
+      "state": "queued",
+      "reason": ""
+    }
+  ]
+}

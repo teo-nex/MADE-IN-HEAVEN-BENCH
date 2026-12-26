@@ -1,0 +1,3 @@
+# Weighted interval scheduling
+
+Write Python 3 function solve(data). Return only its source code, no markdown or explanation. No imports, I/O, reflection, or access to underscore-prefixed attributes. Standard pure builtins and ordinary list/dict/string methods are available. data is a list of [start,end,value] integer jobs, start<end, value>=0. Choose a subset with no overlapping half-open intervals; touching is allowed. Return maximum total value. Each job is available once, duplicate jobs are distinct but overlap. Empty returns 0. Example input=[[3,10,24],[12,15,0],[13,17,22],[14,19,22],[18,25,13],[12,15,23],[13,14,10]]; output=60

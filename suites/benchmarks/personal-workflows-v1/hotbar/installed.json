@@ -1,0 +1,18 @@
+[
+  {
+    "id": "studio",
+    "title": "Studio",
+    "argv": [
+      "./bin/studio",
+      "--resume"
+    ]
+  },
+  {
+    "id": "shell",
+    "title": "Shell",
+    "argv": [
+      "./bin/shell",
+      "--login"
+    ]
+  }
+]

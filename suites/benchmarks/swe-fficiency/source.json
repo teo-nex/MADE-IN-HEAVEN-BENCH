@@ -1,0 +1,17 @@
+{
+  "dataset": "swefficiency/swefficiency",
+  "dataset_commit": "7fbfe6c2f1f409afb17acc4c3f737991ec6e1c27",
+  "input_sha256": {
+    "data/test-00000-of-00007.parquet": "fd789d29a255827b23f460974f3a0aff05d399500bd7c207d6144eb23bef5bb1",
+    "data/test-00001-of-00007.parquet": "7124545688883cefb0c7c02ccab57a328038c72b8615da968248a63fbe84aabd",
+    "data/test-00005-of-00007.parquet": "544871606ad9d739bf23dd98a92d2372e2e3f8e35a7fedc80a2cbdbd5456f59c"
+  },
+  "harness": "swefficiency/swefficiency",
+  "harness_commit": "12d32a2d6800824a7d84bdb6797b5708e7b7957f",
+  "split": "test",
+  "instance_ids": [
+    "pandas-dev__pandas-38248",
+    "numpy__numpy-11720",
+    "scipy__scipy-11757"
+  ]
+}

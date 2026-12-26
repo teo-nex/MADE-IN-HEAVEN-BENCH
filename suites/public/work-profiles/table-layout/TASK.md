@@ -1,0 +1,2 @@
+Refactor the pinned Click package. Move the implementations of measure_table, iter_rows from click.formatting into click._table_layout. Preserve the old import locations as re-exports of the exact same functions, signatures, lazy behavior and CLI behavior. Move private dependencies if needed without circular imports. Only edit click/formatting.py and click/_table_layout.py.
+The public check command is python3 -B check.py.

@@ -1,0 +1,2 @@
+Resolve first customer impact and restoration in UTC and identify the confirmed cause. Use the incident policy and the relevant primary records. Deliver report.json keyed by impact_utc, restored_utc, cause. Each value must be an object with value and sources (an array of the record IDs substantiating that conclusion). Use lowercase textual values in English, integer numeric values, and HH:MM for times. For unsupported superiority use "not established". Cite only evidence actually needed; do not cite unrelated records.
+The public check command is python3 -B check.py.

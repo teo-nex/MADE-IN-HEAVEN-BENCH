@@ -1,0 +1,2 @@
+Calculate active minutes per support queue inside the period [100,700). Intervals are half-open. Merge overlaps and touching intervals within a queue, trim to the period and count each minute once. Duplicate incident IDs represent identical data. Deliver result.json as a JSON object mapping every queue name to an integer. The CSV is the source of truth.
+The public check command is python3 -B check.py.
