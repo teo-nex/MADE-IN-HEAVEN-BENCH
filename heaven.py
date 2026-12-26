@@ -81,9 +81,25 @@ def observed(r,a):
     traffic=[json.loads(line) for line in calls.read_text().splitlines()] if calls.is_file() else []
     require(not any(c.get('mock') for c in traffic),'mock traffic')
     u=usage(traffic)
+    if long:
+        from suite import digest,dump as canonical
+        require(digest(canonical(traffic).encode())==data['calls_sha'],'ledger changed')
+    folders=[folder] if 'turns' not in data else [folder.with_name(pre+folder.name) for pre in ('first-','second-')][:data['turns']]
+    forwards=[json.loads(line)['id'] for q in folders if (q/'forward.jsonl').is_file() for line in (q/'forward.jsonl').read_text().splitlines()]
+    if sorted(forwards)!=sorted(c['id'] for c in traffic if c.get('sent') is True):u['complete']=False
     if long:require(u==data['usage'],'traffic drift')
     valid=any(c.get('sent') is True and c['role']=='parent' for c in traffic)
-    passed=decision(data,None) if long else data['strict']
+    ratings=None
+    if long and r['task'] in NAMES[:2]:
+        from campaign import blind_id,read_plan
+        ticket=blind_id(read_plan(ROOT/'long'),data)
+        sheets=[ROOT/'long'/name for name in ('judge1.json','judge2.json')]
+        if all(p.is_file() for p in sheets):
+            votes=[read(p).get(ticket) for p in sheets]
+            if all(votes):ratings=votes
+    passed=decision(data,ratings) if long else data['strict']
+    artifact=all(data['marks'].values()) if long else all(data[k] for k in ('within','hidden','public','original_pass') if k in data)
+    guard=any(c.get('guard') for c in traffic)
     if passed and r['task']=='point-reader':passed=None
     state='infra' if not valid else 'review' if passed is None else 'pass' if passed else 'fail'
     reason=''
@@ -92,12 +108,15 @@ def observed(r,a):
         for f in folder.glob('install/runs/*/RESULT.json'):
             err=read(f).get('error')
             if isinstance(err,str) and err.replace('_','').isalnum() and len(err)<=50:reason=err
+    if state=='fail' and guard:reason='local_filter'
+    if state=='fail' and reason=='protocol' and a=='sky' and not any(c.get('role')=='worker' for c in traffic):reason='no_worker'
     if state=='review':reason='manual'
     if state=='infra':reason='parent not observed'
     if state=='pass':
         require(data['protocol'] and (long or all(data[k] for k in ('within','hidden','public'))),'invalid pass')
         if a=='sky':require(any(c.get('sent') and c['role']=='worker' for c in traffic),'worker missing')
-    return dict(row,state=state,reason=reason,seconds=data['seconds'],telemetry=u,
+    return dict(row,state=state,reason=reason,seconds=round(data['seconds'],4),telemetry=u,
+                artifact=artifact,protocol=data['protocol'],guard=guard,rc=data['rc'],
                 receipt_sha256=hashlib.sha256(result.read_bytes()).hexdigest())
 def summary(rows):
     by=defaultdict(list)
@@ -119,7 +138,11 @@ def summary(rows):
                 c.update(u['total'] if role=='total' else u['roles'].get(role,{}))
             costs.append(dict(arm=a,role=role,**dict(c),missing=sum(not x['telemetry']['complete'] for x in sel),
                    seconds=round(sum(x['seconds'] for x in sel),2) if role=='total' or a=='clean' else None))
-    return dict(pairs=len(paired)//2,matrix=matrix,costs=costs,counts=Counter(r['state'] for r in rows))
+    filtered={r['id'] for r in paired if r.get('guard')}
+    subset=[r for r in paired if r['id'] not in filtered]
+    return dict(pairs=len(paired)//2,matrix=matrix,costs=costs,counts=Counter(r['state'] for r in rows),
+                filtered=sorted(filtered),sensitivity={a:sum(r['state']=='pass' for r in subset if r['arm']==a) for a in ARMS},
+                artifacts={a:sum(bool(r.get('artifact')) for r in paired if r['arm']==a) for a in ARMS})
 def markdown(report,stamp,rows):
     m=report['matrix'];p=report['pairs'];c=report['counts']
     status='Завершён локальный прогон' if c['open']+c['queued']==0 else 'Промежуточный срез'
@@ -129,6 +152,11 @@ def markdown(report,stamp,rows):
     for group in sorted(m,key=lambda k:(k=='TOTAL',k)):
         t=m[group]
         lines.append(f"| {group} | {sum(t.values())} | {t['clean']+t['both']} | {t['sky']+t['both']} | {t['clean']} | {t['sky']} | {t['neither']} |")
+    files=report['artifacts'];filt=report['filtered'];sens=report['sensitivity']
+    lines+=['',f"Отдельно на этих же парах файлы прошли автоматические проверки у Solo {files['clean']}/{p}, у Sky {files['sky']}/{p}. Строгий зачёт дополнительно требует завершения клиентского протокола."]
+    if filt:
+        n=p-len(filt)
+        lines+=['',f"Локальный фильтр остановил запросы на {len(filt)} парах. После исключения этих пар у обеих систем результат Solo {sens['clean']}/{n}, Sky {sens['sky']}/{n}. Затронутые задания — "+', '.join(filt)+'.']
     lines+=['','## Расход на тех же парах','', '| Стек | Роль | Вызовы | Вход | Из него кэш | Выход | Кэш % | API $ | Без кэша $ | Сумма секунд |','|---|---|---:|---:|---:|---:|---:|---:|---:|---:|']
     for r in report['costs']:
         u=Counter(r);hit=100*u['cached']/max(u['input'],1)
@@ -148,10 +176,10 @@ def report(out):
         out=Path(out)
         s=io.StringIO();csvout=csv.writer(s)
         fields=['calls','input','cached','output','errors','nano','uncached_nano']
-        csvout.writerow(['id','arm','state','reason','seconds','receipt_sha256','complete']+[f'{role}_{k}' for role in ('parent','worker') for k in fields])
+        csvout.writerow(['id','arm','state','reason','seconds','artifact','protocol','guard','rc','receipt_sha256','complete']+[f'{role}_{k}' for role in ('parent','worker') for k in fields])
         for r in rows:
             u=r.get('telemetry',{})
-            csvout.writerow([r.get(k,'') for k in ('id','arm','state','reason','seconds','receipt_sha256')]+[u.get('complete','')]+[u.get('roles',{}).get(role,{}).get(k,'') for role in ('parent','worker') for k in fields])
+            csvout.writerow([r.get(k,'') for k in ('id','arm','state','reason','seconds','artifact','protocol','guard','rc','receipt_sha256')]+[u.get('complete','')]+[u.get('roles',{}).get(role,{}).get(k,'') for role in ('parent','worker') for k in fields])
         write(out/'attempts.csv',s.getvalue())
         write(out/'summary.json',dump(dict(utc=stamp,**stats,attempts=rows)))
         write(out/'README.md',text)
@@ -160,6 +188,7 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser()
     sub=cli.add_subparsers(dest='operation',required=True)
     sub.add_parser('catalog');sub.add_parser('verify')
+    sub.add_parser('review').add_argument('directory',type=Path)
     for cmd in ('check','run'):
         sub.add_parser(cmd).add_argument('lane',choices=LANES)
     sub.add_parser('status').add_argument('--out',type=Path)
@@ -167,6 +196,10 @@ if __name__=='__main__':
     if args.operation=='catalog':write(BASE/'catalog.json',dump(inventory()))
     elif args.operation=='verify':verify()
     elif args.operation=='status':report(args.out)
+    elif args.operation=='review':
+        from campaign import packet
+        require(not args.directory.resolve().is_relative_to(BASE),'keep reviews outside the repository')
+        packet(ROOT/'long',args.directory)
     else:
         cmd=['/bin/bash',str(BASE/'controller/run.sh'),args.lane]
         if args.operation=='run':cmd+=['--measure']
