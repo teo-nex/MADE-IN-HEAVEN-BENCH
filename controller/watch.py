@@ -45,8 +45,10 @@ def main():
     args=parser.parse_args()
     folder=h.ROOT/'overview'
     h.require(h.ROOT.is_dir(),'missing existing run')
-    lock=(h.ROOT/'report.lock').open('a')
-    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    with (h.ROOT/'report.lock').open('a') as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        return observe(args,folder)
+def observe(args,folder):
     expected=git('rev-parse','HEAD')
     marker=h.BASE/'Results/round1/summary.json'
     last=count(h.read(marker)) if marker.exists() else 0
@@ -62,7 +64,8 @@ def main():
         if done!=previous:
             print(stats['utc'],done,stats['pairs'],stats['counts'],flush=True)
             previous=done
-        if not active and not (h.ROOT/'blind').exists():
+        complete=done==200
+        if complete and not active and not (h.ROOT/'blind').exists():
             from campaign import packet
             packet(h.ROOT/'long',h.ROOT/'blind')
         if args.publish_round1 and done>last and (done//20>last//20 or not active):
@@ -72,7 +75,11 @@ def main():
             except Exception:
                 traceback.print_exc()
                 if git('rev-parse','HEAD')!=expected:args.publish_round1=False
-        if not active:break
+        if not active:
+            if not complete:
+                print(f'PAUSED · {done}/200 · no active runner · unresolved slots preserved',flush=True)
+                return 2
+            break
         time.sleep(60)
     print('observer finished',flush=True)
-if __name__=='__main__':main()
+if __name__=='__main__':sys.exit(main())

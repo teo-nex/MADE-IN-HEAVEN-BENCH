@@ -20,6 +20,14 @@ def render(family,live,smoke):
  for sub in [t,d/'bin',d/'slots',d/'tmp',d/'projects',w/'materials']:sub.mkdir(parents=True,exist_ok=True)
  lock=(w/'lock').open('a')
  fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+ # A new checkout must not overwrite pinned tools or fixtures on resume.
+ sources={p.name:p for src in [here/'adapters/common',*([here/'adapters/skybench'] if family=='workflows' else []),here/'adapters'/family] for p in src.iterdir() if p.is_file()}
+ if (w/'plan.json').exists():
+  old=json.loads((w/'plan.json').read_bytes())['pins']
+  incoming={name:digest(p) for name,p in sources.items() if name.endswith('.py')}
+  existing={p.name:digest(p) for p in t.glob('*.py')}
+  if incoming!={k:v for k,v in old.items() if k.endswith('.py')} or existing!=incoming or digest(here/'docker')!=old['docker']:
+   raise RuntimeError('adapter drift before staging, use a fresh HEAVEN_RUN')
  def link(p,src):
   if not p.exists():p.symlink_to(src)
   assert p.samefile(src)
@@ -29,9 +37,7 @@ def render(family,live,smoke):
   link(w/'materials'/p.name,p)
  if family=='skybench':link(w/'materials/room.original.py',here/'adapters/skybench/room.original.py')
  env=dict(os.environ,W=str(w),T=str(t),D=str(d),BENCH_IMAGE=image)
- for src in [here/'adapters/common',*([here/'adapters/skybench'] if family=='workflows' else []),here/'adapters'/family]:
-  for p in src.iterdir():
-   if p.is_file():shutil.copy2(p,t/p.name)
+ for name,p in sources.items():shutil.copy2(p,t/name)
  shutil.copy2(here/'docker',d/'bin/docker')
  save(d/'container.json',dict(stage=env['TT_STAGE'],target=env['TT_TARGET'],image=image))
  def run(args,**kw):
@@ -75,7 +81,8 @@ with tempfile.TemporaryDirectory(dir=runner.d/'tmp') as tmp:
   slot=d/'slots'/uid
   if not slot.exists():
    assert total<plan['limit_usd']*10**9 and missing<3,'review cost or traffic before resuming'
-   assert all(digest(t/f)==v for f,v in pins.items() if f.endswith('.py'))
+   if {p.name:digest(p) for p in t.glob('*.py')}!={k:v for k,v in pins.items() if k.endswith('.py')}:
+    raise RuntimeError('adapter drift during run, preserved existing results')
    print('START',uid,flush=True)
    run(['workflow.py' if family=='workflows' else 'runner.py',uid,step['task'],step['arm']],stdout=subprocess.DEVNULL)
   if not (slot/'result.json').exists():raise RuntimeError('preserved incomplete attempt '+uid)

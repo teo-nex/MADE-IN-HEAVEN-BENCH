@@ -115,11 +115,11 @@ def question(arm, task, files):
     )
     if arm == "sky":
         text += (
-            "Use the installed Sky MCP. Call sky_run directly once. The project inputs and TASK.md are available to "
+            "Use the installed Sky MCP. Call sky_run directly once with request_id job and a task of at most 1000 Unicode characters. The project inputs and TASK.md are available to "
             "the worker. No resource discovery. On success call project.deliver_candidate and project.public_check. "
         )
     else:
-        text += "Use project.run to inspect and edit the project and run the public check. "
+        text += "Use project.run with python3, grep or sed. The shell lacks rg and git. Save the edits and check the public test exit status before reporting. "
     return text + "Report the observed result in one short sentence."
 
 
@@ -137,7 +137,6 @@ def codex_command(slot, arm, env, port, ticket, policy):
     env["SKY_PARENT_API_KEY"] = ticket
     opts = [
         'approval_policy="never"',
-        'model_reasoning_effort="xhigh"',
         'model_provider="study"',
         'model_providers.study.name="OmniRoute"',
         f'model_providers.study.base_url="http://127.0.0.1:{port}/v1"',
@@ -148,7 +147,6 @@ def codex_command(slot, arm, env, port, ticket, policy):
         "model_providers.study.stream_max_retries=0",
         "skills.include_instructions=false",
         "skills.bundled.enabled=false",
-        'web_search="disabled"',
         "analytics.enabled=false",
         "feedback.enabled=false",
         "check_for_update_on_startup=false",
@@ -174,6 +172,7 @@ def codex_command(slot, arm, env, port, ticket, policy):
     cmd = [
         CODEX,
         "exec",
+        "--effort", "xhigh", "--web-search", "disabled",
         "--ignore-user-config",
         "--ignore-rules",
         "--ephemeral",

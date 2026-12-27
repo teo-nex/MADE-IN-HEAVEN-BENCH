@@ -1,0 +1,2337 @@
+{
+  "states": {
+    "pass": 123,
+    "fail": 28,
+    "review": 4,
+    "queued": 44,
+    "open": 1
+  },
+  "failures": {
+    "no_submission": 1,
+    "ROW_TIMEOUT": 1,
+    "timeout": 1,
+    "MODEL_PROVIDER_UNAVAILABLE": 1,
+    "local_filter": 3,
+    "grader": 2,
+    "no_worker": 1,
+    "TOOL_BUDGET_EXCEEDED": 1,
+    "OUTPUT_LIMIT": 10,
+    "CONTEXT_LIMIT": 6,
+    "TURN_BUDGET_EXCEEDED": 1
+  },
+  "events": {
+    "project.run.exit_127": 47,
+    "shell.missing_rg": 45,
+    "shell.missing_git": 3,
+    "worker.tool.code_change.INVALID_ARGUMENTS": 1,
+    "project.run.exit_1": 13,
+    "worker.tool.code_compute.INVALID_ARGUMENTS": 90,
+    "mcp.sky_run.failed": 20,
+    "worker.check_preflight_done.failed": 1,
+    "worker.run_done.CHECK_BACKEND_FAILED": 1,
+    "receipt.ROW_TIMEOUT": 1,
+    "worker.transport.IncompleteRead": 2,
+    "meter.forward_mismatch": 2,
+    "worker.turn_done.failed": 42,
+    "receipt.missing": 1,
+    "relay.traceback": 10,
+    "turn.MODEL_PROVIDER_UNAVAILABLE": 2,
+    "parent.transport.TimeoutError": 1,
+    "client.error": 4,
+    "client.turn.failed": 4,
+    "worker.run_done.MODEL_PROVIDER_UNAVAILABLE": 1,
+    "receipt.MODEL_PROVIDER_UNAVAILABLE": 1,
+    "parent.guard.marker": 3,
+    "turn.OUTPUT_LIMIT": 39,
+    "mcp.sky_run.error": 1,
+    "mcp.task_too_long": 1,
+    "worker.tool.code_read.DENIED": 1,
+    "worker.tool.code_read.INVALID_ARGUMENTS": 1,
+    "worker.run_done.TOOL_BUDGET_EXCEEDED": 1,
+    "receipt.TOOL_BUDGET_EXCEEDED": 1,
+    "turn.TOOL_BUDGET_EXCEEDED": 1,
+    "worker.run_done.OUTPUT_LIMIT": 10,
+    "receipt.OUTPUT_LIMIT": 10,
+    "worker.run_done.CONTEXT_LIMIT": 6,
+    "receipt.CONTEXT_LIMIT": 6,
+    "worker.tool.code_read.STALE_READ": 2,
+    "worker.tool.code_read.FILE_NOT_FOUND": 11,
+    "history.append_limit": 2,
+    "project.run.exit_124": 7,
+    "worker.run_done.TURN_BUDGET_EXCEEDED": 1,
+    "receipt.TURN_BUDGET_EXCEEDED": 1,
+    "project.run.exit_2": 1,
+    "worker.check_failed": 8,
+    "worker.repeated_check": 6,
+    "sandbox.engine_outage": 1,
+    "mcp.run.error": 32,
+    "worker.tool.code_search.INVALID_ARGUMENTS": 1
+  },
+  "warnings": {
+    "experimental_config": 158,
+    "deprecated_option": 316,
+    "request_id_pattern": 3,
+    "all_output_reasoning": 36
+  },
+  "controls": {
+    "slots": 8,
+    "mcp.sky_run.failed": 2,
+    "mcp.deliver_candidate.error": 2,
+    "project.public_check.exit_1": 2,
+    "worker.tool.code_write.DENIED": 2,
+    "worker.run_done.TOOL_FAILED": 2,
+    "receipt.TOOL_FAILED": 2,
+    "project.run.exit_1": 2
+  },
+  "controller": {
+    "traceback": 3,
+    "engine_unavailable": 1,
+    "operator_interrupt": 1,
+    "assertion": 1,
+    "permission_denied": 11
+  },
+  "files": {
+    "calls.jsonl": 166,
+    "forward.jsonl": 158,
+    "tools.jsonl": 165,
+    "stdout": 166,
+    "project.log": 166,
+    "stderr": 166,
+    "click-grade.log": 2,
+    "events.jsonl": 82,
+    "sky.log": 83,
+    "stderr.log": 163,
+    "relay.err": 5,
+    "lookups.jsonl": 14,
+    "lookup-proof.jsonl": 14,
+    "session": 4,
+    "controller": 16
+  },
+  "attempts": [
+    {
+      "task": "click/click",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 220.38,
+      "events": {
+        "project.run.exit_127": 3,
+        "shell.missing_rg": 3,
+        "shell.missing_git": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "click/click",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 138.369,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/point-reader",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 86.691,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/point-reader",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 66.168,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/receipts",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 55.683,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/receipts",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 91.062,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/task-app",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 151.16,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/task-app",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 186.462,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/tube",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 87.97,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "practical/tube",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 242.757,
+      "events": {
+        "worker.tool.code_change.INVALID_ARGUMENTS": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C01",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 61.261,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C01",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 77.402,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C02",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 87.824,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C02",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 112.173,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C03",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 46.987,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C03",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 83.956,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C04",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 146.374,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C04",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 189.948,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C05",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 58.729,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C05",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 60.132,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C06",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 139.117,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/C06",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 200.088,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D01",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 44.385,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D01",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 47.136,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D02",
+      "arm": "clean",
+      "state": "fail",
+      "reason": "no_submission",
+      "seconds": 42.234,
+      "events": {
+        "project.run.exit_1": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D02",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 95.573,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D03",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 74.908,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D03",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 124.571,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D04",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 47.124,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D04",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 74.062,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D05",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 61.319,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D05",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 71.237,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D06",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 62.191,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/D06",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 69.692,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R01",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 21.63,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R01",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 38.282,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R02",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 79.885,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R02",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 43.344,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R03",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 100.675,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R03",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 70.934,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R04",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 117.148,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R04",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "ROW_TIMEOUT",
+      "seconds": 143.355,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.check_preflight_done.failed": 1,
+        "worker.run_done.CHECK_BACKEND_FAILED": 1,
+        "receipt.ROW_TIMEOUT": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R05",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 41.991,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R05",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "timeout",
+      "seconds": 241.955,
+      "events": {
+        "worker.transport.IncompleteRead": 1,
+        "meter.forward_mismatch": 1,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 10,
+        "worker.turn_done.failed": 1,
+        "receipt.missing": 1,
+        "relay.traceback": 3,
+        "turn.MODEL_PROVIDER_UNAVAILABLE": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R06",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 29.119,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/R06",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "MODEL_PROVIDER_UNAVAILABLE",
+      "seconds": 239.926,
+      "events": {
+        "worker.transport.IncompleteRead": 1,
+        "parent.transport.TimeoutError": 1,
+        "meter.forward_mismatch": 1,
+        "mcp.sky_run.failed": 1,
+        "client.error": 1,
+        "client.turn.failed": 1,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 8,
+        "worker.turn_done.failed": 1,
+        "worker.run_done.MODEL_PROVIDER_UNAVAILABLE": 1,
+        "receipt.MODEL_PROVIDER_UNAVAILABLE": 1,
+        "relay.traceback": 4,
+        "turn.MODEL_PROVIDER_UNAVAILABLE": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S01",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 63.842,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S01",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 112.995,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S02",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 39.525,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S02",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 66.821,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S03",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 73.801,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S03",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 165.115,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S04",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 45.246,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S04",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 75.917,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S05",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 23.751,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S05",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 48.543,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S06",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 80.318,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/S06",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 40.814,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T01",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 70.159,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T01",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 59.849,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T02",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 66.303,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T02",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "local_filter",
+      "seconds": 92.94,
+      "events": {
+        "parent.guard.marker": 1,
+        "client.error": 1,
+        "client.turn.failed": 1,
+        "relay.traceback": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "request_id_pattern": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T03",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 52.417,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T03",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 91.327,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T04",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 98.28,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T04",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "local_filter",
+      "seconds": 121.114,
+      "events": {
+        "parent.guard.marker": 1,
+        "client.error": 1,
+        "client.turn.failed": 1,
+        "relay.traceback": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "request_id_pattern": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T05",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 72.712,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T05",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 182.384,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T06",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 73.913,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/T06",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "local_filter",
+      "seconds": 98.381,
+      "events": {
+        "parent.guard.marker": 1,
+        "client.error": 1,
+        "client.turn.failed": 1,
+        "relay.traceback": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "request_id_pattern": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/E01",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 66.792,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "teobench/E01",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 136.944,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/aim-camera",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 50.87,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/aim-camera",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 183.839,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/animate-carriage",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 128.582,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/animate-carriage",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "grader",
+      "seconds": 104.432,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/field-trial",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 52.425,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/field-trial",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 140.513,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/incident-chronology",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 74.752,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/incident-chronology",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 49.057,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/ledger-close",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 45.31,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/ledger-close",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 80.21,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/option-tokens",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 164.014,
+      "events": {
+        "project.run.exit_127": 1,
+        "project.run.exit_1": 2,
+        "shell.missing_git": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/option-tokens",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 82.92,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/place-crates",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 52.562,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/place-crates",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 76.44,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/procurement-record",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 62.053,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/procurement-record",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 91.257,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/room-booking",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 146.32,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/room-booking",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 127.795,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/sensor-exposure",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 49.763,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/sensor-exposure",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 48.096,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/stock-transfer",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 118.962,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/stock-transfer",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 200.717,
+      "events": {
+        "worker.turn_done.failed": 1,
+        "turn.OUTPUT_LIMIT": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/support-hours",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 38.817,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/support-hours",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 120.338,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/table-layout",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 94.81,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/table-layout",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 79.697,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/terminal-width",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 68.324,
+      "events": {
+        "project.run.exit_127": 3,
+        "shell.missing_rg": 2,
+        "shell.missing_git": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/terminal-width",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 99.314,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/waitlist-desk",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 87.549,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "work-profiles/waitlist-desk",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 138.125,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/chapters",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 121.651,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 2,
+        "deprecated_option": 4
+      }
+    },
+    {
+      "task": "workflows/chapters",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 100.762,
+      "events": {},
+      "warnings": {
+        "experimental_config": 2,
+        "deprecated_option": 4
+      }
+    },
+    {
+      "task": "workflows/handoff",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 51.172,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/handoff",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "no_worker",
+      "seconds": 77.676,
+      "events": {
+        "mcp.sky_run.error": 1,
+        "mcp.task_too_long": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/hotbar",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 65.605,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/hotbar",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 108.786,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/resume",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 77.217,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/resume",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 151.905,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/usage",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 50.489,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "workflows/usage",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 157.763,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A0-crc",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 133.899,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A0-crc",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 259.542,
+      "events": {
+        "worker.tool.code_read.DENIED": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A0-fx",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 115.18,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A0-fx",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 131.191,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A0-timetravel",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 189.731,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A0-timetravel",
+      "arm": "sky",
+      "state": "pass",
+      "reason": "",
+      "seconds": 111.605,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A1-crash",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 353.122,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A1-crash",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "TOOL_BUDGET_EXCEEDED",
+      "seconds": 398.967,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_read.INVALID_ARGUMENTS": 1,
+        "worker.turn_done.failed": 1,
+        "worker.run_done.TOOL_BUDGET_EXCEEDED": 1,
+        "receipt.TOOL_BUDGET_EXCEEDED": 1,
+        "turn.TOOL_BUDGET_EXCEEDED": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A1-ssi",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 1166.125,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A1-ssi",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 458.262,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A2",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 1178.749,
+      "events": {
+        "project.run.exit_127": 1,
+        "project.run.exit_1": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A2",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 377.605,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 2,
+        "worker.run_done.CONTEXT_LIMIT": 1,
+        "receipt.CONTEXT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 2
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 2,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A3",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 1045.728,
+      "events": {
+        "project.run.exit_127": 2,
+        "project.run.exit_1": 3,
+        "shell.missing_rg": 2
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A3",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 285.67,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 2,
+        "worker.run_done.CONTEXT_LIMIT": 1,
+        "receipt.CONTEXT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 2
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 2,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A4+",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 1317.42,
+      "events": {
+        "project.run.exit_1": 2
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "ChronoLedger/A4+",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 196.798,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_read.STALE_READ": 2,
+        "worker.turn_done.failed": 1,
+        "worker.run_done.CONTEXT_LIMIT": 1,
+        "receipt.CONTEXT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/brief/1",
+      "arm": "clean",
+      "state": "review",
+      "reason": "manual",
+      "seconds": 215.941,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/brief/1",
+      "arm": "sky",
+      "state": "review",
+      "reason": "manual",
+      "seconds": 420.9207,
+      "events": {
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 4,
+        "worker.turn_done.failed": 2,
+        "turn.OUTPUT_LIMIT": 2
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 2,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/brief/2",
+      "arm": "clean",
+      "state": "review",
+      "reason": "manual",
+      "seconds": 402.1755,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/brief/2",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 92.9719,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 22,
+        "worker.tool.code_read.FILE_NOT_FOUND": 1,
+        "worker.run_done.CONTEXT_LIMIT": 1,
+        "receipt.CONTEXT_LIMIT": 1,
+        "history.append_limit": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/prompt/1",
+      "arm": "clean",
+      "state": "review",
+      "reason": "manual",
+      "seconds": 524.7484,
+      "events": {
+        "project.run.exit_124": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/prompt/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "TURN_BUDGET_EXCEEDED",
+      "seconds": 344.2829,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 15,
+        "worker.run_done.TURN_BUDGET_EXCEEDED": 1,
+        "receipt.TURN_BUDGET_EXCEEDED": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/meter/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 143.6191,
+      "events": {
+        "project.run.exit_127": 1,
+        "project.run.exit_2": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/meter/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 411.3382,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_read.FILE_NOT_FOUND": 2,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 3,
+        "worker.check_failed": 4,
+        "worker.repeated_check": 3,
+        "worker.run_done.CONTEXT_LIMIT": 1,
+        "receipt.CONTEXT_LIMIT": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/meter/2",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 288.2533,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/meter/2",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 480.0331,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 12,
+        "worker.tool.code_read.FILE_NOT_FOUND": 2,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 2,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/dispatch/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 359.5098,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/dispatch/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 443.0597,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/dispatch/2",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 628.708,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/dispatch/2",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 408.9969,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_read.FILE_NOT_FOUND": 2,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/access/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 156.2991,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/access/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 599.7196,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_read.FILE_NOT_FOUND": 2,
+        "worker.turn_done.failed": 1,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 3,
+        "worker.check_failed": 4,
+        "worker.repeated_check": 3,
+        "worker.run_done.CONTEXT_LIMIT": 1,
+        "receipt.CONTEXT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 1,
+        "history.append_limit": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/access/2",
+      "arm": "clean",
+      "state": "fail",
+      "reason": "grader",
+      "seconds": 354.0751,
+      "events": {
+        "project.run.exit_127": 1,
+        "project.run.exit_1": 2,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/access/2",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 390.6556,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.tool.code_compute.INVALID_ARGUMENTS": 1,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/replica/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 263.22,
+      "events": {},
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/replica/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 448.3021,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/formula/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 388.8081,
+      "events": {
+        "project.run.exit_127": 1,
+        "project.run.exit_1": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/formula/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 362.6069,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/formula/2",
+      "arm": "clean",
+      "state": "open",
+      "reason": "engine_outage",
+      "seconds": 192.7917,
+      "events": {
+        "sandbox.engine_outage": 1,
+        "mcp.run.error": 32
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/formula/2",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 349.4333,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/spool/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 341.749,
+      "events": {
+        "project.run.exit_127": 1,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/spool/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 364.3868,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 2,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/night/1",
+      "arm": "clean",
+      "state": "pass",
+      "reason": "",
+      "seconds": 1401.5246,
+      "events": {
+        "project.run.exit_127": 1,
+        "project.run.exit_1": 1,
+        "project.run.exit_124": 6,
+        "shell.missing_rg": 1
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "deprecated_option": 2
+      }
+    },
+    {
+      "task": "Longhaul/night/1",
+      "arm": "sky",
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 370.6847,
+      "events": {
+        "mcp.sky_run.failed": 1,
+        "worker.tool.code_read.FILE_NOT_FOUND": 2,
+        "worker.tool.code_search.INVALID_ARGUMENTS": 1,
+        "worker.turn_done.failed": 3,
+        "worker.run_done.OUTPUT_LIMIT": 1,
+        "receipt.OUTPUT_LIMIT": 1,
+        "turn.OUTPUT_LIMIT": 3
+      },
+      "warnings": {
+        "experimental_config": 1,
+        "all_output_reasoning": 3,
+        "deprecated_option": 2
+      }
+    }
+  ]
+}

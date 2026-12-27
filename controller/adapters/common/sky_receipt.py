@@ -45,3 +45,16 @@ def drop_paths(record, runs, keys):
         del record[key]
         removed = True
     return removed
+
+
+def study_schema(raw: bytes) -> bytes:
+    """One Sky job per fresh slot. Constrain its ID before the model chooses one."""
+    envelope = json.loads(raw)
+    tools = envelope.get("result", {}).get("tools", [])
+    for tool in tools:
+        if tool.get("name") != "sky_run":
+            continue
+        props = tool["inputSchema"]["properties"]
+        props["request_id"].update(enum=["job"], description="Use job for this isolated request.")
+        props["task"]["maxLength"] = min(1000, props["task"].get("maxLength", 1000))
+    return json.dumps(envelope, ensure_ascii=False).encode()

@@ -109,9 +109,9 @@ def meter(slot,role,mock=False):
       if reason:row['guard']=reason;raise RuntimeError('sensitive input rejected')
       req=json.loads(s)
       from pacing import delay
-      row['pacing_s']=delay()
-      row['time']=time.time()
       if (slot/'deadline').exists():deadline=min(deadline,float((slot/'deadline').read_text())-.5)
+      row['pacing_s']=delay(deadline)
+      row['time']=time.time()
       if deadline<=time.monotonic():raise TimeoutError('trial')
       if role=='parent':req['max_output_tokens']=min(req.get('max_output_tokens') or 16384,16384)
       else:
