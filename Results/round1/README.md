@@ -1,41 +1,41 @@
 # MADE IN HEAVEN BENCH
 
-**Промежуточный срез** · 2026-12-26 23:03:35 UTC
+**Промежуточный срез** · 2026-12-27 00:19:33 UTC
 
-Завершено 140/200 локальных попыток. Для сравнения готовы **68/100 пар**. На проверке вручную 3, без подтверждённого запроса 0, начато без результата 2, в очереди 58. Ещё 40 пар требуют внешних сред.
+Завершено 155/200 локальных попыток. Для сравнения готовы **74/100 пар**. На проверке вручную 4, без подтверждённого запроса 0, начато без результата 1, в очереди 44. Ещё 40 пар требуют внешних сред.
 
 | Набор | Пар | Solo прошёл | Sky прошёл | Только Solo | Только Sky | Оба провалили |
 |---|---:|---:|---:|---:|---:|---:|
-| ChronoLedger | 6 | 6 | 3 | 3 | 0 | 0 |
-| Longhaul | 6 | 6 | 0 | 6 | 0 | 0 |
+| ChronoLedger | 8 | 8 | 3 | 5 | 0 | 0 |
+| Longhaul | 10 | 9 | 0 | 9 | 0 | 1 |
 | click | 1 | 1 | 1 | 0 | 0 | 0 |
 | practical | 4 | 4 | 4 | 0 | 0 | 0 |
 | teobench | 31 | 30 | 25 | 6 | 1 | 0 |
 | work-profiles | 15 | 15 | 14 | 1 | 0 | 0 |
 | workflows | 5 | 5 | 4 | 1 | 0 | 0 |
-| TOTAL | 68 | 67 | 51 | 17 | 1 | 0 |
+| TOTAL | 74 | 72 | 51 | 22 | 1 | 1 |
 
-Отдельно на этих же парах файлы прошли автоматические проверки у Solo 67/68, у Sky 54/68. Строгий зачёт дополнительно требует завершения клиентского протокола.
+Отдельно на этих же парах файлы прошли автоматические проверки у Solo 72/74, у Sky 54/74. Строгий зачёт дополнительно требует завершения клиентского протокола.
 
-Локальный фильтр остановил запросы на 3 парах. После исключения этих пар у обеих систем результат Solo 64/65, Sky 51/65. Затронутые задания — teobench/T02, teobench/T04, teobench/T06.
+Локальный фильтр остановил запросы на 3 парах. После исключения этих пар у обеих систем результат Solo 69/71, Sky 51/71. Затронутые задания — teobench/T02, teobench/T04, teobench/T06.
 
 ## Расход на тех же парах
 
 | Стек | Роль | Вызовы | Вход | Из него кэш | Выход | Кэш % | API $ | Без кэша $ | Сумма секунд |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Codex Solo | parent | 468 | 7348704 | 6891853 | 238816 | 93.8 | 3.9910 | 17.0856 | 9083.1 |
-| Sky 5.0.10 | parent | 271 | 2821319 | 2513523 | 49712 | 89.1 | 1.3641 | 6.1398 | — |
-| Sky 5.0.10 | worker | 398 | 3482909 | 2543872 | 527454 | 73.0 | 0.4650 | 0.8389 | — |
-| Sky 5.0.10 | total | 669 | 6304228 | 5057395 | 577166 | 80.2 | 1.8290 | 6.9787 | 10587.96 |
+| Codex Solo | parent | 643 | 13541853 | 12857329 | 424076 | 94.9 | 6.8955 | 31.3245 | 14118.81 |
+| Sky 5.0.10 | parent | 290 | 3023435 | 2682981 | 53864 | 88.7 | 1.4878 | 6.5855 | — |
+| Sky 5.0.10 | worker | 452 | 4315895 | 3235840 | 743830 | 75.0 | 0.6180 | 1.0937 | — |
+| Sky 5.0.10 | total | 742 | 7339330 | 5918821 | 797694 | 80.6 | 2.1059 | 7.6792 | 12720.79 |
 
 Попыток с неполным учётом у Solo 0, у Sky 5. В этом случае сумма охватывает только измеренные вызовы. API-эквивалент по зафиксированному сценарию цен. Секунды суммируют работу клиентов, параллельные запуски пересекаются.
 
-**Полная телеметрия с обеих сторон** · 63 пар. Solo — 62/63, $3.9071. Sky — 51/63, $1.7443. Включены все провалы этих пар.
+**Полная телеметрия с обеих сторон** · 69 пар. Solo — 67/69, $6.8116. Sky — 51/69, $2.0211. Включены все провалы этих пар.
 
 ## Причины незачёта на сопоставимых парах
 
-* Codex Solo — grader × 1
-* Sky 5.0.10 — CONTEXT_LIMIT × 3, MODEL_PROVIDER_UNAVAILABLE × 1, OUTPUT_LIMIT × 5, ROW_TIMEOUT × 1, TOOL_BUDGET_EXCEEDED × 1, grader × 1, local_filter × 3, no_worker × 1, timeout × 1
+* Codex Solo — grader × 2
+* Sky 5.0.10 — CONTEXT_LIMIT × 5, MODEL_PROVIDER_UNAVAILABLE × 1, OUTPUT_LIMIT × 9, ROW_TIMEOUT × 1, TOOL_BUDGET_EXCEEDED × 1, grader × 1, local_filter × 3, no_worker × 1, timeout × 1
 
 ## Все локальные позиции
 
@@ -103,10 +103,10 @@
 | ChronoLedger/A1-crash | pass · 353.1s | fail · TOOL_BUDGET_EXCEEDED · 399.0s |
 | ChronoLedger/A1-ssi | pass · 1166.1s | fail · OUTPUT_LIMIT · 458.3s |
 | ChronoLedger/A2 | pass · 1178.7s | fail · CONTEXT_LIMIT · 377.6s |
-| ChronoLedger/A3 | open | queued |
-| ChronoLedger/A4+ | queued | queued |
+| ChronoLedger/A3 | pass · 1045.7s | fail · CONTEXT_LIMIT · 285.7s |
+| ChronoLedger/A4+ | pass · 1317.4s | fail · CONTEXT_LIMIT · 196.8s |
 | Longhaul/brief/1 | review · manual · 215.9s | review · manual · 420.9s |
-| Longhaul/brief/2 | queued | queued |
+| Longhaul/brief/2 | review · manual · 402.2s | fail · CONTEXT_LIMIT · 93.0s |
 | Longhaul/brief/3 | queued | queued |
 | Longhaul/brief/4 | queued | queued |
 | Longhaul/prompt/1 | review · manual · 524.7s | fail · TURN_BUDGET_EXCEEDED · 344.3s |
@@ -114,15 +114,15 @@
 | Longhaul/prompt/3 | queued | queued |
 | Longhaul/prompt/4 | queued | queued |
 | Longhaul/meter/1 | pass · 143.6s | fail · CONTEXT_LIMIT · 411.3s |
-| Longhaul/meter/2 | queued | queued |
+| Longhaul/meter/2 | pass · 288.3s | fail · OUTPUT_LIMIT · 480.0s |
 | Longhaul/meter/3 | queued | queued |
 | Longhaul/meter/4 | queued | queued |
 | Longhaul/dispatch/1 | pass · 359.5s | fail · OUTPUT_LIMIT · 443.1s |
-| Longhaul/dispatch/2 | queued | queued |
+| Longhaul/dispatch/2 | pass · 628.7s | fail · OUTPUT_LIMIT · 409.0s |
 | Longhaul/dispatch/3 | queued | queued |
 | Longhaul/dispatch/4 | queued | queued |
 | Longhaul/access/1 | pass · 156.3s | fail · CONTEXT_LIMIT · 599.7s |
-| Longhaul/access/2 | queued | queued |
+| Longhaul/access/2 | fail · grader · 354.1s | fail · OUTPUT_LIMIT · 390.7s |
 | Longhaul/access/3 | queued | queued |
 | Longhaul/access/4 | queued | queued |
 | Longhaul/replica/1 | pass · 263.2s | fail · OUTPUT_LIMIT · 448.3s |
@@ -130,14 +130,14 @@
 | Longhaul/replica/3 | queued | queued |
 | Longhaul/replica/4 | queued | queued |
 | Longhaul/formula/1 | pass · 388.8s | fail · OUTPUT_LIMIT · 362.6s |
-| Longhaul/formula/2 | queued | queued |
+| Longhaul/formula/2 | open | fail · OUTPUT_LIMIT · 349.4s |
 | Longhaul/formula/3 | queued | queued |
 | Longhaul/formula/4 | queued | queued |
 | Longhaul/spool/1 | pass · 341.7s | fail · OUTPUT_LIMIT · 364.4s |
 | Longhaul/spool/2 | queued | queued |
 | Longhaul/spool/3 | queued | queued |
 | Longhaul/spool/4 | queued | queued |
-| Longhaul/night/1 | open | queued |
+| Longhaul/night/1 | pass · 1401.5s | fail · OUTPUT_LIMIT · 370.7s |
 | Longhaul/night/2 | queued | queued |
 | Longhaul/night/3 | queued | queued |
 | Longhaul/night/4 | queued | queued |

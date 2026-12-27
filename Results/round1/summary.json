@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-26 23:03:35",
-  "pairs": 68,
+  "utc": "2026-12-27 00:19:33",
+  "pairs": 74,
   "matrix": {
     "click": {
       "both": 1
@@ -8,7 +8,8 @@
     "TOTAL": {
       "both": 50,
       "sky": 1,
-      "clean": 17
+      "clean": 22,
+      "neither": 1
     },
     "practical": {
       "both": 4
@@ -28,34 +29,35 @@
     },
     "ChronoLedger": {
       "both": 3,
-      "clean": 3
+      "clean": 5
     },
     "Longhaul": {
-      "clean": 6
+      "clean": 9,
+      "neither": 1
     }
   },
   "costs": [
     {
       "arm": "clean",
       "role": "parent",
-      "calls": 468,
-      "input": 7348704,
-      "cached": 6891853,
-      "output": 238816,
-      "nano": 3991047300,
-      "uncached_nano": 17085568000,
+      "calls": 643,
+      "input": 13541853,
+      "cached": 12857329,
+      "output": 424076,
+      "nano": 6895540900,
+      "uncached_nano": 31324466000,
       "missing": 0,
-      "seconds": 9083.1
+      "seconds": 14118.81
     },
     {
       "arm": "sky",
       "role": "parent",
-      "calls": 271,
-      "input": 2821319,
-      "cached": 2513523,
-      "output": 49712,
-      "nano": 1364064300,
-      "uncached_nano": 6139758000,
+      "calls": 290,
+      "input": 3023435,
+      "cached": 2682981,
+      "output": 53864,
+      "nano": 1487846100,
+      "uncached_nano": 6585510000,
       "errors": 4,
       "missing": 5,
       "seconds": null
@@ -63,12 +65,12 @@
     {
       "arm": "sky",
       "role": "worker",
-      "calls": 398,
-      "input": 3482909,
-      "cached": 2543872,
-      "output": 527454,
-      "nano": 464959566,
-      "uncached_nano": 838908750,
+      "calls": 452,
+      "input": 4315895,
+      "cached": 3235840,
+      "output": 743830,
+      "nano": 618013770,
+      "uncached_nano": 1093682250,
       "errors": 2,
       "missing": 5,
       "seconds": null
@@ -76,37 +78,37 @@
     {
       "arm": "sky",
       "role": "total",
-      "calls": 669,
-      "input": 6304228,
-      "cached": 5057395,
-      "output": 577166,
-      "nano": 1829023866,
-      "uncached_nano": 6978666750,
+      "calls": 742,
+      "input": 7339330,
+      "cached": 5918821,
+      "output": 797694,
+      "nano": 2105859870,
+      "uncached_nano": 7679192250,
       "errors": 6,
       "missing": 5,
-      "seconds": 10587.96
+      "seconds": 12720.79
     }
   ],
   "counts": {
-    "pass": 118,
+    "pass": 123,
     "blocked": 80,
-    "fail": 19,
-    "open": 2,
-    "queued": 58,
-    "review": 3
+    "fail": 28,
+    "review": 4,
+    "queued": 44,
+    "open": 1
   },
-  "metered_pairs": 63,
+  "metered_pairs": 69,
   "metered_nano": {
-    "clean": 3907083600,
-    "sky": 1744277210
+    "clean": 6811577200,
+    "sky": 2021113214
   },
   "metered_pass": {
-    "clean": 62,
+    "clean": 67,
     "sky": 51
   },
   "failures": {
     "clean": {
-      "grader": 1
+      "grader": 2
     },
     "sky": {
       "ROW_TIMEOUT": 1,
@@ -116,8 +118,8 @@
       "grader": 1,
       "no_worker": 1,
       "TOOL_BUDGET_EXCEEDED": 1,
-      "OUTPUT_LIMIT": 5,
-      "CONTEXT_LIMIT": 3
+      "OUTPUT_LIMIT": 9,
+      "CONTEXT_LIMIT": 5
     }
   },
   "filtered": [
@@ -126,11 +128,11 @@
     "teobench/T06"
   ],
   "sensitivity": {
-    "clean": 64,
+    "clean": 69,
     "sky": 51
   },
   "artifacts": {
-    "clean": 67,
+    "clean": 72,
     "sky": 54
   },
   "attempts": [
@@ -5529,29 +5531,157 @@
       "id": "ChronoLedger/A3",
       "group": "ChronoLedger",
       "arm": "clean",
-      "state": "open",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 1045.728,
+      "telemetry": {
+        "total": {
+          "calls": 30,
+          "input": 1386273,
+          "cached": 1324533,
+          "output": 38455,
+          "nano": 640483300,
+          "uncached_nano": 3157096000
+        },
+        "roles": {
+          "parent": {
+            "calls": 30,
+            "input": 1386273,
+            "cached": 1324533,
+            "output": 38455,
+            "nano": 640483300,
+            "uncached_nano": 3157096000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "1869e0f80663dfa5262013f9f608e88aaa12fa446808695f83b9c4ea1e1e9c5c"
     },
     {
       "id": "ChronoLedger/A3",
       "group": "ChronoLedger",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 285.67,
+      "telemetry": {
+        "total": {
+          "calls": 13,
+          "input": 281131,
+          "cached": 235705,
+          "output": 26483,
+          "nano": 39898842,
+          "uncached_nano": 120197350
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 29762,
+            "cached": 26041,
+            "output": 753,
+            "nano": 17576100,
+            "uncached_nano": 67054000
+          },
+          "worker": {
+            "calls": 10,
+            "input": 251369,
+            "cached": 209664,
+            "output": 25730,
+            "nano": 22322742,
+            "uncached_nano": 53143350
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "272ab45dbe639e6820245a71b84cd7c519b337a52c80a31c5e5bca34ce2b7ea3"
     },
     {
       "id": "ChronoLedger/A4+",
       "group": "ChronoLedger",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 1317.42,
+      "telemetry": {
+        "total": {
+          "calls": 25,
+          "input": 1297600,
+          "cached": 1221043,
+          "output": 54164,
+          "nano": 816858300,
+          "uncached_nano": 3136840000
+        },
+        "roles": {
+          "parent": {
+            "calls": 25,
+            "input": 1297600,
+            "cached": 1221043,
+            "output": 54164,
+            "nano": 816858300,
+            "uncached_nano": 3136840000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "b2ed87cebd7bb395a2a2bf147ffee768d5f6905be4321bda1dd53457b8eecbbf"
     },
     {
       "id": "ChronoLedger/A4+",
       "group": "ChronoLedger",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 196.798,
+      "telemetry": {
+        "total": {
+          "calls": 13,
+          "input": 314825,
+          "cached": 265424,
+          "output": 16134,
+          "nano": 34185190,
+          "uncached_nano": 121136550
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31824,
+            "cached": 27344,
+            "output": 570,
+            "nano": 17394400,
+            "uncached_nano": 69348000
+          },
+          "worker": {
+            "calls": 10,
+            "input": 283001,
+            "cached": 238080,
+            "output": 15564,
+            "nano": 16790790,
+            "uncached_nano": 51788550
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "735f8f135236358518169c7e2583736a7c60e4811c00e13e726aa733b88eeb3e"
     },
     {
       "id": "Longhaul/brief/1",
@@ -5635,15 +5765,79 @@
       "id": "Longhaul/brief/2",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "review",
+      "reason": "manual",
+      "seconds": 402.1755,
+      "telemetry": {
+        "total": {
+          "calls": 10,
+          "input": 199405,
+          "cached": 169416,
+          "output": 18450,
+          "nano": 261419600,
+          "uncached_nano": 583310000
+        },
+        "roles": {
+          "parent": {
+            "calls": 10,
+            "input": 199405,
+            "cached": 169416,
+            "output": 18450,
+            "nano": 261419600,
+            "uncached_nano": 583310000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "d1b363e8c149e5a5070d7363246767266b010d9c2bd9d6380260c18417157c43"
     },
     {
       "id": "Longhaul/brief/2",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "CONTEXT_LIMIT",
+      "seconds": 92.9719,
+      "telemetry": {
+        "total": {
+          "calls": 16,
+          "input": 183517,
+          "cached": 161465,
+          "output": 8750,
+          "nano": 21533360,
+          "uncached_nano": 94957500
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31431,
+            "cached": 28345,
+            "output": 429,
+            "nano": 13296500,
+            "uncached_nano": 67152000
+          },
+          "worker": {
+            "calls": 13,
+            "input": 152086,
+            "cached": 133120,
+            "output": 8321,
+            "nano": 8236860,
+            "uncached_nano": 27805500
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "9d9f2bdb8349e978725cedaea9dc0f69920b6eb5d77fc9963b65bed188a42fa0"
     },
     {
       "id": "Longhaul/brief/3",
@@ -5875,15 +6069,79 @@
       "id": "Longhaul/meter/2",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 288.2533,
+      "telemetry": {
+        "total": {
+          "calls": 8,
+          "input": 121160,
+          "cached": 108041,
+          "output": 10969,
+          "nano": 146732100,
+          "uncached_nano": 352010000
+        },
+        "roles": {
+          "parent": {
+            "calls": 8,
+            "input": 121160,
+            "cached": 108041,
+            "output": 10969,
+            "nano": 146732100,
+            "uncached_nano": 352010000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "59535e788743278351c1a8b112a2b73341154c0c0f9031b0cb311f04034c66ea"
     },
     {
       "id": "Longhaul/meter/2",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 480.0331,
+      "telemetry": {
+        "total": {
+          "calls": 17,
+          "input": 200489,
+          "cached": 169213,
+          "output": 52730,
+          "nano": 50968586,
+          "uncached_nano": 124753350
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31836,
+            "cached": 27901,
+            "output": 441,
+            "nano": 15070100,
+            "uncached_nano": 68082000
+          },
+          "worker": {
+            "calls": 14,
+            "input": 168653,
+            "cached": 141312,
+            "output": 52289,
+            "nano": 35898486,
+            "uncached_nano": 56671350
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "b0bdbfaaa39865395f84492ab570f11f302e615145808f568b0b27f61b88205b"
     },
     {
       "id": "Longhaul/meter/3",
@@ -5995,15 +6253,79 @@
       "id": "Longhaul/dispatch/2",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 628.708,
+      "telemetry": {
+        "total": {
+          "calls": 18,
+          "input": 418928,
+          "cached": 393634,
+          "output": 24873,
+          "nano": 338681400,
+          "uncached_nano": 1086586000
+        },
+        "roles": {
+          "parent": {
+            "calls": 18,
+            "input": 418928,
+            "cached": 393634,
+            "output": 24873,
+            "nano": 338681400,
+            "uncached_nano": 1086586000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "7823fdbceef4758b83a7b23e203b9c6d60afd26d2aa482b35cd51fce0e2b1604"
     },
     {
       "id": "Longhaul/dispatch/2",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 408.9969,
+      "telemetry": {
+        "total": {
+          "calls": 11,
+          "input": 77676,
+          "cached": 65612,
+          "output": 38579,
+          "nano": 46422120,
+          "uncached_nano": 108257400
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 34108,
+            "cached": 29772,
+            "output": 1102,
+            "nano": 22669200,
+            "uncached_nano": 79236000
+          },
+          "worker": {
+            "calls": 8,
+            "input": 43568,
+            "cached": 35840,
+            "output": 37477,
+            "nano": 23752920,
+            "uncached_nano": 29021400
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "80827dde050de964ab4317cf7ae62c7eb76ad76f66313c079f9dd9ae0c5b5032"
     },
     {
       "id": "Longhaul/dispatch/3",
@@ -6115,15 +6437,79 @@
       "id": "Longhaul/access/2",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "grader",
+      "seconds": 354.0751,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 143957,
+          "cached": 130391,
+          "output": 14538,
+          "nano": 185551100,
+          "uncached_nano": 433294000
+        },
+        "roles": {
+          "parent": {
+            "calls": 9,
+            "input": 143957,
+            "cached": 130391,
+            "output": 14538,
+            "nano": 185551100,
+            "uncached_nano": 433294000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "26ecfd949880dfb29390b87658d6cbdb820ea2ae3e94283a0dd26460428b0ec9"
     },
     {
       "id": "Longhaul/access/2",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 390.6556,
+      "telemetry": {
+        "total": {
+          "calls": 9,
+          "input": 72572,
+          "cached": 60395,
+          "output": 48502,
+          "nano": 48810048,
+          "uncached_nano": 124966500
+        },
+        "roles": {
+          "parent": {
+            "calls": 4,
+            "input": 42810,
+            "cached": 38379,
+            "output": 615,
+            "nano": 18849900,
+            "uncached_nano": 91770000
+          },
+          "worker": {
+            "calls": 5,
+            "input": 29762,
+            "cached": 22016,
+            "output": 47887,
+            "nano": 29960148,
+            "uncached_nano": 33196500
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "6b11d599a85ff87eeb99f44db523a5da84e0020d00771b5c46a1ded8f1e07875"
     },
     {
       "id": "Longhaul/access/3",
@@ -6355,15 +6741,51 @@
       "id": "Longhaul/formula/2",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "queued",
+      "state": "open",
       "reason": ""
     },
     {
       "id": "Longhaul/formula/2",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 349.4333,
+      "telemetry": {
+        "total": {
+          "calls": 7,
+          "input": 50195,
+          "cached": 38198,
+          "output": 36665,
+          "nano": 38018706,
+          "uncached_nano": 91746650
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31340,
+            "cached": 27446,
+            "output": 451,
+            "nano": 15042600,
+            "uncached_nano": 67190000
+          },
+          "worker": {
+            "calls": 4,
+            "input": 18855,
+            "cached": 10752,
+            "output": 36214,
+            "nano": 22976106,
+            "uncached_nano": 24556650
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "88388fc54208b1eb1982a18bebd6fe8d601d82b0ac75adcfb64d8d785f385fd4"
     },
     {
       "id": "Longhaul/formula/3",
@@ -6517,15 +6939,79 @@
       "id": "Longhaul/night/1",
       "group": "Longhaul",
       "arm": "clean",
-      "state": "open",
-      "reason": ""
+      "state": "pass",
+      "reason": "",
+      "seconds": 1401.5246,
+      "telemetry": {
+        "total": {
+          "calls": 85,
+          "input": 2825231,
+          "cached": 2787834,
+          "output": 42261,
+          "nano": 776187400,
+          "uncached_nano": 6073072000
+        },
+        "roles": {
+          "parent": {
+            "calls": 85,
+            "input": 2825231,
+            "cached": 2787834,
+            "output": 42261,
+            "nano": 776187400,
+            "uncached_nano": 6073072000
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": true,
+      "protocol": true,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "7a87216c4ef2b079ce5bf6c695f58fc05c6a0d12fc8426a4d1ee4f3931eea0d0"
     },
     {
       "id": "Longhaul/night/1",
       "group": "Longhaul",
       "arm": "sky",
-      "state": "queued",
-      "reason": ""
+      "state": "fail",
+      "reason": "OUTPUT_LIMIT",
+      "seconds": 370.6847,
+      "telemetry": {
+        "total": {
+          "calls": 10,
+          "input": 88409,
+          "cached": 65077,
+          "output": 38100,
+          "nano": 56551218,
+          "uncached_nano": 101214350
+        },
+        "roles": {
+          "parent": {
+            "calls": 3,
+            "input": 31776,
+            "cached": 20021,
+            "output": 671,
+            "nano": 32222100,
+            "uncached_nano": 70262000
+          },
+          "worker": {
+            "calls": 7,
+            "input": 56633,
+            "cached": 45056,
+            "output": 37429,
+            "nano": 24329118,
+            "uncached_nano": 30952350
+          }
+        },
+        "missing": 0,
+        "complete": true
+      },
+      "artifact": false,
+      "protocol": false,
+      "guard": false,
+      "rc": 0,
+      "receipt_sha256": "a992804ec945e7130b4b119e1d020ebb09a519ce56a84ee5821d9063eb9f159d"
     },
     {
       "id": "Longhaul/night/2",
