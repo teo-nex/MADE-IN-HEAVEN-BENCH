@@ -1,0 +1,55 @@
+{
+  "isolated_copy": true,
+  "model_requests_during_recovery": 0,
+  "original_result_sha256": "def964b8771f5f75972c7f2e713773ad0e070889ec71b8a57af595fdd0779e98",
+  "recovered": {
+    "id": "Longhaul/formula/2",
+    "group": "Longhaul",
+    "arm": "clean",
+    "state": "infra",
+    "reason": "engine_outage",
+    "seconds": 192.7917,
+    "telemetry": {
+      "total": {
+        "calls": 30,
+        "input": 332122,
+        "cached": 327724,
+        "output": 4823,
+        "nano": 89798400,
+        "uncached_nano": 712474000
+      },
+      "roles": {
+        "parent": {
+          "calls": 30,
+          "input": 332122,
+          "cached": 327724,
+          "output": 4823,
+          "nano": 89798400,
+          "uncached_nano": 712474000
+        }
+      },
+      "missing": 0,
+      "complete": true
+    },
+    "artifact": false,
+    "protocol": false,
+    "guard": false,
+    "rc": 0,
+    "receipt_sha256": "7c6dd205e7a7d28f92d7f2182952b22436a6da0112262190ee47513f123d0469"
+  },
+  "counts": {
+    "pass": 123,
+    "blocked": 80,
+    "fail": 28,
+    "review": 4,
+    "queued": 44,
+    "infra": 1
+  },
+  "pairs": 74,
+  "matrix": {
+    "both": 50,
+    "sky": 1,
+    "clean": 22,
+    "neither": 1
+  }
+}

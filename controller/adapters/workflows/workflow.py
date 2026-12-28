@@ -33,20 +33,37 @@ def chapter_parent(slot,a,env,port,policy,q,f):
 def thread(slot):
     return next((e['thread_id'] for e in r.rows(slot/'stdout') if e['type']=='thread.started'),None)
 def smoke():
-    for a in ('clean','sky'):
-        # Synthetic transport test. The answer is irrelevant, only thread continuity is checked.
+    # The canned transport writes answer.md. Exercise exactly that scope,
+    # including worker verification, rather than a real graded task.
+    original_parent, original_hidden = r.parent, r.hidden
+    with tempfile.TemporaryDirectory(dir=r.d/'projects', prefix='dummy-') as name:
+        case=Path(name)
+        (case/'TASK.md').write_text('Create answer.md containing OK.')
+        (case/'check.py').write_text("from pathlib import Path\nassert Path('answer.md').read_bytes()==b'OK\\n'\n")
+        f=dict(family='workflows',tree=r.catalog.tree(case),scope=['answer.md'],
+               public=['python3','-B','check.py'],brief=(case/'TASK.md').read_text())
+        r.doc['fixtures'][case.name]=f
         r.parent=chapter_parent
-        tag='probe-'+str(time.time_ns())
-        f=r.doc['fixtures']['chapters']
-        for k in ('first','second'):
-            uid=tag+'-'+k+'-'+a
-            slot=r.d/'slots'/uid
-            r.run(uid,'chapters',a,True)
-            if k=='first':f.update(thread=thread(slot),home=str(slot/'home/codex'))
-            else:
-                assert f['thread'] and thread(slot)==f['thread'] and (slot/'calls.jsonl').is_file(),slot
-                print('resumed',a)
-        f.pop('thread');f.pop('home')
+        def verify_dummy(n,repo):
+            assert n==case.name
+            return (repo/'answer.md').is_file() and (repo/'answer.md').read_bytes()==b'OK\n'
+        r.hidden=verify_dummy
+        try:
+            for a in ('clean','sky'):
+                tag='probe-'+str(time.time_ns())
+                for k in ('first','second'):
+                    uid=tag+'-'+k+'-'+a
+                    slot=r.d/'slots'/uid
+                    result=r.run(uid,case.name,a,True)
+                    assert result['mock'] and result['strict'],uid
+                    if k=='first':f.update(thread=thread(slot),home=str(slot/'home/codex'))
+                    else:
+                        assert f['thread'] and thread(slot)==f['thread'] and (slot/'calls.jsonl').is_file(),slot
+                        print('resumed',a)
+                f.pop('thread');f.pop('home')
+        finally:
+            del r.doc['fixtures'][case.name]
+            r.parent, r.hidden = original_parent, original_hidden
 def main(uid,n,a):
     if n!='chapters':return r.run(uid,n,a)
     r.parent=chapter_parent

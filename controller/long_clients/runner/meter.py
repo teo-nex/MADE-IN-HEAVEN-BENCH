@@ -155,6 +155,9 @@ def meter(slot, arm, mock=False):
                     and "tools" not in body
                     else "solve",
                 )
+                # Stop spending inference on a project that the client cannot access.
+                if (slot / "engine-outage").exists():
+                    raise ValueError("engine-outage")
                 req = wire.source(role, self.path, body)
                 if seq > LIMIT[role]:
                     raise ValueError("request-limit")

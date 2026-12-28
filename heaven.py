@@ -73,7 +73,10 @@ def observed(r,a):
     row.update(state='open')
     long=r['lane']=='long'
     result=folder/('assessment.json' if long else 'result.json')
-    if not result.is_file():return row
+    if not result.is_file():
+        if long and (folder/'result.json').is_file():
+            row['reason']='engine_outage' if (folder/'engine-outage').exists() else 'awaiting_assessment'
+        return row
     data=read(result)
     require(data['uid']==folder.name and data['arm']==a and data['task']==r['task'] and not data.get('mock'),'mismatched receipt')
     if long:require(data['stage']==r['stage'] and data['seed']==37,'stage mismatch')
@@ -122,6 +125,10 @@ def observed(r,a):
     if state=='fail' and reason=='protocol' and a=='sky' and not any(c.get('role')=='worker' for c in traffic):reason='no_worker'
     if state=='review':reason='manual'
     if state=='infra':reason='parent not observed'
+    if long and (data.get('infrastructure')=='engine_outage' or (folder/'engine-outage').exists()):
+        state,reason='infra','engine_outage'
+    elif state=='fail' and reason=='grader' and not long and not data.get('within',True) and data.get('changed')=={}:
+        reason='no_submission'
     if state=='pass':
         require(data['protocol'] and (long or all(data[k] for k in ('within','hidden','public'))),'invalid pass')
         if a=='sky':require(any(c.get('sent') and c['role']=='worker' for c in traffic),'worker missing')
@@ -163,7 +170,7 @@ def markdown(report,stamp,rows):
     m=report['matrix'];p=report['pairs'];c=report['counts']
     status='Завершён локальный прогон' if c['open']+c['queued']==0 else 'Промежуточный срез'
     lines=['# MADE IN HEAVEN BENCH','',f'**{status}** · {stamp} UTC','',
-           f"Завершено {sum(c[k] for k in ['pass','fail','review','infra'])}/200 локальных попыток. Для сравнения готовы **{p}/100 пар**. На проверке вручную {c['review']}, без подтверждённого запроса {c['infra']}, начато без результата {c['open']}, в очереди {c['queued']}. Ещё 40 пар требуют внешних сред.",'',
+           f"Завершено {sum(c[k] for k in ['pass','fail','review','infra'])}/200 локальных попыток. Для сравнения готовы **{p}/100 пар**. На проверке вручную {c['review']}, сбоев инфраструктуры {c['infra']}, начато без результата {c['open']}, в очереди {c['queued']}. Ещё 40 пар требуют внешних сред.",'',
            '| Набор | Пар | Solo прошёл | Sky прошёл | Только Solo | Только Sky | Оба провалили |','|---|---:|---:|---:|---:|---:|---:|']
     for group in sorted(m,key=lambda k:(k=='TOTAL',k)):
         t=m[group]
@@ -210,6 +217,8 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser()
     sub=cli.add_subparsers(dest='operation',required=True)
     sub.add_parser('catalog');sub.add_parser('verify')
+    sub.add_parser('recover').add_argument('lane',choices=['long'])
+    sub.add_parser('audit').add_argument('--out',type=Path,required=True)
     sub.add_parser('review').add_argument('directory',type=Path)
     for cmd in ('check','run'):
         sub.add_parser(cmd).add_argument('lane',choices=LANES)
@@ -218,6 +227,9 @@ if __name__=='__main__':
     if args.operation=='catalog':write(BASE/'catalog.json',dump(inventory()))
     elif args.operation=='verify':verify()
     elif args.operation=='status':report(args.out)
+    elif args.operation=='audit':
+        from controller.audit import audit
+        audit(sys.modules[__name__],args.out)
     elif args.operation=='review':
         from campaign import packet
         require(not args.directory.resolve().is_relative_to(BASE),'keep reviews outside the repository')
@@ -225,5 +237,6 @@ if __name__=='__main__':
     else:
         cmd=['/bin/bash',str(BASE/'controller/run.sh'),args.lane]
         if args.operation=='run':cmd+=['--measure']
+        elif args.operation=='recover':cmd+=['--recover']
         elif args.lane!='long':cmd+=['--smoke']
         sys.exit(subprocess.call(cmd))

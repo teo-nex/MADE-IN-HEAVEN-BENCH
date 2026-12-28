@@ -61,14 +61,14 @@ def parent(slot,a,env,port,policy,q,f):
   servers={'project':[sys.executable,'-IB',str(t/'project_tools.py'),str(slot)]}
   if a=='sky':servers['sky']=[str(exe),'serve','--standalone',*policy]
   save(slot/'servers.json',servers)
-  opts=['approval_policy="never"','model_reasoning_effort="xhigh"','model_provider="study"','model_providers.study.name="OmniRoute"',f'model_providers.study.base_url="http://127.0.0.1:{port}/v1"','model_providers.study.wire_api="responses"','model_providers.study.env_key="SKY_PARENT_API_KEY"','model_providers.study.supports_websockets=false','model_providers.study.request_max_retries=0','model_providers.study.stream_max_retries=0','skills.include_instructions=false','skills.bundled.enabled=false','web_search="disabled"','analytics.enabled=false','feedback.enabled=false','check_for_update_on_startup=false','features.code_mode_host=true','features.skip_host_skill_discovery=true']
+  opts=['approval_policy="never"','model_provider="study"','model_providers.study.name="OmniRoute"',f'model_providers.study.base_url="http://127.0.0.1:{port}/v1"','model_providers.study.wire_api="responses"','model_providers.study.env_key="SKY_PARENT_API_KEY"','model_providers.study.supports_websockets=false','model_providers.study.request_max_retries=0','model_providers.study.stream_max_retries=0','skills.include_instructions=false','skills.bundled.enabled=false','analytics.enabled=false','feedback.enabled=false','check_for_update_on_startup=false','features.code_mode_host=true','features.skip_host_skill_discovery=true']
   opts.extend(f'features.{k}=false' for k in 'multi_agent multi_agent_v2 memories hooks plugins apps shell_tool unified_exec browser_use computer_use image_generation skill_search goals'.split())
   if a=='bloated':
    (Path(env['CODEX_HOME'])/'AGENTS.md').write_text(kbody)
    opts+=['developer_instructions='+json.dumps(profile['skills'],ensure_ascii=False)]
   for n in servers:
    opts.extend([f'mcp_servers.{n}.{key}='+json.dumps(value) for key,value in dict(command=sys.executable,args=['-IB',str(t/'bridge.py'),str(slot),n],env_vars=['SKY_WORKER','SKY_TELEMETRY','PATH','HOME','SKY_CONTEXT_CACHE'],default_tools_approval_mode='approve',tool_timeout_sec=720).items()])
-  cmd=[codex,'exec','--ignore-user-config','--ignore-rules','--ephemeral','--skip-git-repo-check','--json','-m','gpt-6.2-sol','-s','read-only','-C',repo]
+  cmd=[codex,'exec','--effort','xhigh','--web-search','disabled','--ignore-user-config','--ignore-rules','--ephemeral','--skip-git-repo-check','--json','-m','gpt-6.2-sol','-s','read-only','-C',repo]
   for opt in opts:cmd+=['-c',opt]
   cmd+=['-']
  (slot/'prompt.txt').write_text(q)
@@ -97,8 +97,8 @@ def question(f,a):
  q=f['brief']
  if a=='saas':return q
  q+='\nAllowed deliverables: '+', '.join(f['scope'])+'. Use only the provided project tools in the isolated benchmark. Do not access personal files, external services, connectors, or prior answers. '
- if a=='sky':q+='Delegate through the installed Sky MCP. Start with sky_run directly, once. Only sky and project tools are permitted. Do not list MCP resources or templates. The project inputs and TASK.md are available to the worker. After success use project.deliver_candidate and project.public_check, then report the observed result in one sentence.'
- else:q+='Use project.run to inspect and edit the project files and to run the public check, then report the observed result in one sentence.'
+ if a=='sky':q+='Delegate through the installed Sky MCP. Start with sky_run directly, once. Use request_id job and a short task (at most 1000 Unicode characters) referencing TASK.md and the public tests. Only sky and project tools are permitted. Do not list MCP resources or templates. The project inputs and TASK.md are available to the worker. After success use project.deliver_candidate and project.public_check, then report the observed result in one sentence.'
+ else:q+='Use project.run with python3, grep or sed. The shell lacks rg and git. Save the deliverables to disk, verify the files and run the public check. Inspect the exit status and fix failures before reporting the observed result in one sentence.'
  if f.get('lookup') and a=='clean':q+=' Call the actual project.lookup tool for each lookup. Do not write tool receipts yourself.'
  if f['family']=='practical':q+=' The public check is '+shlex.join(f['public'])+'.'
  return q

@@ -121,7 +121,14 @@ def fetch(req,port,token,started,path,*,deadline=None):
         timer.daemon=True
         timer.start()
         remaining()
-        c.request('POST',path,body,headers);r=c.getresponse();raw=r.read()
+        # A local shutdown can surface as an incomplete chunk or empty EOF.
+        # Distinguish cancellation at the deadline from a broken upstream.
+        try:
+            c.request('POST',path,body,headers);r=c.getresponse();raw=r.read()
+        except (http.client.IncompleteRead, OSError) as exc:
+            if time.monotonic()>=deadline:
+                raise TimeoutError('local request budget exhausted') from exc
+            raise
         if time.monotonic()>=deadline:raise TimeoutError('local request budget exhausted')
         return r.status,r.getheader('Content-Type','application/json'),raw
     finally:
